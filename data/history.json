@@ -48,6 +48,19 @@
    "music": null,
    "thumb": null,
    "comment_pending": "Sen kaç saniyede bildin? Detaylı anlatım: https://youtu.be/WAw8O3lBH6U"
+  },
+  {
+   "id": "S-20261130-protein-30g",
+   "kind": "short",
+   "topic_id": "G-protein-30g",
+   "title": "Bir öğünde 30 gramdan fazla protein boşa mı gider?",
+   "video_id": "H-eMndB6_q4",
+   "publish_at": "2026-11-30T15:00:00Z",
+   "uploaded_at": "2026-11-29T14:21:38+00:00",
+   "seconds": 28.4,
+   "music": null,
+   "thumb": null,
+   "comment_pending": "Günde kaç öğünde protein alıyorsun?"
   }
  ]
 }

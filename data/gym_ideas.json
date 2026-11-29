@@ -50,8 +50,9 @@
  {
   "id": "G-protein-30g",
   "idea": "Bir öğünde 30 gramdan fazla protein boşa mı gider?",
-  "status": "queued",
-  "episode": "S-20261130-protein-30g"
+  "status": "done",
+  "episode": "S-20261130-protein-30g",
+  "video_id": "H-eMndB6_q4"
  },
  {
   "id": "G-kas-agrisi",
