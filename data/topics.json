@@ -28,8 +28,9 @@
   ],
   "gym_angle": "dengeli program: sadece sagittal hareketler yetmez",
   "order": 2,
-  "status": "queued",
-  "episode": "L-20261201-hareket-duzlemleri"
+  "status": "done",
+  "episode": "L-20261201-hareket-duzlemleri",
+  "video_id": "_jdLmdpXYpA"
  },
  {
   "id": "T22",

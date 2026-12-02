@@ -71,6 +71,45 @@
    "seconds": 29.8,
    "music": null,
    "thumb": null
+  },
+  {
+   "id": "L-20261201-hareket-duzlemleri",
+   "kind": "long",
+   "topic_id": "T01",
+   "title": "Hareket Düzlemleri: Sagittal, Frontal, Transvers (Sınav + Salon)",
+   "video_id": "_jdLmdpXYpA",
+   "publish_at": "2026-12-01T17:00:00Z",
+   "uploaded_at": "2026-12-02T12:04:03+00:00",
+   "seconds": 559.5,
+   "music": null,
+   "thumb": true,
+   "comment_pending": "Küçük test: yana lunge hangi düzlemde yapılır? Cevabını yaz, sonra programındaki en sevdiğin hareketi de ekle!"
+  },
+  {
+   "id": "S-20261202-bench-omuz",
+   "kind": "short",
+   "topic_id": "G-bench-omuz",
+   "title": "Bench presste göğüs değil omuz mu yoruluyor?",
+   "video_id": "JgNnLLQrmn8",
+   "publish_at": "2026-12-02T15:00:00Z",
+   "uploaded_at": "2026-12-02T12:06:23+00:00",
+   "seconds": 24.6,
+   "music": null,
+   "thumb": null,
+   "comment_pending": "Bench presste en çok nereni hissediyorsun: göğüs, omuz, triceps? Yorumlara yaz!"
+  },
+  {
+   "id": "S-20261203-biceps-curl-duzlem",
+   "kind": "short",
+   "topic_id": "Q009",
+   "title": "Biceps curl hangi düzlemde yapılır?",
+   "video_id": "QolENszr3R8",
+   "publish_at": "2026-12-03T15:00:00Z",
+   "uploaded_at": "2026-12-02T12:08:29+00:00",
+   "seconds": 29.7,
+   "music": null,
+   "thumb": null,
+   "comment_pending": "Sen kaç saniyede bildin? Detaylı anlatım: https://youtu.be/_jdLmdpXYpA"
   }
  ]
 }
