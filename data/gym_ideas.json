@@ -9,7 +9,8 @@
  {
   "id": "G-deadlift-bel",
   "idea": "Deadliftte beli yuvarlamanın riski ve nötr omurga ipucu",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20261204-deadlift-bel"
  },
  {
   "id": "G-bench-omuz",
@@ -21,17 +22,20 @@
  {
   "id": "G-latpull-tutus",
   "idea": "Lat pulldownda tutuş genişliği neyi değiştirir?",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20261206-latpull-tutus"
  },
  {
   "id": "G-hipthrust-cene",
   "idea": "Hip thrustta çene ve kaburga pozisyonu kalçayı nasıl etkiler?",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20261208-hipthrust-cene"
  },
  {
   "id": "G-plank-kalca",
   "idea": "Plankta kalça düşüyorsa ne yapmalı?",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20261210-plank-kalca"
  },
  {
   "id": "G-isinma-5dk",

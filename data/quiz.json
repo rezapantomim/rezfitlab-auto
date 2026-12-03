@@ -133,7 +133,8 @@
   ],
   "source_note": "Transvers ve yatay seçenekleri aynı düzlemi ifade ediyor.",
   "long_topic": "T01",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20261205-yana-lunge-duzlem"
  },
  {
   "id": "Q011",
@@ -302,7 +303,8 @@
   ],
   "source_note": "Kök pozisyon ve ağır ağırlıkla ilgili görünüyor. Seçenekler ve anahtar hareket düzlemini soruyor.",
   "long_topic": "T01",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20261207-squat-duzlem"
  },
  {
   "id": "Q024",
@@ -328,7 +330,8 @@
   ],
   "source_note": "Transvers ve yatay aynı düzlemi ifade ediyor.",
   "long_topic": "T01",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20261209-yana-egilme-duzlem"
  },
  {
   "id": "Q026",

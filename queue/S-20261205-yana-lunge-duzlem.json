@@ -1,0 +1,101 @@
+{
+ "id": "S-20261205-yana-lunge-duzlem",
+ "kind": "short",
+ "short_type": "quiz",
+ "topic_id": "Q010",
+ "related_long_topic": "T01",
+ "publish_at": "2026-12-05T15:00:00Z",
+ "playlist": "quiz",
+ "quiz": {
+  "question": "Yana lunge hangi hareket düzleminde yapılır?",
+  "options": ["Transvers düzlem", "Sagittal düzlem", "Frontal düzlem", "Oblik düzlem"],
+  "answer": 2,
+  "explanation": "Vücut yana yer değiştirir; hareket, önü ve arkayı ayıran frontal düzlemde olur.",
+  "countdown_s": 4
+ },
+ "upload": {
+  "title": "Yana lunge hangi hareket düzleminde yapılır?",
+  "description": "Hareket düzlemleri sınav sorusu: yana lunge hangi düzlemde yapılır? Cevap, öne lunge ile farkı ve sık yapılan karışıklık 30 saniyede.\n\nDetaylı anlatım: {LONG_URL}",
+  "tags": [
+   "yana lunge",
+   "lateral lunge",
+   "hareket düzlemleri",
+   "frontal düzlem",
+   "anatomi",
+   "fitness eğitmenliği",
+   "fitness sınavı",
+   "bacak antrenmanı",
+   "hareket anatomisi",
+   "fitness quiz"
+  ],
+  "hashtags": ["#lunge", "#anatomi", "#shorts"],
+  "pinned_comment": "Sen kaç saniyede bildin? Detaylı anlatım: {LONG_URL}"
+ },
+ "sources": [
+  {"title": "OpenStax Anatomy and Physiology 2e — 1.6 Anatomical Terminology (body planes)", "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology"},
+  {"title": "OpenStax Anatomy and Physiology 2e — 9.5 Types of Body Movements", "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements"}
+ ],
+ "scenes": [
+  {
+   "title": "Soru",
+   "beats": [
+    {
+     "text": "Yana lunge hangi hareket düzleminde yapılır? Süren başladı!",
+     "visual": {"type": "keyword", "text": "Hangi düzlem?", "highlight": "düzlem"},
+     "sfx": "riser"
+    }
+   ]
+  },
+  {
+   "title": "Cevap",
+   "beats": [
+    {
+     "text": "Doğru cevap C: frontal düzlem.",
+     "visual": {"type": "diagram", "name": "planes", "text": "Frontal düzlem", "params": {"highlight": "frontal"}},
+     "sfx": "reveal"
+    },
+    {
+     "text": "Önden bak: bacak yana açılır, vücut sağa sola kayar. Bunlar frontal düzlemin hareketleridir.",
+     "visual": {
+      "type": "image",
+      "text": "Yana kayış",
+      "images": [
+       {"provider": "pixabay", "id": "1845759", "url": "https://pixabay.com/get/gad838593c2fe509c6cd34ded92d065b81c26d00683001f810adf3d7af26bda8961b0b4bdeb4e77d73e90e844b7580af27a82b89e2c62e826ceda3e773b31dbcf_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/exercise-fitness-lateral-lunges-1845759/", "checked": "man doing a lateral (side) lunge, front view, one knee bent and the other leg straight out to the side, white background"}
+      ]
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "Tuzak: öne lunge sagittal düzlemdedir. Yana lungede diz de bükülür, ama baskın hareket yanadır.",
+     "visual": {
+      "type": "split",
+      "left": "Yana: frontal",
+      "right": "Öne: sagittal",
+      "verdict": "none",
+      "images": [
+       {"provider": "pixabay", "id": "1845759", "url": "https://pixabay.com/get/gad838593c2fe509c6cd34ded92d065b81c26d00683001f810adf3d7af26bda8961b0b4bdeb4e77d73e90e844b7580af27a82b89e2c62e826ceda3e773b31dbcf_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/exercise-fitness-lateral-lunges-1845759/", "checked": "man doing a lateral (side) lunge, front view, white background"},
+       {"provider": "pixabay", "id": "2699780", "url": "https://pixabay.com/get/g45285e0d1c8e6c118eeeef8631d172185f49ac01407467eb26714ebf9f8e758df1062b6dde08eb5e6c90b8a303dbbac500ad69927820795e5275f65941a75c12_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/young-woman-girl-athletic-nature-2699780/", "checked": "woman in a forward lunge by a river, side view, front knee bent"}
+      ]
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "Detaylı anlatım kanalda. Sen kaç saniyede bildin? Yorumlara yaz!",
+     "visual": {
+      "type": "title",
+      "text": "Kaç saniyede?",
+      "highlight": "saniyede",
+      "icon": "timer",
+      "images": [
+       {"provider": "pixabay", "id": "4559346", "url": "https://pixabay.com/get/gd1f21dcc7c134841b5194eab63a4eba41f39bffdae49ee9e9c38f4c63f9d7641391f0dbca38a0e3fba1abf7f22de4c7706487d4836504c6f2f395e4954e7f917_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/remove-weight-loss-slim-diet-4559346/", "checked": "legs of a woman in black leggings and blue trainers in a lunge outdoors, no face"}
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.2, "notes": [
+  "Single correct answer: lateral lunge = dominant frontal plane (abduction/adduction, side-to-side displacement) - OpenStax 1.6/9.5. Options avoid the transvers/yatay duplicate.",
+  "Trap explained (knee flexion present but dominant displacement is lateral; forward lunge = sagittal). Question differs from earlier quiz Shorts."
+ ]}
+}

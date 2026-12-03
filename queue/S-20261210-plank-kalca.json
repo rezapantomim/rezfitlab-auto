@@ -1,0 +1,96 @@
+{
+ "id": "S-20261210-plank-kalca",
+ "kind": "short",
+ "short_type": "gym",
+ "topic_id": "G-plank-kalca",
+ "publish_at": "2026-12-10T15:00:00Z",
+ "playlist": "gym",
+ "upload": {
+  "title": "Plankta kalçan düşüyorsa ne yapmalısın?",
+  "description": "Plankta kalça düşüyorsa daha uzun durmak çözüm değil. Kalçayı sık, yeri it, gerekirse dizleri yere koy: kısa ama düz bir plank, uzun ama sarkık bir planktan iyidir.",
+  "tags": [
+   "plank",
+   "plank kalça düşmesi",
+   "doğru plank",
+   "plank hataları",
+   "plank nasıl yapılır",
+   "core antrenmanı",
+   "karın kasları",
+   "salon ipuçları",
+   "karın egzersizi",
+   "fitness"
+  ],
+  "hashtags": ["#plank", "#karınkası", "#shorts"],
+  "pinned_comment": "Doğru formda en uzun plank süren kaç saniye? Dürüst ol!"
+ },
+ "sources": [
+  {"title": "IJERPH (2020) — Influence of Abdominal Hollowing Maneuver on the Core Musculature Activation during the Prone Plank Exercise", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7600276/"},
+  {"title": "Topend Sports — Plank Test (protocol)", "url": "https://www.topendsports.com/testing/tests/plank.htm"}
+ ],
+ "scenes": [
+  {
+   "title": "Plankta kalça",
+   "beats": [
+    {
+     "text": "Plankta kalçan düşüyorsa, daha uzun durmak çözüm değil.",
+     "visual": {
+      "type": "image",
+      "text": "Kalça düşüyor mu?",
+      "images": [
+       {"provider": "pixabay", "id": "4910154", "url": "https://pixabay.com/get/g746f5e5b128cd2b55379976200142ba6613a34ebf0c57e44c98ac7316bde97266ad35913186b3e39e998cc613e16f7bf15e94583eb701ef80ad0676a06aec10e_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/young-woman-fitness-sports-figure-4910154/", "checked": "woman in a forearm plank on a red mat, side view, dark room"}
+      ]
+     },
+     "sfx": "impact"
+    },
+    {
+     "text": "Kalça düşünce bel çukuru artar ve karın kasları işi bırakır. Kronometre ilerler, ama plank çoktan bitmiştir.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "down", "label": "Kalça düşer"},
+       {"icon": "timer", "label": "Süre boşa"}
+      ]
+     }
+    },
+    {
+     "text": "Önce kalçanı sık ve kuyruk sokumunu hafifçe içeri al. Leğen kemiğin hafifçe geriye devrilsin.",
+     "visual": {
+      "type": "image",
+      "text": "Kalçayı sık",
+      "images": [
+       {"provider": "pixabay", "id": "5780931", "url": "https://pixabay.com/get/ga611b9c1dd642ec3bd086606a0cb33c4e5c4512cdecda438f742b2e68ca0893c780c032a1c05ff447c139565f5660476ff2518cbae1b977f391e837bd559fb50_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/yoga-elastic-band-squat-5780931/", "checked": "close-up of a woman's hips and thighs in black leggings, hands on hips, red resistance band above the knees, no face"}
+      ]
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "Ön kollarınla yeri it, dirseklerin omuzlarının altında kalsın. Çizgi yine bozuluyorsa dizlerini yere koy.",
+     "visual": {
+      "type": "exercise_card",
+      "text": "Plank düzeltme",
+      "cues": ["Kalçayı sık", "Yeri it", "Gerekirse dizler yerde"],
+      "images": [
+       {"provider": "pixabay", "id": "2793016", "url": "https://pixabay.com/get/g74f7283409d9d188a82f9606020f85d213517e165f55fc681e04ca6bb2909b80d15d6a225cbafae8618454e44e191a6feb571dfdd3dc4b335ada90bbe66685a4_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/plank-abs-sport-fitness-2793016/", "checked": "man in a forearm plank outdoors, side view, elbows under shoulders, straight body line"}
+      ]
+     }
+    },
+    {
+     "text": "Kısa ama düz bir plank, uzun ama sarkık bir planktan iyidir. Kalçan düşüyorsa, seti orada bitir.",
+     "visual": {
+      "type": "title",
+      "text": "Düz çizgi kazanır",
+      "highlight": "Düz",
+      "icon": "check",
+      "images": [
+       {"provider": "pixabay", "id": "9421835", "url": "https://pixabay.com/get/g73f2f8fdd29c90be909163055fbdfb722ce98d7c283e920ad8caf3963903b06d848169cc191cb44f1b3ef2a74a2d94fef45bf7a214b394784ee78251fb7ee599_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/women-fitness-plank-pose-portrait-9421835/", "checked": "woman holding a forearm plank on a light blue mat beside a pool, three-quarter front view"}
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.1, "notes": [
+  "Consistent with the 2026-12-05 plank long video; cues standard (glute squeeze, slight posterior pelvic tilt, push the floor, elbows under shoulders, knee regression).",
+  "No duration promises; loop line returns to the hook."
+ ]}
+}

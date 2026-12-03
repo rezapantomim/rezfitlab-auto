@@ -1,0 +1,97 @@
+{
+ "id": "S-20261207-squat-duzlem",
+ "kind": "short",
+ "short_type": "quiz",
+ "topic_id": "Q023",
+ "related_long_topic": "T01",
+ "publish_at": "2026-12-07T15:00:00Z",
+ "playlist": "quiz",
+ "quiz": {
+  "question": "Squatta baskın hareket düzlemi hangisidir?",
+  "options": ["Frontal düzlem", "Sagittal düzlem", "Transvers düzlem", "Oblik düzlem"],
+  "answer": 1,
+  "explanation": "Kalça ve diz öne-arkaya bükülüp açılır; fleksiyon ve ekstansiyon sagittal düzlemde olur.",
+  "countdown_s": 4
+ },
+ "upload": {
+  "title": "Squatta baskın hareket düzlemi hangisidir?",
+  "description": "Hareket düzlemleri sınav sorusu: squat hangi düzlemde yapılır? Cevap, yandan ve önden çekimin farkı 30 saniyede.\n\nDetaylı anlatım: {LONG_URL}",
+  "tags": [
+   "squat",
+   "hareket düzlemleri",
+   "sagittal düzlem",
+   "fleksiyon ekstansiyon",
+   "anatomi",
+   "fitness eğitmenliği",
+   "fitness sınavı",
+   "bacak antrenmanı",
+   "hareket anatomisi",
+   "fitness quiz"
+  ],
+  "hashtags": ["#squat", "#anatomi", "#shorts"],
+  "pinned_comment": "Sen kaç saniyede bildin? Detaylı anlatım: {LONG_URL}"
+ },
+ "sources": [
+  {"title": "OpenStax Anatomy and Physiology 2e — 1.6 Anatomical Terminology (body planes)", "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology"},
+  {"title": "OpenStax Anatomy and Physiology 2e — 9.5 Types of Body Movements", "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements"}
+ ],
+ "scenes": [
+  {
+   "title": "Soru",
+   "beats": [
+    {
+     "text": "Squatta baskın hareket düzlemi hangisidir? Süren başladı!",
+     "visual": {"type": "keyword", "text": "Hangi düzlem?", "highlight": "düzlem"},
+     "sfx": "riser"
+    }
+   ]
+  },
+  {
+   "title": "Cevap",
+   "beats": [
+    {
+     "text": "Doğru cevap B: sagittal düzlem.",
+     "visual": {"type": "diagram", "name": "planes", "text": "Sagittal düzlem", "params": {"highlight": "sagittal"}},
+     "sfx": "reveal"
+    },
+    {
+     "text": "Yandan bak: kalça, diz ve ayak bileği bükülür, sonra açılır. Fleksiyon ve ekstansiyon sagittal düzlemde olur.",
+     "visual": {
+      "type": "image",
+      "text": "Yandan bak",
+      "images": [
+       {"provider": "pixabay", "id": "3516208", "url": "https://pixabay.com/get/g703478b77fb5eb85c543a67adf14a7a73df4afb62a49ba5de9e67fa67dd19a5fbb5e667a2b1ce7752b5c81fd3c610cfbd8c0c7a2cc4fa11293e81408a4401cac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-lift-training-bodybuilding-3516208/", "checked": "woman in a barbell back squat inside a rack, side view, hips knees and ankles bent"}
+      ]
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "Önden çekim ise başka şeyi kontrol eder: dizlerin içe çöküp çökmediğini. Bu, frontal düzlemde kontrol demek.",
+     "visual": {
+      "type": "image",
+      "text": "Önden: diz kontrolü",
+      "images": [
+       {"provider": "pixabay", "id": "1282232", "url": "https://pixabay.com/get/g792b865a46c5874041247644e63c75b7a2b6853bc2ec23dc0812d72b51f3a777de8b4d14eb5a45ccf7accec6300176517318378e7714ff12367322a369b7405a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-person-power-strength-strong-1282232/", "checked": "man in a deep barbell back squat, front view, knees tracking over the feet, dark gym"}
+      ]
+     }
+    },
+    {
+     "text": "Detaylı anlatım kanalda. Sen kaç saniyede bildin? Yorumlara yaz!",
+     "visual": {
+      "type": "title",
+      "text": "Kaç saniyede?",
+      "highlight": "saniyede",
+      "icon": "timer",
+      "images": [
+       {"provider": "pixabay", "id": "1839086", "url": "https://pixabay.com/get/gb690adc18cb107d855245db0492373048c71f9103b767145e9384eae5e5af69bf935549ecf88260fa8717f450b7c1758a3ee9646a890f2d09065be721344a5ee_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/barbell-bodybuilding-effort-1839086/", "checked": "man in a barbell squat with the bar held at shoulder level, front view, dark gym"}
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.1, "notes": [
+  "Single correct answer: squat = hip/knee/ankle flexion-extension, dominant sagittal plane (OpenStax). Frontal-plane knee control from the front view correctly framed as control, not the dominant plane.",
+  "Question wording original; not repeated in history."
+ ]}
+}

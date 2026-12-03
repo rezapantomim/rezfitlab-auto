@@ -1,0 +1,97 @@
+{
+ "id": "S-20261209-yana-egilme-duzlem",
+ "kind": "short",
+ "short_type": "quiz",
+ "topic_id": "Q025",
+ "related_long_topic": "T01",
+ "publish_at": "2026-12-09T15:00:00Z",
+ "playlist": "quiz",
+ "quiz": {
+  "question": "Gövdeyi yana eğmek hangi düzlemde olur?",
+  "options": ["Sagittal düzlem", "Transvers düzlem", "Frontal düzlem", "Oblik düzlem"],
+  "answer": 2,
+  "explanation": "Gövde sağa sola eğilir; kaburga ile leğen aynı tarafta yaklaşır. Bu lateral fleksiyon frontal düzlemde olur.",
+  "countdown_s": 4
+ },
+ "upload": {
+  "title": "Gövdeyi yana eğmek hangi düzlemde olur?",
+  "description": "Hareket düzlemleri sınav sorusu: gövdeyi yana eğmek (lateral fleksiyon) hangi düzlemde olur? Cevap ve rotasyonla karışan tuzak 30 saniyede.\n\nDetaylı anlatım: {LONG_URL}",
+  "tags": [
+   "lateral fleksiyon",
+   "yana eğilme",
+   "hareket düzlemleri",
+   "frontal düzlem",
+   "omurga hareketleri",
+   "anatomi",
+   "fitness eğitmenliği",
+   "fitness sınavı",
+   "hareket anatomisi",
+   "fitness quiz"
+  ],
+  "hashtags": ["#anatomi", "#fitnesseğitmeni", "#shorts"],
+  "pinned_comment": "Sen kaç saniyede bildin? Detaylı anlatım: {LONG_URL}"
+ },
+ "sources": [
+  {"title": "OpenStax Anatomy and Physiology 2e — 1.6 Anatomical Terminology (body planes)", "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology"},
+  {"title": "OpenStax Anatomy and Physiology 2e — 9.5 Types of Body Movements (lateral flexion, rotation)", "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements"}
+ ],
+ "scenes": [
+  {
+   "title": "Soru",
+   "beats": [
+    {
+     "text": "Gövdeni yana eğdiğinde hangi düzlemde hareket edersin? Süren başladı!",
+     "visual": {"type": "keyword", "text": "Hangi düzlem?", "highlight": "düzlem"},
+     "sfx": "riser"
+    }
+   ]
+  },
+  {
+   "title": "Cevap",
+   "beats": [
+    {
+     "text": "Doğru cevap C: frontal düzlem.",
+     "visual": {"type": "diagram", "name": "planes", "text": "Frontal düzlem", "params": {"highlight": "frontal"}},
+     "sfx": "reveal"
+    },
+    {
+     "text": "Önden bak: eğildiğin tarafta kaburgaların ile leğen kemiğin birbirine yaklaşır. Buna lateral fleksiyon denir.",
+     "visual": {
+      "type": "image",
+      "text": "Yana eğilme",
+      "images": [
+       {"provider": "pixabay", "id": "9535291", "url": "https://pixabay.com/get/g3c82e48606dec4e2371e59ed0bf6240fb2201b7dfe2d81a4f5467ec017fc4b0110d8a95f9a397ed8466f709a453f6750c2a3510a23b190dfb130f9b50785d07b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-yoga-indoor-yoga-yogini-9535291/", "checked": "woman standing and bending her torso sideways with arms overhead, front view, dark background"}
+      ]
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "Tuzak: gövdeyi döndürmek rotasyondur ve transvers düzlemde olur. Eğilmek ile dönmek farklı hareketlerdir.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "person", "label": "Eğilme: frontal"},
+       {"icon": "rotate", "label": "Dönme: transvers"}
+      ]
+     }
+    },
+    {
+     "text": "Detaylı anlatım kanalda. Sen kaç saniyede bildin? Yorumlara yaz!",
+     "visual": {
+      "type": "title",
+      "text": "Kaç saniyede?",
+      "highlight": "saniyede",
+      "icon": "timer",
+      "images": [
+       {"provider": "pixabay", "id": "6958794", "url": "https://pixabay.com/get/ga99f069785b6f80d7b2ed6897695f88b69c4be090e83087f103906e6f6f1c063574767ecb3448c03853ee1e5b0a476b11d0e2d1f1896d21a5e7ed9799df51127_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-reaching-out-fitness-outdoor-6958794/", "checked": "woman outdoors on steps bending sideways with one arm reaching overhead, rear view"}
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.0, "notes": [
+  "Single correct answer: trunk lateral flexion = frontal plane; rotation = transverse plane (OpenStax 9.5). Options avoid transvers/yatay duplicate.",
+  "Ribs-pelvis approximation on the bending side matches the AHA concept without copying its wording."
+ ]}
+}

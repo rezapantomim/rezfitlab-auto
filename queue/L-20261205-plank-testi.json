@@ -1,0 +1,724 @@
+{
+ "id": "L-20261205-plank-testi",
+ "kind": "long",
+ "topic_id": "T22",
+ "publish_at": "2026-12-05T17:00:00Z",
+ "playlist": "exam",
+ "thumb_text": "Kaç Saniyesi Sayılır?",
+ "thumb_highlight": "Sayılır?",
+ "thumb_pose": "portrait-gym",
+ "upload": {
+  "title": "Plank Testi: Doğru Form, Süre Ölçümü ve En Sık Plank Hataları",
+  "description": "Plank testi neyi ölçer, kronometre ne zaman başlar, ne zaman durur? Bu videoda fitness eğitmenliği sınavında sorulan plank testini adım adım öğreniyorsun: izometrik kasılma, temas noktaları, doğru vücut çizgisi ve tek deneme kuralı. Sonra salonda en sık yapılan plank hatalarını ve süre yerine kaliteyi nasıl artıracağını görüyorsun.\n\n{CHAPTERS}\n\nKaynaklar:\nTopend Sports — Plank Test: https://www.topendsports.com/testing/tests/plank.htm\nBMC Sports Science, Medicine and Rehabilitation (2023) — Compensatory muscle activation and spinal curve changes in response to fatigue: https://pmc.ncbi.nlm.nih.gov/articles/PMC10103397/\nIJERPH (2020) — Influence of Abdominal Hollowing Maneuver on the Core Musculature Activation during the Prone Plank Exercise: https://pmc.ncbi.nlm.nih.gov/articles/PMC7600276/\nSchoenfeld ve ark. — An electromyographic comparison of a modified version of the plank with a long lever and posterior tilt versus the traditional plank exercise: https://www.researchgate.net/publication/267044597\n\n#plank #fitnesseğitmeni #karınkası",
+  "tags": [
+   "plank",
+   "plank testi",
+   "plank nasıl yapılır",
+   "doğru plank",
+   "plank hataları",
+   "ön kol plank",
+   "core antrenmanı",
+   "karın kasları",
+   "gövde dayanıklılığı",
+   "izometrik egzersiz",
+   "fitness eğitmenliği",
+   "fitness eğitmenliği sınavı",
+   "EREPS",
+   "fiziksel uygunluk testleri",
+   "yan plank",
+   "karın egzersizi",
+   "plank test",
+   "core workout"
+  ],
+  "hashtags": [
+   "#plank",
+   "#fitnesseğitmeni",
+   "#karınkası"
+  ],
+  "pinned_comment": "Dürüst ol: kalça düşmeden, doğru formda en uzun plank süren kaç saniye? Yorumlara yaz!"
+ },
+ "sources": [
+  {
+   "title": "Topend Sports — Plank Test (protocol)",
+   "url": "https://www.topendsports.com/testing/tests/plank.htm"
+  },
+  {
+   "title": "BMC Sports Science, Medicine and Rehabilitation (2023) — Compensatory muscle activation and spinal curve changes in response to fatigue among adolescent male athletes",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10103397/"
+  },
+  {
+   "title": "IJERPH (2020) — Influence of Abdominal Hollowing Maneuver on the Core Musculature Activation during the Prone Plank Exercise",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7600276/"
+  },
+  {
+   "title": "Schoenfeld et al. — EMG comparison of a long-lever posterior-tilt plank versus the traditional plank",
+   "url": "https://www.researchgate.net/publication/267044597"
+  }
+ ],
+ "scenes": [
+  {
+   "title": "İki dakikalık plank",
+   "layer": "hook",
+   "beats": [
+    {
+     "text": "Salonda biri iki dakika plank yapıp gururla ayağa kalkıyor. Ama dikkatli bakan biri, son kırk saniyede kalçasının çoktan yere doğru sarktığını fark etmişti.",
+     "visual": {
+      "type": "image",
+      "text": "İki dakika plank",
+      "images": [
+       {"provider": "pixabay", "id": "2793016", "url": "https://pixabay.com/get/g74f7283409d9d188a82f9606020f85d213517e165f55fc681e04ca6bb2909b80d15d6a225cbafae8618454e44e191a6feb571dfdd3dc4b335ada90bbe66685a4_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/plank-abs-sport-fitness-2793016/", "checked": "man in a forearm plank outdoors, side view, straight body line, sky background"}
+      ]
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "Peki o iki dakikanın kaç saniyesi gerçekten plank sayılır? Bu sorunun cevabı hem eğitmenlik sınavında hem de salonda tam olarak aynı yerden geliyor.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "timer", "label": "Süre?"},
+       {"icon": "question", "label": "Form?"}
+      ]
+     }
+    },
+    {
+     "text": "Bu videoda plank testini bir eğitmen gibi okumayı öğreneceksin: neyi ölçer, kronometre ne zaman başlar, ne zaman durur ve neden genellikle tek deneme yapılır.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {"provider": "pixabay", "id": "4610989", "url": "https://pixabay.com/get/g98f0832cf217ec284a474b4443f3acb0d821acbed95102a4a531266a8c3c6a3622e96dc0b78e245b79c223d065f673289586eabde2e6502cce5c864b8fcd523a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/time-management-schedule-business-4610989/", "checked": "a hand holding up a silver stopwatch against a dark blue network background", "caption": "Süre"},
+       {"provider": "pixabay", "id": "5807825", "url": "https://pixabay.com/get/ga705a2f76d4dd58893e514e93eb58c361811e668faa66a1e5ba45ad6c17805ced1f6e62485e41c3bd80c495f3b8ca65a6315f18eab4ae8725f6d8298de747d1b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-exercise-workout-5807825/", "checked": "trainer standing next to a woman doing a dumbbell curl, guiding her arm, white background", "caption": "Gözlem"},
+       {"provider": "pixabay", "id": "4910154", "url": "https://pixabay.com/get/g746f5e5b128cd2b55379976200142ba6613a34ebf0c57e44c98ac7316bde97266ad35913186b3e39e998cc613e16f7bf15e94583eb701ef80ad0676a06aec10e_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/young-woman-fitness-sports-figure-4910154/", "checked": "woman in a forearm plank on a red mat, side view, dark room, body in a straight line", "caption": "Form"}
+      ]
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "Bu konu sınavlarda sık çıkar, çünkü plank ekipman gerektirmeyen, her yerde uygulanabilen basit bir saha testidir. Ama basit olması, herkesin onu doğru ölçtüğü anlamına gelmez.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "check", "label": "Ekipman yok"},
+       {"icon": "warning", "label": "Doğru ölçüm?"}
+      ]
+     }
+    },
+    {
+     "text": "Sonra da aynı bilgiyi kendi antrenmanında nasıl kullanacağını göreceğiz. Çünkü testteki kurallar, aslında salonda en sık gördüğüm plank hatalarının listesi. Hadi başlayalım.",
+     "visual": {
+      "type": "title",
+      "text": "Sınav + Salon",
+      "highlight": "Salon",
+      "icon": "target",
+      "images": [
+       {"provider": "pixabay", "id": "2054729", "url": "https://pixabay.com/get/g05de1fca9a49ffe4dbb9353fa42e5a143ea86abc212b9e12be9db1503fa68bbe2416167852b6fd136d85dd1a6df5cbdeb000495cd13153f06ccbe1fdcc0cb181_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/plank-exercise-female-fitness-fit-2054729/", "checked": "woman in a straight-arm plank on her palms in a gym, rear three-quarter view, weight plates in the background"}
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Plank testi neyi ölçer?",
+   "layer": "exam",
+   "beats": [
+    {
+     "text": "Önce temel kavram. Plank izometrik bir egzersizdir. İzometrik, kasın kasıldığı ama boyunun neredeyse hiç değişmediği ve eklemin hareket etmediği kasılma demektir.",
+     "visual": {
+      "type": "keyword",
+      "text": "İzometrik kasılma",
+      "highlight": "İzometrik",
+      "images": [
+       {"provider": "pixabay", "id": "9421835", "url": "https://pixabay.com/get/g73f2f8fdd29c90be909163055fbdfb722ce98d7c283e920ad8caf3963903b06d848169cc191cb44f1b3ef2a74a2d94fef45bf7a214b394784ee78251fb7ee599_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/women-fitness-plank-pose-portrait-9421835/", "checked": "woman holding a forearm plank on a light blue mat beside a pool, three-quarter front view"}
+      ]
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "Kaslar vücudu yerçekimine karşı sabit tutmak için sürekli kuvvet üretir. Dışarıdan bakan biri ise sadece kıpırdamayan bir beden görür, ama içeride ciddi bir iş var.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "muscle", "label": "Kuvvet var"},
+       {"icon": "cross", "label": "Hareket yok"}
+      ]
+     }
+    },
+    {
+     "text": "Bunu izotonik kasılmayla karıştırma. Squatta inerken kas uzayarak çalışır, buna eksantrik denir. Kalkarken kısalarak çalışır, buna da konsantrik kasılma denir.",
+     "visual": {
+      "type": "diagram",
+      "name": "joint_action",
+      "text": "İzotonik: açı değişir",
+      "params": {"from": 170, "to": 70, "label": "Diz açısı değişir"}
+     }
+    },
+    {
+     "text": "Plankta ise dirsek, kalça ve diz açısı baştan sona aynı kalır. Hareket yok ama iş var. Sınavda izometrik kelimesini görünce bu sabit açıyı hatırla.",
+     "visual": {
+      "type": "diagram",
+      "name": "joint_action",
+      "text": "İzometrik: açı sabit",
+      "params": {"from": 90, "to": 90, "label": "Dirsek açısı sabit"}
+     }
+    },
+    {
+     "text": "Bu yüzden plank testi öncelikle gövde kaslarının dayanıklılığını gösterir. Yani bu kasların belirli bir pozisyonu, yorulana kadar ne kadar süre koruyabildiğini.",
+     "visual": {
+      "type": "image",
+      "text": "Gövde dayanıklılığı",
+      "images": [
+       {"provider": "pixabay", "id": "4351150", "url": "https://pixabay.com/get/g487552095e9e447f684a1d4f4edfee863a2ff2dc530a5e5fc23e81f3f84a1534f2ae551ae737d0c0d82edb28efe72bd7114d1ff314f474ad4604b90662b4d83f_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/fitness-press-sports-hall-workout-4351150/", "checked": "close-up of a woman's toned abdomen in a sports bra, hands on a bar, face not visible"}
+      ]
+     }
+    },
+    {
+     "text": "İlk sınav tuzağı tam burada. Uzun süre plank yapabilen birinin, salondaki en ağır kaldırışları da rahatça yapacağı diye bir kural yok.",
+     "visual": {
+      "type": "title",
+      "text": "Sınav tuzağı",
+      "highlight": "tuzağı",
+      "icon": "warning"
+     },
+     "sfx": "impact"
+    },
+    {
+     "text": "Plank süresi, o pozisyondaki dayanıklılığı anlatır. Tek tekrarda kaldırabileceğin en yüksek yükü, yani maksimal kuvveti ölçen bir test değildir.",
+     "visual": {
+      "type": "split",
+      "left": "Dayanıklılık",
+      "right": "Maksimal kuvvet",
+      "verdict": "left",
+      "images": [
+       {"provider": "pixabay", "id": "4910154", "url": "https://pixabay.com/get/g746f5e5b128cd2b55379976200142ba6613a34ebf0c57e44c98ac7316bde97266ad35913186b3e39e998cc613e16f7bf15e94583eb701ef80ad0676a06aec10e_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/young-woman-fitness-sports-figure-4910154/", "checked": "woman in a forearm plank on a red mat, side view, dark room, body in a straight line"},
+       {"provider": "pixabay", "id": "1282232", "url": "https://pixabay.com/get/g792b865a46c5874041247644e63c75b7a2b6853bc2ec23dc0812d72b51f3a777de8b4d14eb5a45ccf7accec6300176517318378e7714ff12367322a369b7405a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-person-power-strength-strong-1282232/", "checked": "man in a deep heavy barbell back squat, front view, dark gym"}
+      ]
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "Peki hangi kaslar çalışıyor? Karnın önünde rectus abdominis, yani düz karın kası. Yanlarda dış ve iç oblikler. En derinde de transversus abdominis var.",
+     "visual": {
+      "type": "image",
+      "layout": "card",
+      "images": [
+       {"provider": "wikimedia", "id": "Gray398.png", "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Gray398.png", "license": "Public domain", "credit": "", "page": "https://commons.wikimedia.org/wiki/File:Gray398.png", "checked": "Gray's Anatomy plate of the lower abdominal wall: rectus abdominis on the left, transversus in the middle, internal oblique on the right"}
+      ],
+      "labels": [
+       {"text": "Düz karın kası", "x": 13, "y": 42},
+       {"text": "Transversus", "x": 55, "y": 28},
+       {"text": "İç oblik", "x": 88, "y": 48}
+      ]
+     }
+    },
+    {
+     "text": "Bu kaslar, gövdenin ortadan aşağı doğru çökmesine karşı çalışır. Omuz kuşağı ve kalça kasları da baştan topuğa uzanan çizgiyi korumaya yardım eder.",
+     "visual": {
+      "type": "diagram",
+      "name": "body_map",
+      "text": "Çalışan bölgeler",
+      "params": {
+       "regions": ["core", "shoulders", "glutes"],
+       "labels": ["Karın", "Omuz", "Kalça"]
+      }
+     }
+    },
+    {
+     "text": "Her birinin ayrı bir görevi var. Transversus abdominis gövdeyi bir korse gibi sarar. Oblikler yana bükülmeye ve dönmeye karşı koyar. Düz karın kası ise belin çukurlaşmasına direnir.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "shield", "label": "Korse etkisi"},
+       {"icon": "rotate", "label": "Dönmeye direnç"},
+       {"icon": "down", "label": "Çökmeye direnç"}
+      ]
+     }
+    },
+    {
+     "text": "Sınavda plankta gövdeyi hangi kasların dengede tuttuğu sorulursa, aradığın cevap tek bir kas değil. Doğru cevap, merkez bölgenin kas grubudur.",
+     "visual": {
+      "type": "keyword",
+      "text": "Merkez kas grubu",
+      "highlight": "Merkez",
+      "images": [
+       {"provider": "pixabay", "id": "4351150", "url": "https://pixabay.com/get/g487552095e9e447f684a1d4f4edfee863a2ff2dc530a5e5fc23e81f3f84a1534f2ae551ae737d0c0d82edb28efe72bd7114d1ff314f474ad4604b90662b4d83f_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/fitness-press-sports-hall-workout-4351150/", "checked": "close-up of a woman's toned abdomen in a sports bra, hands on a bar, face not visible"}
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Doğru pozisyon ve süre ölçümü",
+   "layer": "exam",
+   "beats": [
+    {
+     "text": "Şimdi testin kendisine geçelim. Ön kol plankında yere değen noktalar ön kollar ve ayak parmak uçlarıdır. Vücudun geri kalanı havada, tek parça halinde durur.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {"provider": "pixabay", "id": "4910154", "url": "https://pixabay.com/get/g746f5e5b128cd2b55379976200142ba6613a34ebf0c57e44c98ac7316bde97266ad35913186b3e39e998cc613e16f7bf15e94583eb701ef80ad0676a06aec10e_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/young-woman-fitness-sports-figure-4910154/", "checked": "woman in a forearm plank on a red mat, side view: forearms on the left under the shoulders, toes on the right"}
+      ],
+      "labels": [
+       {"text": "Ön kollar", "x": 14, "y": 80},
+       {"text": "Ayak parmakları", "x": 90, "y": 76}
+      ]
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "Dizler, kalça ve göğüs yere değmez. Sınavda hangi bölümün yere temas etmediği sorulduğunda, doğru cevap genellikle bunlardan biridir.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "cross", "label": "Dizler"},
+       {"icon": "cross", "label": "Kalça"},
+       {"icon": "cross", "label": "Göğüs"}
+      ]
+     }
+    },
+    {
+     "text": "Bunu diğer versiyonlarla karıştırma. Eller üzerinde yapılan plankta temas noktası avuç içleridir. Kolaylaştırılmış versiyonda ise dizler de yere değer.",
+     "visual": {
+      "type": "split",
+      "left": "Eller üzerinde",
+      "right": "Ön kollar üzerinde",
+      "verdict": "none",
+      "images": [
+       {"provider": "pixabay", "id": "2054729", "url": "https://pixabay.com/get/g05de1fca9a49ffe4dbb9353fa42e5a143ea86abc212b9e12be9db1503fa68bbe2416167852b6fd136d85dd1a6df5cbdeb000495cd13153f06ccbe1fdcc0cb181_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/plank-exercise-female-fitness-fit-2054729/", "checked": "woman in a straight-arm plank on her palms in a gym, rear three-quarter view, weight plates in the background"},
+       {"provider": "pixabay", "id": "2793016", "url": "https://pixabay.com/get/g74f7283409d9d188a82f9606020f85d213517e165f55fc681e04ca6bb2909b80d15d6a225cbafae8618454e44e191a6feb571dfdd3dc4b335ada90bbe66685a4_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/plank-abs-sport-fitness-2793016/", "checked": "man in a forearm plank outdoors, side view, straight body line, sky background"}
+      ]
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "Soru ön kol plankı diyorsa, dirsekten bileğe kadar ön kolun tamamı yerdedir. Ellerin duruşu protokole göre değişebilir; asıl önemli olan dirseğin nerede durduğu.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "check", "label": "Ön kol yerde"},
+       {"icon": "target", "label": "Dirsek nerede?"}
+      ]
+     }
+    },
+    {
+     "text": "Dirsekler omuzların hemen altında durur. Yandan bakınca baş, sırt, kalça ve topuklar tek bir düz çizgi oluşturur. Ne tümsek var, ne de çukur.",
+     "visual": {
+      "type": "image",
+      "images": [
+       {"provider": "pixabay", "id": "2793016", "url": "https://pixabay.com/get/g74f7283409d9d188a82f9606020f85d213517e165f55fc681e04ca6bb2909b80d15d6a225cbafae8618454e44e191a6feb571dfdd3dc4b335ada90bbe66685a4_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/plank-abs-sport-fitness-2793016/", "checked": "man in a forearm plank outdoors, side view, elbows under shoulders, straight line from head to heels"}
+      ],
+      "labels": [
+       {"text": "Dirsek omuz altında", "x": 80, "y": 88},
+       {"text": "Düz çizgi", "x": 55, "y": 66}
+      ]
+     }
+    },
+    {
+     "text": "Bakış yere yöneliktir. Boyun gövdenin devamı gibi durur. Kişi başını kaldırıp karşıya bakmaz, başını aşağı da sarkıtmaz. Baş da çizginin bir parçasıdır.",
+     "visual": {
+      "type": "title",
+      "text": "Bakış yere",
+      "highlight": "yere",
+      "icon": "eye",
+      "images": [
+       {"provider": "pixabay", "id": "9421835", "url": "https://pixabay.com/get/g73f2f8fdd29c90be909163055fbdfb722ce98d7c283e920ad8caf3963903b06d848169cc191cb44f1b3ef2a74a2d94fef45bf7a214b394784ee78251fb7ee599_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/women-fitness-plank-pose-portrait-9421835/", "checked": "woman holding a forearm plank on a light blue mat beside a pool, three-quarter front view"}
+      ]
+     }
+    },
+    {
+     "text": "Kronometre ne zaman başlar? Kişi doğru pozisyona girdiği anda. Yere yerleşirken ve dirseklerini ayarlarken geçen saniyeler sonuca sayılmaz. Saymaya, çizgi oluştuğu anda başlarsın.",
+     "visual": {
+      "type": "stat",
+      "value": "0 sn",
+      "label": "Doğru pozisyon anı",
+      "icon": "timer",
+      "images": [
+       {"provider": "pixabay", "id": "4610989", "url": "https://pixabay.com/get/g98f0832cf217ec284a474b4443f3acb0d821acbed95102a4a531266a8c3c6a3622e96dc0b78e245b79c223d065f673289586eabde2e6502cce5c864b8fcd523a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/time-management-schedule-business-4610989/", "checked": "a hand holding up a silver stopwatch against a dark blue network background"}
+      ]
+     },
+     "sfx": "tick"
+    },
+    {
+     "text": "Peki ne zaman durur? Kişi düz çizgiyi artık koruyamadığında: kalça belirgin şekilde düşer ya da yükselir. Ya da kişi kendisi bırakır. Hangisi önce olursa, ölçüm orada biter.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "down", "label": "Kalça düşer"},
+       {"icon": "up", "label": "Kalça yükselir"},
+       {"icon": "cross", "label": "Kişi bırakır"}
+      ]
+     }
+    },
+    {
+     "text": "Kaydedilen değer toplam süre değil, doğru formda tutulan süredir. Baştaki örnekte form bozulduktan sonraki kırk saniye kayda hiç girmez.",
+     "visual": {
+      "type": "split",
+      "left": "Toplam süre",
+      "right": "Doğru form süresi",
+      "verdict": "right",
+      "images": [
+       {"provider": "pixabay", "id": "7683809", "url": "https://pixabay.com/get/gd7bca56631ccc4259476a9501cd26c886f406ebaff4fb58b1608fa420f73600163d363f8ced541f8a0a44c37de20ec80ed8cda836e00c5ee6757ce862c24ee0d_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/time-chronometer-chronograph-7683809/", "checked": "three analogue stopwatches on a black reflective surface"},
+       {"provider": "pixabay", "id": "2557453", "url": "https://pixabay.com/get/g05a0ebb7942c619c5df5ddeecd8f79d90fa5eb30d5afab0a38d0e0564f807aee493d10d77ad1224d8325f71a5055f56708eb20411f7236b91ab86d4f8533ff12_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/people-woman-yoga-mat-meditation-2557453/", "checked": "woman in a straight-arm plank on a pink mat, side view, white background, straight body line"}
+      ]
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "Tutarlı ölçüm için bitiş ölçütünü önceden belirle. Bazı uygulamalarda değerlendirici, kalça yaklaşık beş santimetre yukarı ya da aşağı kayınca ölçümü durdurur.",
+     "visual": {
+      "type": "stat",
+      "value": "5 cm",
+      "label": "Kalça sapması",
+      "icon": "warning",
+      "images": [
+       {"provider": "pixabay", "id": "5807825", "url": "https://pixabay.com/get/ga705a2f76d4dd58893e514e93eb58c361811e668faa66a1e5ba45ad6c17805ced1f6e62485e41c3bd80c495f3b8ca65a6315f18eab4ae8725f6d8298de747d1b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-exercise-workout-5807825/", "checked": "trainer standing next to a woman doing a dumbbell curl, guiding her arm, white background"}
+      ]
+     }
+    },
+    {
+     "text": "Değerlendirici kişiye yandan bakar, süreyi saniye olarak not eder ve mümkünse çektiği videoyla sonucu sonradan bir kez daha kontrol eder.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "eye", "label": "Yandan bak"},
+       {"icon": "timer", "label": "Saniye yaz"},
+       {"icon": "check", "label": "Videoyla kontrol"}
+      ]
+     }
+    },
+    {
+     "text": "Bir de deneme sayısı var. Bu tür protokollerde genellikle tek resmi deneme yapılır. Isınma ve harekete alışma turu, resmi ölçüme karışmaz.",
+     "visual": {
+      "type": "diagram",
+      "name": "timeline",
+      "text": "Test sırası",
+      "params": {
+       "points": [
+        {"t": "1", "label": "Isınma"},
+        {"t": "2", "label": "Alışma turu"},
+        {"t": "3", "label": "Resmi deneme"}
+       ]
+      }
+     }
+    },
+    {
+     "text": "Çünkü ikinci bir denemede, ilk denemenin yorgunluğu da sonuca karışır. Kaç deneme yapıldığını da rapora mutlaka yaz. Böylece aylar sonraki tekrar ölçümle adil bir karşılaştırma yapabilirsin.",
+     "visual": {
+      "type": "title",
+      "text": "Tek deneme",
+      "highlight": "Tek",
+      "icon": "check",
+      "images": [
+       {"provider": "pixabay", "id": "7683809", "url": "https://pixabay.com/get/gd7bca56631ccc4259476a9501cd26c886f406ebaff4fb58b1608fa420f73600163d363f8ced541f8a0a44c37de20ec80ed8cda836e00c5ee6757ce862c24ee0d_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/time-chronometer-chronograph-7683809/", "checked": "three analogue stopwatches on a black reflective surface"}
+      ]
+     }
+    },
+    {
+     "text": "Ölçüm koşullarını da sabit tut: aynı zemin, benzer bir saat, aynı ısınma ve mümkünse aynı değerlendirici. Koşullar değişirse iki ölçümü karşılaştırmak zorlaşır.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "calendar", "label": "Aynı koşullar"},
+       {"icon": "person", "label": "Aynı değerlendirici"}
+      ]
+     }
+    },
+    {
+     "text": "Son bir not: plank testi için herkesin kabul ettiği tek bir protokol yok. O yüzden kendini başkalarıyla değil, aynı protokolle ölçülen kendinle karşılaştır.",
+     "visual": {
+      "type": "keyword",
+      "text": "Kendinle karşılaştır",
+      "highlight": "Kendinle",
+      "images": [
+       {"provider": "pixabay", "id": "5807825", "url": "https://pixabay.com/get/ga705a2f76d4dd58893e514e93eb58c361811e668faa66a1e5ba45ad6c17805ced1f6e62485e41c3bd80c495f3b8ca65a6315f18eab4ae8725f6d8298de747d1b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-exercise-workout-5807825/", "checked": "trainer standing next to a woman doing a dumbbell curl, guiding her arm, white background"}
+      ]
+     }
+    },
+    {
+     "text": "Sonucu yorumlarken de dikkatli ol. Süren arttıysa, o pozisyondaki dayanıklılığın gelişmiş demektir. Ama bu tek başına sağlıklı bir bel garantisi değildir.",
+     "visual": {
+      "type": "image",
+      "text": "Süre arttı mı?",
+      "images": [
+       {"provider": "pixabay", "id": "396862", "url": "https://pixabay.com/get/g7a6d40a6554f6bc1bd64f85c286c195faed485d6985ecab361fce6bfd5ce8330317132cae572687923c0a17943c4c0054f2a00436b12b7d26b51d1dbefe5e367_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/stop-watch-watch-white-quick-dial-396862/", "checked": "close-up of a white stopwatch dial with black numbers, red 60 at the top"}
+      ]
+     }
+    },
+    {
+     "text": "Kısacası iyi bir değerlendirici şunu yapar: kuralı testten önce açıkça söyler, kişiyi yandan izler, form bozulduğu anda durdurur ve sonucu dürüstçe kaydeder.",
+     "visual": {
+      "type": "diagram",
+      "name": "timeline",
+      "text": "İyi değerlendirici",
+      "params": {
+       "points": [
+        {"t": "1", "label": "Kuralı söyle"},
+        {"t": "2", "label": "Yandan izle"},
+        {"t": "3", "label": "Durdur, kaydet"}
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "title": "Salonda en sık plank hataları",
+   "layer": "gym",
+   "beats": [
+    {
+     "text": "Gelelim salona. Testteki bitiş ölçütlerini hatırla. Aslında antrenmanda en sık gördüğüm plank hatalarının listesi de tam olarak bu. Hepsinin ortak noktası, düz çizginin kaybolması.",
+     "visual": {
+      "type": "image",
+      "text": "Sık hatalar",
+      "images": [
+       {"provider": "pixabay", "id": "2264825", "url": "https://pixabay.com/get/g6eb81ad3b6864ba3ea10af7d162f1b40718063948fa25359461c9b7bc265a02d347bcc8ea76bab31b640387c4dbb2b8e79c57eae740147ab5ed51c3b34dcaae4_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-woman-push-ups-wellness-2264825/", "checked": "man and woman side by side in a straight-arm plank / push-up position, dark studio"}
+      ]
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "Ama önce neden önemli olduğunu konuşalım. Squat ya da deadlift yaparken gövden sağlam bir sütun gibi durmalı. Plank, bu sertliği güvenli bir pozisyonda çalışmanın kolay bir yolu.",
+     "visual": {
+      "type": "image",
+      "text": "Sağlam gövde",
+      "images": [
+       {"provider": "pixabay", "id": "1282232", "url": "https://pixabay.com/get/g792b865a46c5874041247644e63c75b7a2b6853bc2ec23dc0812d72b51f3a777de8b4d14eb5a45ccf7accec6300176517318378e7714ff12367322a369b7405a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-person-power-strength-strong-1282232/", "checked": "man in a deep heavy barbell back squat, front view, upright braced torso, dark gym"}
+      ]
+     }
+    },
+    {
+     "text": "Birinci hata: kalça düşer ve bel çukuru artar. Karın kasları işi bırakmaya başlar, bel bölgesi de gereksiz yere gerilir. Bu genellikle setin sonunda, yorgunluk arttıkça olur.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "down", "label": "Kalça düşer"},
+       {"icon": "warning", "label": "Bel çukuru"}
+      ]
+     }
+    },
+    {
+     "text": "İkinci hata: kalça tavana doğru kalkar. Pozisyon kolaylaşır, süre uzar ama karın kasları işin önemli bir kısmını bırakır. Hedef, kalçanın omuz hizasında kalması.",
+     "visual": {
+      "type": "exercise_card",
+      "text": "Doğru plank",
+      "cues": ["Dirsek omuz altında", "Kalça omuz hizasında", "Bakış yere"],
+      "images": [
+       {"provider": "pixabay", "id": "2557453", "url": "https://pixabay.com/get/g05a0ebb7942c619c5df5ddeecd8f79d90fa5eb30d5afab0a38d0e0564f807aee493d10d77ad1224d8325f71a5055f56708eb20411f7236b91ab86d4f8533ff12_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/people-woman-yoga-mat-meditation-2557453/", "checked": "woman in a straight-arm plank on a pink mat, side view, white background, straight body line"}
+      ]
+     }
+    },
+    {
+     "text": "Üçüncü hata: omuzlar kulaklara doğru çöker ya da dirsekler omuzların çok önüne kaçar. O zaman göğüs çöker ve yük, omuz eklemine binmeye başlar.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "person", "label": "Omuz çökmesi"},
+       {"icon": "warning", "label": "Dirsek önde"}
+      ]
+     }
+    },
+    {
+     "text": "Düzeltmek için ön kollarını yere bastır ve yeri kendinden uzaklaştırıyormuş gibi düşün. Böylece omuz kuşağın aktif kalır, göğsün de çökmez.",
+     "visual": {
+      "type": "image",
+      "text": "Yeri it",
+      "images": [
+       {"provider": "pixabay", "id": "9421835", "url": "https://pixabay.com/get/g73f2f8fdd29c90be909163055fbdfb722ce98d7c283e920ad8caf3963903b06d848169cc191cb44f1b3ef2a74a2d94fef45bf7a214b394784ee78251fb7ee599_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/women-fitness-plank-pose-portrait-9421835/", "checked": "woman holding a forearm plank on a light blue mat beside a pool, forearms pressing into the mat"}
+      ]
+     }
+    },
+    {
+     "text": "Dördüncü hata: nefesi tutmak. Plankta da nefes alıp vermeye devam et. Kısa ve kontrollü nefesler yeterli; yüzün kızarana kadar nefesini tutma. Karnın sıkı, nefesin akışta kalsın.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "check", "label": "Nefes al"},
+       {"icon": "clock", "label": "Kontrollü ver"}
+      ]
+     }
+    },
+    {
+     "text": "En önemli ipucu: süreyi değil kaliteyi kovala. Kalçanı sık, kuyruk sokumunu hafifçe içeri al, böylece leğen kemiğin hafifçe geriye devrilsin.",
+     "visual": {
+      "type": "image",
+      "text": "Kalçayı sık",
+      "images": [
+       {"provider": "pixabay", "id": "5780931", "url": "https://pixabay.com/get/ga611b9c1dd642ec3bd086606a0cb33c4e5c4512cdecda438f742b2e68ca0893c780c032a1c05ff447c139565f5660476ff2518cbae1b977f391e837bd559fb50_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/yoga-elastic-band-squat-5780931/", "checked": "close-up of a woman's hips and thighs in black leggings, hands on hips, red resistance band above the knees, no face"}
+      ]
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "Araştırmalarda leğeni hafifçe geriye devirmek ya da karnı içeri çekmek, karın kaslarının aktivasyonunu standart planka göre artırdı. Aynı pozisyon, daha fazla iş.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "up", "label": "Daha fazla aktivasyon"},
+       {"icon": "muscle", "label": "Aynı pozisyon"}
+      ]
+     }
+    },
+    {
+     "text": "Yani kırk saniyelik kaliteli bir plank, iki dakikalık sarkık bir planktan çok daha değerlidir. Bu oyunda kronometre değil, düz çizgi kazanır.",
+     "visual": {
+      "type": "split",
+      "left": "Kaliteli kısa set",
+      "right": "Uzun sarkık set",
+      "verdict": "left",
+      "images": [
+       {"provider": "pixabay", "id": "2557453", "url": "https://pixabay.com/get/g05a0ebb7942c619c5df5ddeecd8f79d90fa5eb30d5afab0a38d0e0564f807aee493d10d77ad1224d8325f71a5055f56708eb20411f7236b91ab86d4f8533ff12_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/people-woman-yoga-mat-meditation-2557453/", "checked": "woman in a straight-arm plank on a pink mat, side view, white background, straight body line"},
+       {"provider": "pixabay", "id": "4610989", "url": "https://pixabay.com/get/g98f0832cf217ec284a474b4443f3acb0d821acbed95102a4a531266a8c3c6a3622e96dc0b78e245b79c223d065f673289586eabde2e6502cce5c864b8fcd523a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/time-management-schedule-business-4610989/", "checked": "a hand holding up a silver stopwatch against a dark blue network background"}
+      ]
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "Form hâlâ bozuluyorsa planki kolaylaştır: dizlerini yere koy ya da ellerini sağlam bir sehpaya yasla. Doğru çizgiyi koruyabildiğin seviyeden başla. Kolay versiyonu doğru yapmak, zor versiyonu yanlış yapmaktan iyidir.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "down", "label": "Dizler yerde"},
+       {"icon": "up", "label": "Eller sehpada"}
+      ]
+     }
+    },
+    {
+     "text": "Tersine, plank artık sana kolay geliyorsa süreyi uzatmak yerine hareketi zorlaştır. Dirseklerini biraz daha öne al; kaldıraç uzadıkça karın kasları daha çok çalışır.",
+     "visual": {
+      "type": "exercise_card",
+      "text": "Zorlaştır",
+      "cues": ["Dirsekler biraz önde", "Tek ayak kaldır", "Kalçayı sık"],
+      "images": [
+       {"provider": "pixabay", "id": "2054729", "url": "https://pixabay.com/get/g05de1fca9a49ffe4dbb9353fa42e5a143ea86abc212b9e12be9db1503fa68bbe2416167852b6fd136d85dd1a6df5cbdeb000495cd13153f06ccbe1fdcc0cb181_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/plank-exercise-female-fitness-fit-2054729/", "checked": "woman in a straight-arm plank on her palms in a gym, rear three-quarter view, weight plates in the background"}
+      ]
+     }
+    },
+    {
+     "text": "Bir başka seçenek, plankta bir ayağını birkaç saniye yerden kaldırmak. Destek noktası azaldıkça gövden dönmemek için daha çok çalışır. Kalçanın yana kaymasına izin verme.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "minus", "label": "Bir destek az"},
+       {"icon": "rotate", "label": "Dönmeye direnç"}
+      ]
+     }
+    },
+    {
+     "text": "Yan plank da aynı mantıkla çalışır. Bu kez yanlardaki oblik kaslar daha çok devreye girer; programına güzel bir tamamlayıcı olur. Orada da kural aynı: kalça düşerse set biter.",
+     "visual": {
+      "type": "image",
+      "text": "Yan plank",
+      "images": [
+       {"provider": "pixabay", "id": "1327256", "url": "https://pixabay.com/get/g8ebac910201cbf659594bdc5980363760095d2602a1fd6bdd26eb74608d8d0454434739717a44e225e545ebdef7ca85ca59af8d51502c885f12a247c25065bdc_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/plank-fitness-muscular-exercising-1327256/", "checked": "woman in a straight-arm side plank on a green mat, top arm raised, dark background"}
+      ]
+     }
+    },
+    {
+     "text": "Peki plank programda nereye konur? Isınmanın sonunda kısa ve kaliteli bir set, gövdeni asıl antrenmana hazırlar. Ağır bir squat setinden hemen önce ise gövdeni yorgun bırakmamaya dikkat et.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "flame", "label": "Isınma sonu"},
+       {"icon": "warning", "label": "Ağır set öncesi"}
+      ]
+     }
+    },
+    {
+     "text": "Ve şunu unutma: plank sırasında belinde ya da omzunda ağrı hissediyorsan zorlamayı hemen bırak ve bir sağlık uzmanına danış. Ağrıyla süre kovalanmaz.",
+     "visual": {
+      "type": "keyword",
+      "text": "Ağrı varsa dur",
+      "highlight": "dur",
+      "icon": "warning",
+      "images": [
+       {"provider": "pixabay", "id": "4351150", "url": "https://pixabay.com/get/g487552095e9e447f684a1d4f4edfee863a2ff2dc530a5e5fc23e81f3f84a1534f2ae551ae737d0c0d82edb28efe72bd7114d1ff314f474ad4604b90662b4d83f_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/fitness-press-sports-hall-workout-4351150/", "checked": "close-up of a woman's toned abdomen in a sports bra, hands on a bar, face not visible"}
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Sınavda hatırla / Salonda uygula",
+   "layer": "summary",
+   "beats": [
+    {
+     "text": "Toparlayalım. Sınavda hatırla: plank izometrik bir dayanıklılık testidir ve kaydedilen süre, doğru formda tutulan süredir. Genellikle tek resmi deneme yapılır.",
+     "visual": {
+      "type": "list",
+      "text": "Sınavda hatırla",
+      "items": ["İzometrik test", "Doğru form süresi", "Tek resmi deneme"],
+      "images": [
+       {"provider": "pixabay", "id": "7683809", "url": "https://pixabay.com/get/gd7bca56631ccc4259476a9501cd26c886f406ebaff4fb58b1608fa420f73600163d363f8ced541f8a0a44c37de20ec80ed8cda836e00c5ee6757ce862c24ee0d_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/time-chronometer-chronograph-7683809/", "checked": "three analogue stopwatches on a black reflective surface"}
+      ]
+     },
+     "sfx": "reveal"
+    },
+    {
+     "text": "Temas noktaları ön kollar ve ayak parmak uçlarıdır. Kalça belirgin şekilde düşünce ya da yükselince kronometre durur. Dizler, kalça ve göğüs ise yere hiç değmez.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "check", "label": "Ön kol ve parmak"},
+       {"icon": "timer", "label": "Kalça kayarsa dur"}
+      ]
+     }
+    },
+    {
+     "text": "Salonda uygula: süre değil kalite. Kalçanı sık, ön kollarınla yeri it ve nefes almaya devam et. Kolaylaşınca süreyi değil, zorluğu artır.",
+     "visual": {
+      "type": "list",
+      "text": "Salonda uygula",
+      "items": ["Kalçayı sık", "Yeri it", "Nefes al"],
+      "images": [
+       {"provider": "pixabay", "id": "5780931", "url": "https://pixabay.com/get/ga611b9c1dd642ec3bd086606a0cb33c4e5c4512cdecda438f742b2e68ca0893c780c032a1c05ff447c139565f5660476ff2518cbae1b977f391e837bd559fb50_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/yoga-elastic-band-squat-5780931/", "checked": "close-up of a woman's hips and thighs in black leggings, hands on hips, red resistance band above the knees, no face"}
+      ]
+     }
+    },
+    {
+     "text": "Testte de antrenmanda da aynı soruyu sor: çizgi hâlâ düz mü? Cevap evetse devam. Cevap hayırsa, kronometre ne gösterirse göstersin, o set bitmiştir.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "question", "label": "Çizgi düz mü?"},
+       {"icon": "cross", "label": "Değilse set biter"}
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Senin süren kaç saniye?",
+   "layer": "cta",
+   "beats": [
+    {
+     "text": "Şimdi sıra sende: kalçan düşmeden, doğru formda en uzun plank süren kaç saniye? Dürüst ol ve yorumlara yaz. Bugün sayılan dört hatadan hangisini en çok yaptığını da ekle.",
+     "visual": {
+      "type": "title",
+      "text": "Senin süren?",
+      "highlight": "süren?",
+      "icon": "timer",
+      "images": [
+       {"provider": "pixabay", "id": "1327256", "url": "https://pixabay.com/get/g8ebac910201cbf659594bdc5980363760095d2602a1fd6bdd26eb74608d8d0454434739717a44e225e545ebdef7ca85ca59af8d51502c885f12a247c25065bdc_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/plank-fitness-muscular-exercising-1327256/", "checked": "woman in a straight-arm side plank on a green mat, top arm raised, dark background"}
+      ]
+     }
+    },
+    {
+     "text": "Fitness eğitmenliği sınavına hazırlanıyorsan, oynatma listesindeki diğer bölümlere de mutlaka göz at. Hareket düzlemlerinden hedef nabız hesabına kadar her konu orada. Bir sonraki videoda görüşürüz.",
+     "visual": {
+      "type": "image",
+      "text": "Sınav listesi",
+      "images": [
+       {"provider": "pixabay", "id": "2264825", "url": "https://pixabay.com/get/g6eb81ad3b6864ba3ea10af7d162f1b40718063948fa25359461c9b7bc265a02d347bcc8ea76bab31b640387c4dbb2b8e79c57eae740147ab5ed51c3b34dcaae4_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-woman-push-ups-wellness-2264825/", "checked": "man and woman side by side in a straight-arm plank / push-up position, dark studio"}
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.3, "notes": [
+  "HARD ok: protocol (forearms + toes, straight line, timing from correct position to loss of line or voluntary stop) matches Topend Sports; '5 cm' hip deviation from BMC SSMR 2023 intro (described as 'some practices'); single trial hedged with 'genellikle'; no-consensus point from the same paper.",
+  "Activation claim (posterior tilt / hollowing > standard plank) backed by IJERPH 2020 and Schoenfeld long-lever posterior-tilt EMG study; muscle roles (TVA, obliques anti-rotation/lateral flexion, RA anti-extension) are standard.",
+  "Safety: pain -> sağlık uzmanı; cues conservative; no norms or promises. Round 1 fix: removed unsourced hand-position claim.",
+  "Both layers + summary present; 1250+ words; no stock clips (Pexels key 401, Pixabay results irrelevant) - photos, diagrams and icons instead.",
+  "Soft: hook strong (2-minute sagging plank); several icon beats in a row-alternation; Gray398 has small English labels, covered by Turkish arrows."
+ ]}
+}

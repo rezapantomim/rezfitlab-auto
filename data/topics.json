@@ -46,7 +46,8 @@
   ],
   "gym_angle": "core dayanıklılığı, en sık plank hataları",
   "order": 3,
-  "status": "todo"
+  "status": "queued",
+  "episode": "L-20261205-plank-testi"
  },
  {
   "id": "T11",
@@ -60,7 +61,8 @@
   ],
   "gym_angle": "leg extension mı squat mı, rehabilitasyon ve performans",
   "order": 4,
-  "status": "todo"
+  "status": "queued",
+  "episode": "L-20261208-acik-kapali-zincir"
  },
  {
   "id": "T03",

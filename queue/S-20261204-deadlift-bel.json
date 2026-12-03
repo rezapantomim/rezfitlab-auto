@@ -1,0 +1,107 @@
+{
+ "id": "S-20261204-deadlift-bel",
+ "kind": "short",
+ "short_type": "gym",
+ "topic_id": "G-deadlift-bel",
+ "publish_at": "2026-12-04T15:00:00Z",
+ "playlist": "gym",
+ "upload": {
+  "title": "Deadliftte belin yuvarlanıyorsa sorun kurulumda olabilir",
+  "description": "Deadliftte bel neden yuvarlanır? Çoğu zaman sebep kurulum: bar ayaktan uzak, koltuk altları gevşek. Nötr omurga için üç basit kurulum ipucu 30 saniyede.",
+  "tags": [
+   "deadlift",
+   "deadlift teknik",
+   "deadlift bel",
+   "nötr omurga",
+   "deadlift nasıl yapılır",
+   "bel ağrısı deadlift",
+   "salon ipuçları",
+   "fitness",
+   "ağırlık antrenmanı",
+   "deadlift form"
+  ],
+  "hashtags": ["#deadlift", "#fitness", "#shorts"],
+  "pinned_comment": "Deadlift kurulumunda en çok hangisini unutuyorsun: barı yakın tutmayı mı, koltuk altlarını sıkmayı mı?"
+ },
+ "sources": [
+  {"title": "Low Back Biomechanics during Repetitive Deadlifts: A Narrative Review (IISE Trans Occup Ergon Hum Factors, 2022)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9837526/"},
+  {"title": "Spinal alignment during the deadlift measured with inertial sensors (PMC9528690)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9528690/"}
+ ],
+ "scenes": [
+  {
+   "title": "Deadlift ve bel",
+   "beats": [
+    {
+     "text": "Deadliftte belin yuvarlanıyorsa, sorun çoğu zaman belinde değil, kurulumunda.",
+     "visual": {
+      "type": "image",
+      "text": "Sorun kurulumda",
+      "images": [
+       {"provider": "pixabay", "id": "3330568", "url": "https://pixabay.com/get/gcbdff17d3a0f4b7c37dad41d4e20eb41bfefebe81f60f600ae18d3a69bd74443b11015087c3380e6f7d7084b012fdaef008612e2ebaaea3531bd20cf546c9ae3_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/people-man-adult-athlete-fitness-3330568/", "checked": "close-up of a lifter's hands gripping a loaded barbell on the floor, deadlift start, grey trainers, no face"}
+      ]
+     },
+     "sfx": "impact"
+    },
+    {
+     "text": "Bar ayaklarından uzaktaysa ve koltuk altların gevşekse, yük seni öne çeker ve sırtın kamburlaşır.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "warning", "label": "Bar uzakta"},
+       {"icon": "down", "label": "Sırt kamburlaşır"}
+      ]
+     }
+    },
+    {
+     "text": "Ağır deadliftte bele binen yük zaten yüksektir. Bu yüzden standart teknik nötr omurga ister.",
+     "visual": {
+      "type": "image",
+      "text": "Nötr omurga",
+      "images": [
+       {"provider": "pixabay", "id": "1925870", "url": "https://pixabay.com/get/g0254e9f2bf56bfbf45b0f0a5c6bcbe7afb93f730a4f9e6a368366c28830bffe9e4e3e9f499e1521c10e7d7242099d404dafe4a53e5f4bf930ec4e7480b7e6112_1280.png", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/vectors/spine-spine-side-health-side-1925870/", "checked": "vector illustration of a human spine from the side showing its natural curves, black background"}
+      ]
+     }
+    },
+    {
+     "text": "Barı ayak ortasının üzerine al, koltuk altlarını sıkıp barı bacaklarına yakın tut, göğsünü hafifçe kaldır.",
+     "visual": {
+      "type": "exercise_card",
+      "text": "Deadlift kurulumu",
+      "cues": ["Bar ayak ortasında", "Koltuk altı sıkı", "Göğüs hafif yukarı"],
+      "images": [
+       {"provider": "pixabay", "id": "375482", "url": "https://pixabay.com/get/g57ae434ef5b0b15f20e92f8c63be79311247f36ee9bc37736e29ed18b3d75c55a8a83179bb7f63da00caa45b55cbf25d3a869b6530456143c5cf1e72b8ed04fa_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/barbell-crossfit-lifting-gym-375482/", "checked": "feet in red shoes standing right behind a loaded barbell on the gym floor, deadlift setup"}
+      ]
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "Hâlâ yuvarlanıyorsa yük ağırdır, azalt. Ağrı varsa bir sağlık uzmanına danış.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "minus", "label": "Yükü azalt"},
+       {"icon": "cross", "label": "Ağrıda uzmana"}
+      ]
+     }
+    },
+    {
+     "text": "Kurulum doğruysa sırt düz kalır. Bir dahaki sette, önce kurulumu kontrol et.",
+     "visual": {
+      "type": "title",
+      "text": "Önce kurulum",
+      "highlight": "kurulum",
+      "icon": "check",
+      "images": [
+       {"provider": "pixabay", "id": "828741", "url": "https://pixabay.com/get/g3e6a1915a80e571fe242beb70d64d0e17992381f5155f95468ec1337e008460c3eb1e6cadf555eeb42108b3eb2b80ad1d50b53863a4d3351036f69de9786f7dd_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/training-rmuscles-back-shoulders-828741/", "checked": "woman seen from behind in a sports bra, muscular back and shoulders, dark gym, face not visible"}
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 7.9, "notes": [
+  "Claims kept conservative: heavy deadlifts load the lower back highly (PMC9837526 review); neutral spine presented as the standard technique, not as an injury guarantee (evidence on flexion tolerance is debated).",
+  "Cues standard (bar over mid-foot, lats tight / bar close, chest slightly up); pain -> sağlık uzmanı; reduce load if rounding persists.",
+  "Hook = surprising claim, loop line returns to 'kurulum'. Photos: no logos/faces."
+ ]}
+}

@@ -1,0 +1,96 @@
+{
+ "id": "S-20261206-latpull-tutus",
+ "kind": "short",
+ "short_type": "gym",
+ "topic_id": "G-latpull-tutus",
+ "publish_at": "2026-12-06T15:00:00Z",
+ "playlist": "gym",
+ "upload": {
+  "title": "Lat pulldownda geniş tutuş sırtı genişletir mi?",
+  "description": "Lat pulldownda tutuş genişliği neyi değiştirir? Araştırmalara göre latissimus aktivitesi tutuşlar arasında çok farklı değil. Asıl fark yaratan hareket kalitesi: barı üst göğse çek, gövdeni sallama.",
+  "tags": [
+   "lat pulldown",
+   "lat pulldown tutuş",
+   "geniş tutuş",
+   "dar tutuş",
+   "sırt antrenmanı",
+   "kanat kası",
+   "latissimus dorsi",
+   "salon ipuçları",
+   "sırt genişletme",
+   "fitness"
+  ],
+  "hashtags": ["#latpulldown", "#sırtantrenmanı", "#shorts"],
+  "pinned_comment": "Sen lat pulldownda hangi tutuşu kullanıyorsun: geniş mi, omuz genişliği mi?"
+ },
+ "sources": [
+  {"title": "Andersen et al. (2014) — Electromyographic comparison of lat pull-down with three pronated grip widths (PubMed 24662157)", "url": "https://pubmed.ncbi.nlm.nih.gov/24662157/"},
+  {"title": "Lusk, Hale & Russell (2010), J Strength Cond Res — Grip width and forearm orientation effects on muscle activity during the lat pull-down", "url": "https://pubmed.ncbi.nlm.nih.gov/20543740/"}
+ ],
+ "scenes": [
+  {
+   "title": "Lat pulldown tutuşu",
+   "beats": [
+    {
+     "text": "Lat pulldownda geniş tutuş sırtını daha çok genişletir mi? Çoğu kişi öyle sanıyor.",
+     "visual": {
+      "type": "image",
+      "text": "Geniş tutuş?",
+      "images": [
+       {"provider": "pixabay", "id": "9248942", "url": "https://pixabay.com/get/g26c808a20dcf8fb6d3ef3cbe31e048915db6f2252ffa3206d349fc22d1ef5a539335302a9c21be771b554ac878dbe9a75d449d484cdb1d9cb46b7602c80e8705_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-simulators-fitness-9248942/", "checked": "woman standing at a lat pulldown machine holding the bar overhead with a wide grip, gym with dumbbells"}
+      ]
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "Araştırmalar farklı tutuş genişliklerinde kanat kası aktivitesini genel olarak birbirine yakın buldu.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "chart", "label": "Benzer aktivasyon"},
+       {"icon": "question", "label": "Efsane mi?"}
+      ]
+     }
+    },
+    {
+     "text": "Bir çalışmada geniş tutuş, dar tutuşa göre yalnızca indirme fazında biraz daha yüksek aktivite gösterdi. Fark küçüktü.",
+     "visual": {
+      "type": "image",
+      "text": "Küçük fark",
+      "images": [
+       {"provider": "pixabay", "id": "2227803", "url": "https://pixabay.com/get/gf95ba894cc5f3219839055065fc322f1ea0d8db92adb3b6bdd08de87bb782e8860829bf3ea69fc7fecae27336b24a37746f90e5b7cd44ecbffbe3c753df9ea3b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-sport-fitness-muscle-girl-2227803/", "checked": "woman seen from behind at a lat pulldown machine, wide bar overhead, dark stylised background"}
+      ]
+     }
+    },
+    {
+     "text": "Asıl farkı hareket kalitesi yaratır: barı üst göğsüne çek, göğsünü hafifçe kaldır, gövdeni sallama.",
+     "visual": {
+      "type": "exercise_card",
+      "text": "Lat pulldown",
+      "cues": ["Üst göğse çek", "Göğüs hafif yukarı", "Sallanma yok"],
+      "images": [
+       {"provider": "pixabay", "id": "2664707", "url": "https://pixabay.com/get/g8a771e10326e9c09cbeafcff5a908e88579b0d9fbffb3118c29e045048c211ed59def014f0e16c4429022230a2cc3cff62849a20de7858db19ea6952b97ecfe3_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/hls-lotus-maria-2664707/", "checked": "woman seated at a lat pulldown machine pulling the bar down toward her upper chest, side view"}
+      ]
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "Omzunu rahatsız etmeyen, tam açıklıkla çekebildiğin tutuşu seç. Sırrı tutuşta değil, temiz tekrarda ara.",
+     "visual": {
+      "type": "title",
+      "text": "Temiz tekrar",
+      "highlight": "Temiz",
+      "icon": "check",
+      "images": [
+       {"provider": "pixabay", "id": "3746910", "url": "https://pixabay.com/get/ge0bd755b3223abaf80147454a6b4763997d6965b2a3596506db2d51e021254572f64e0c5ffd5a36a4df07c9d908f9234752912050da9c455dc0b66488fe66967_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/pull-ups-sports-weight-training-3746910/", "checked": "close-up of two hands gripping a bar from above, wristbands, autumn trees behind"}
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.0, "notes": [
+  "Re-verified Andersen 2014 (PubMed 24662157): similar lat activation across 1-2x biacromial grips; wide > narrow only in the eccentric phase. Round 1 fix: added 'dar tutuşa göre' for precision.",
+  "Cue standard (pull to upper chest, chest slightly up, no swinging); advice = pain-free full-range grip. Myth hook with loop."
+ ]}
+}

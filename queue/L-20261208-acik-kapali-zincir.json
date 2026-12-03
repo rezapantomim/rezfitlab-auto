@@ -1,0 +1,654 @@
+{
+ "id": "L-20261208-acik-kapali-zincir",
+ "kind": "long",
+ "topic_id": "T11",
+ "publish_at": "2026-12-08T17:00:00Z",
+ "playlist": "exam",
+ "thumb_text": "Ayak Yerde mi Havada mı?",
+ "thumb_highlight": "Havada",
+ "thumb_pose": "arms-folded",
+ "upload": {
+  "title": "Açık Zincir mi Kapalı Zincir mi? Egzersiz Seçimi (Sınav + Salon)",
+  "description": "Açık zincir ve kapalı zincir egzersiz arasındaki fark tek bir soruda gizli: elin ya da ayağın sabit mi, serbest mi? Bu videoda fitness eğitmenliği sınavında sorulan kinetik zincir tanımını, distal segment kavramını ve üç klasik sınav tuzağını öğreniyorsun. Sonra squat, leg extension, şınav, bench press, barfiks ve lat pulldown ile bu bilgiyi programına nasıl uygulayacağını görüyorsun.\n\n{CHAPTERS}\n\nKaynaklar:\nEscamilla ve ark. (1998), Medicine & Science in Sports & Exercise — Biomechanics of the knee during closed kinetic chain and open kinetic chain exercises: https://pubmed.ncbi.nlm.nih.gov/9565938/\nPamboris ve ark. (2024), Frontiers in Sports and Active Living — open vs closed kinetic chain exercises, systematic review: https://www.frontiersin.org/articles/10.3389/fspor.2024.1416690/full\nPhysiopedia — Kinetic Chain: https://www.physio-pedia.com/Kinetic_Chain\n\n#kinetikzincir #fitnesseğitmeni #antrenman",
+  "tags": [
+   "açık zincir",
+   "kapalı zincir",
+   "açık kinetik zincir",
+   "kapalı kinetik zincir",
+   "kinetik zincir",
+   "distal segment",
+   "squat",
+   "leg extension",
+   "bench press",
+   "lat pulldown",
+   "barfiks",
+   "şınav",
+   "diz sağlığı",
+   "ön çapraz bağ",
+   "fitness eğitmenliği",
+   "fitness eğitmenliği sınavı",
+   "EREPS",
+   "antrenman programı",
+   "open kinetic chain",
+   "closed kinetic chain"
+  ],
+  "hashtags": [
+   "#kinetikzincir",
+   "#fitnesseğitmeni",
+   "#antrenman"
+  ],
+  "pinned_comment": "Küçük test: lat pulldown açık zincir mi, kapalı zincir mi? Cevabını ve nedenini yorumlara yaz!"
+ },
+ "sources": [
+  {
+   "title": "Escamilla et al. (1998), Med Sci Sports Exerc — Biomechanics of the knee during closed kinetic chain and open kinetic chain exercises",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9565938/"
+  },
+  {
+   "title": "Pamboris et al. (2024), Frontiers in Sports and Active Living — open vs closed kinetic chain exercises (systematic review)",
+   "url": "https://www.frontiersin.org/articles/10.3389/fspor.2024.1416690/full"
+  },
+  {
+   "title": "Physiopedia — Kinetic Chain",
+   "url": "https://www.physio-pedia.com/Kinetic_Chain"
+  }
+ ],
+ "scenes": [
+  {
+   "title": "Ayak yerde mi, havada mı?",
+   "layer": "hook",
+   "beats": [
+    {
+     "text": "Squat ve leg extension. İkisi de ön bacağı, yani quadriceps kasını çalıştırır. Ama biri kapalı zincir, diğeri açık zincir bir egzersizdir ve bu fark sınavlarda çok sık sorulur.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {"provider": "pixabay", "id": "1282232", "url": "https://pixabay.com/get/g792b865a46c5874041247644e63c75b7a2b6853bc2ec23dc0812d72b51f3a777de8b4d14eb5a45ccf7accec6300176517318378e7714ff12367322a369b7405a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-person-power-strength-strong-1282232/", "checked": "man in a deep barbell back squat, front view, feet flat on the floor, dark gym", "caption": "Squat"},
+       {"provider": "pixabay", "id": "7200528", "url": "https://pixabay.com/get/g684ac025331f9c6e00bc12abddb0b2e61244b785652e98236f4dde515752fac8128bc5848be76c55a1c0dad400895b8b9f13a4b96aadc9a4748366b8f3d050ac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-leg-day-exercise-fitness-7200528/", "checked": "woman seated on a leg extension machine, shins under the roller pad, feet in the air, bright gym", "caption": "Leg extension"}
+      ]
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "Peki bu açık ve kapalı ne anlatıyor? Ağırlığın büyüklüğünü mü, eklem sayısını mı, yoksa hareketin düzlemini mi? Üçü de çok yaygın, ama yanlış cevaplar.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "scale", "label": "Ağırlık?"},
+       {"icon": "bone", "label": "Eklem sayısı?"},
+       {"icon": "rotate", "label": "Düzlem?"}
+      ]
+     }
+    },
+    {
+     "text": "Doğru cevap tek bir soruda gizli: elin ya da ayağın sabit mi, serbest mi? Şınav ile bench press bile, birbirine çok benzese de bu yüzden farklı gruplara girer.",
+     "visual": {
+      "type": "split",
+      "left": "Şınav",
+      "right": "Bench press",
+      "verdict": "none",
+      "images": [
+       {"provider": "pixabay", "id": "2054729", "url": "https://pixabay.com/get/g05de1fca9a49ffe4dbb9353fa42e5a143ea86abc212b9e12be9db1503fa68bbe2416167852b6fd136d85dd1a6df5cbdeb000495cd13153f06ccbe1fdcc0cb181_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/plank-exercise-female-fitness-fit-2054729/", "checked": "woman in a push-up / straight-arm plank position on her palms in a gym, hands fixed on the floor"},
+       {"provider": "pixabay", "id": "9180669", "url": "https://pixabay.com/get/gea9103571286227a2db689860121f583b03bb93de89d536bc29e212d68998355f763f99c846f68e4c5041f7a90dfb7b49710c42732ac6f522477fded376e7a55_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/fitness-exercise-men-work-out-gym-9180669/", "checked": "man lying on a bench doing a barbell bench press while a spotter stands behind, bright gym"}
+      ]
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "Bu videoda önce sınavda istenen tanımı ve en sık düşülen tuzakları göreceğiz. Sonra da bu bilginin antrenman programını nasıl değiştirdiğine bakacağız. Sonunda da kısa bir test seni bekliyor.",
+     "visual": {
+      "type": "title",
+      "text": "Uç nokta sabit mi?",
+      "highlight": "sabit",
+      "icon": "question"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Kinetik zincir ve distal segment",
+   "layer": "exam",
+   "beats": [
+    {
+     "text": "Önce kavram. Kinetik zincir, vücut bölümlerinin eklemlerle birbirine bağlanıp bir zincir gibi çalışması demektir. Bir halka hareket edince, komşu halkalar da bundan etkilenir.",
+     "visual": {
+      "type": "image",
+      "text": "Bağlı halkalar",
+      "images": [
+       {"provider": "pixabay", "id": "3516208", "url": "https://pixabay.com/get/g703478b77fb5eb85c543a67adf14a7a73df4afb62a49ba5de9e67fa67dd19a5fbb5e667a2b1ce7752b5c81fd3c610cfbd8c0c7a2cc4fa11293e81408a4401cac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-lift-training-bodybuilding-3516208/", "checked": "woman in a barbell back squat inside a rack, side view, ankles knees and hips all bent"}
+      ]
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "Ayak, baldır, uyluk ve leğen; her biri bir bölüm, aralarındaki eklemler de bağlantı noktaları. Açık ve kapalı zincir sınıflaması, bu zincirin en uç noktasına bakar.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "bone", "label": "Bölüm"},
+       {"icon": "rotate", "label": "Eklem"},
+       {"icon": "plus", "label": "Zincir"}
+      ]
+     }
+    },
+    {
+     "text": "Bu uç noktaya distal segment denir. Distal, gövdeden uzak demektir. Bacakta distal segment ayak ve baldır, kolda ise el ve ön koldur. Bütün sınıflama bu uç noktanın ne yaptığına bakar.",
+     "visual": {
+      "type": "keyword",
+      "text": "Distal segment",
+      "highlight": "Distal",
+      "images": [
+       {"provider": "pixabay", "id": "1678992", "url": "https://pixabay.com/get/g38a4a72d94f6aad6ff7a95e6532fcbb91cc100c49e5a374a8b08173fae1b9147ddfa0e0a317b1113c3373526d60ac9ea95bc1d35c300d3a29ac7f5a4a0b008f2_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/soccer-ball-sports-goal-kick-1678992/", "checked": "lower legs and boots of a football player kicking a ball on grass, no face visible"}
+      ]
+     }
+    },
+    {
+     "text": "Bu sınıflama, 1955'te ortopedi uzmanı Arthur Steindler'in kinesiyoloji çalışmalarına dayanır. Steindler, uç segment ciddi bir dirençle karşılaştığında zincirin kapalı sayılacağını söylemişti.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "calendar", "label": "1955"},
+       {"icon": "person", "label": "Steindler"}
+      ]
+     }
+    },
+    {
+     "text": "Açık zincirde distal segment serbesttir ve boşlukta hareket eder. Leg extension'da ayak bileğin pedalla birlikte yukarı kalkar, ayak hiçbir yere sabitlenmez.",
+     "visual": {
+      "type": "diagram",
+      "name": "kinetic_chain",
+      "params": {"mode": "open", "openExample": "Leg extension: ayak serbest"}
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "Bu yüzden leg extension klasik bir açık zincir örneğidir. Hareket neredeyse tamamen diz ekleminde olur ve quadriceps kası tek başına öne çıkar.",
+     "visual": {
+      "type": "image",
+      "text": "Ayak serbest",
+      "images": [
+       {"provider": "pixabay", "id": "7200528", "url": "https://pixabay.com/get/g684ac025331f9c6e00bc12abddb0b2e61244b785652e98236f4dde515752fac8128bc5848be76c55a1c0dad400895b8b9f13a4b96aadc9a4748366b8f3d050ac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-leg-day-exercise-fitness-7200528/", "checked": "woman seated on a leg extension machine, shins under the roller pad, feet in the air, bright gym"}
+      ]
+     }
+    },
+    {
+     "text": "Benzer örnekler: leg curl, biceps curl ve yana açış. Hepsinde el ya da ayak boşlukta serbestçe hareket eder, gövde ise yerinde kalır. Ağırlığı hareket ettiren, uzvun kendisidir.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "dumbbell", "label": "Biceps curl"},
+       {"icon": "lift", "label": "Leg curl"},
+       {"icon": "person", "label": "Yana açış"}
+      ]
+     }
+    },
+    {
+     "text": "Kapalı zincirde ise distal segment sabittir. Squatta ayakların yere basar ve yerinden oynamaz. Hareket eden, ayağın üzerindeki vücudun kendisidir.",
+     "visual": {
+      "type": "diagram",
+      "name": "kinetic_chain",
+      "params": {"mode": "closed", "closedExample": "Squat: ayak yerde sabit"}
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "Ayak sabitlenince bir eklemi hareket ettirmek, diğerlerini de harekete zorlar. Squatta dizini bükmeye başladığın anda ayak bileğin ve kalçan da onunla birlikte bükülür.",
+     "visual": {
+      "type": "image",
+      "text": "Ayak sabit",
+      "images": [
+       {"provider": "pixabay", "id": "1282232", "url": "https://pixabay.com/get/g792b865a46c5874041247644e63c75b7a2b6853bc2ec23dc0812d72b51f3a777de8b4d14eb5a45ccf7accec6300176517318378e7714ff12367322a369b7405a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-person-power-strength-strong-1282232/", "checked": "man in a deep barbell back squat, front view, feet flat on the floor, dark gym"}
+      ]
+     }
+    },
+    {
+     "text": "Sınavda kapalı zincir squatta kaç eklemin birlikte çalıştığı sorulursa cevap birden fazladır: en az üç büyük eklem, yani ayak bileği, diz ve kalça.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "check", "label": "Ayak bileği"},
+       {"icon": "check", "label": "Diz"},
+       {"icon": "check", "label": "Kalça"}
+      ]
+     }
+    },
+    {
+     "text": "Diğer kapalı zincir örnekleri: lunge, şınav ve barfiks. Şınavda ellerin yerde, barfikste ellerin barda sabittir; hareket eden, gövdenin kendisidir.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {"provider": "pixabay", "id": "2699780", "url": "https://pixabay.com/get/g45285e0d1c8e6c118eeeef8631d172185f49ac01407467eb26714ebf9f8e758df1062b6dde08eb5e6c90b8a303dbbac500ad69927820795e5275f65941a75c12_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/young-woman-girl-athletic-nature-2699780/", "checked": "woman in a forward lunge by a river, side view, both feet on the ground", "caption": "Lunge"},
+       {"provider": "pixabay", "id": "2557453", "url": "https://pixabay.com/get/g05a0ebb7942c619c5df5ddeecd8f79d90fa5eb30d5afab0a38d0e0564f807aee493d10d77ad1224d8325f71a5055f56708eb20411f7236b91ab86d4f8533ff12_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/people-woman-yoga-mat-meditation-2557453/", "checked": "woman in a push-up top position on a pink mat, side view, hands on the floor, white background", "caption": "Şınav"},
+       {"provider": "pixabay", "id": "5865453", "url": "https://pixabay.com/get/g521bc2c827f2566759771270a86621973d3bc7cb98161f9a3c6ab181142ad2c872b8dd1583770328d8673bf269622a2323bb7dc51ccdec372b8edff1e06c5546_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-strong-fitness-equipment-fit-5865453/", "checked": "shirtless man hanging from an outdoor pull-up bar with one arm, legs raised, hands fixed on the bar", "caption": "Barfiks"}
+      ]
+     },
+     "sfx": "pop"
+    }
+   ]
+  },
+  {
+   "title": "Üç sınav tuzağı",
+   "layer": "exam",
+   "beats": [
+    {
+     "text": "Şimdi sınavda en çok puan kaybettiren üç tuzağa bakalım. Üçü de kulağa mantıklı gelir, ama hiçbiri tanımın kendisi değildir. Şıklarda bunlardan birini görürsen iki kez düşün.",
+     "visual": {
+      "type": "title",
+      "text": "Üç tuzak",
+      "highlight": "tuzak",
+      "icon": "warning"
+     },
+     "sfx": "impact"
+    },
+    {
+     "text": "Birinci tuzak: açık zincir her zaman tek eklemlidir. Yanlış. Bench press ve lat pulldown'da omuz ve dirsek birlikte çalışır, ama eller barla birlikte serbestçe hareket eder.",
+     "visual": {
+      "type": "split",
+      "left": "Bench press",
+      "right": "Lat pulldown",
+      "verdict": "both",
+      "images": [
+       {"provider": "pixabay", "id": "9180669", "url": "https://pixabay.com/get/gea9103571286227a2db689860121f583b03bb93de89d536bc29e212d68998355f763f99c846f68e4c5041f7a90dfb7b49710c42732ac6f522477fded376e7a55_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/fitness-exercise-men-work-out-gym-9180669/", "checked": "man lying on a bench doing a barbell bench press while a spotter stands behind, bright gym"},
+       {"provider": "pixabay", "id": "2664707", "url": "https://pixabay.com/get/g8a771e10326e9c09cbeafcff5a908e88579b0d9fbffb3118c29e045048c211ed59def014f0e16c4429022230a2cc3cff62849a20de7858db19ea6952b97ecfe3_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/hls-lotus-maria-2664707/", "checked": "woman seated at a lat pulldown machine pulling the bar down, side view, colourful gym"}
+      ]
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "Futbolda topa vurmak da çok eklemli bir açık zincir harekettir. Kalça, diz ve ayak bileği birlikte çalışır, ama vuran ayak boşlukta serbesttir.",
+     "visual": {
+      "type": "image",
+      "text": "Top vuruşu",
+      "images": [
+       {"provider": "pixabay", "id": "1678992", "url": "https://pixabay.com/get/g38a4a72d94f6aad6ff7a95e6532fcbb91cc100c49e5a374a8b08173fae1b9147ddfa0e0a317b1113c3373526d60ac9ea95bc1d35c300d3a29ac7f5a4a0b008f2_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/soccer-ball-sports-goal-kick-1678992/", "checked": "lower legs and boots of a football player kicking a ball on grass, kicking foot in the air, no face visible"}
+      ]
+     }
+    },
+    {
+     "text": "İkinci tuzak: kapalı zincir, ağır yük demektir. Bu da yanlış. Tanım yükün büyüklüğüne değil, distal segmentin sabit olup olmadığına bakar.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "cross", "label": "Yük değil"},
+       {"icon": "check", "label": "Uç sabit mi?"}
+      ]
+     }
+    },
+    {
+     "text": "Leg press ilginç bir örnek. Platform hareket etse de ayakların platforma basılı kalır ve diz ile kalça birlikte çalışır. Bu yüzden çoğu kaynak onu kapalı zincir sayar.",
+     "visual": {
+      "type": "image",
+      "text": "Ayak platformda",
+      "images": [
+       {"provider": "pixabay", "id": "828760", "url": "https://pixabay.com/get/ga8e01756c01bc3216ed70f329ad50937fe65dc301d8247c09d1c64c93485ab5523193f8fa856c0bc1a7e6a87adf9c2890cde2565eea9090b4378d9874b991b88_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/training-press-legs-workout-828760/", "checked": "woman on an incline leg press machine, feet pressed on the platform, dark gym"}
+      ]
+     }
+    },
+    {
+     "text": "Ama bazı uzmanlar bu tür makineleri gri bir bölge olarak görür. Sınavda sorunun hangi tanıma dayandığına dikkat et. Ölçüt hep aynıdır: distal segment.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "question", "label": "Gri bölge"},
+       {"icon": "target", "label": "Ölçüt: uç nokta"}
+      ]
+     }
+    },
+    {
+     "text": "Üçüncü tuzak: kapalı zincir hareketler mutlaka birden fazla düzlemde olur. Oysa squat, baskın olarak sagittal düzlemde, yani öne ve arkaya doğru yapılır.",
+     "visual": {
+      "type": "diagram",
+      "name": "planes",
+      "text": "Baskın düzlem",
+      "params": {"highlight": "sagittal", "example": "Squat"}
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "Evet, squatta dizlerin içe çökmemesi için diğer düzlemlerde de kontrol gerekir. Ama çok düzlemlilik bazı hareketleri tarif eder; kapalı zincirin tanım koşulu değildir.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "shield", "label": "Diz kontrolü"},
+       {"icon": "cross", "label": "Tanım değil"}
+      ]
+     }
+    },
+    {
+     "text": "Kısacası sınavda kendine tek bir soru sor: distal segment sabit mi, serbest mi? Sabitse kapalı zincir, serbestse açık zincir. Gerisi ayrıntıdır ve çoğu zaman tuzaktır.",
+     "visual": {
+      "type": "keyword",
+      "text": "Sabit mi, serbest mi?",
+      "highlight": "serbest",
+      "images": [
+       {"provider": "pixabay", "id": "3516208", "url": "https://pixabay.com/get/g703478b77fb5eb85c543a67adf14a7a73df4afb62a49ba5de9e67fa67dd19a5fbb5e667a2b1ce7752b5c81fd3c610cfbd8c0c7a2cc4fa11293e81408a4401cac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-lift-training-bodybuilding-3516208/", "checked": "woman in a barbell back squat inside a rack, side view, feet flat on the floor"}
+      ]
+     },
+     "sfx": "reveal"
+    },
+    {
+     "text": "Bir örnek soru deneyelim: leg extension'ı açık zincir yapan nedir? Doğru cevap ağırlığın hafif olması değil; ayağın boşlukta, serbestçe hareket etmesidir.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "question", "label": "Neden açık?"},
+       {"icon": "check", "label": "Ayak serbest"}
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Dizde neler oluyor?",
+   "layer": "exam",
+   "beats": [
+    {
+     "text": "Peki bu ayrım dizin içinde neyi değiştiriyor? Burada ön çapraz bağ var, kısaca ÖÇB. Arka çapraz bağ da onun hemen arkasında yer alır.",
+     "visual": {
+      "type": "image",
+      "layout": "card",
+      "images": [
+       {"provider": "wikimedia", "id": "Gray348-2.png", "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Gray348-2.png", "license": "Public domain", "credit": "", "page": "https://commons.wikimedia.org/wiki/File:Gray348-2.png", "checked": "Gray's Anatomy front view of a flexed right knee: femur condyles on top, cruciate ligaments in the notch, tibia and fibula below"}
+      ],
+      "labels": [
+       {"text": "Femur", "x": 50, "y": 10},
+       {"text": "Ön çapraz bağ", "x": 45, "y": 38},
+       {"text": "Tibia", "x": 55, "y": 82}
+      ]
+     }
+    },
+    {
+     "text": "1998'de yayımlanan bir çalışmada araştırmacılar squat, leg press ve leg extension sırasında dize binen kuvvetleri ve kas aktivitesini ölçtü. Katılımcılar her hareketi, on iki tekrar yapabildikleri bir yükle uyguladı.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "squat", "label": "Squat"},
+       {"icon": "lift", "label": "Leg press"},
+       {"icon": "dumbbell", "label": "Leg extension"}
+      ]
+     }
+    },
+    {
+     "text": "Sonuç: squatta hamstring, yani arka bacak kaslarının aktivitesi, leg press ve leg extension'a göre yaklaşık iki kat yüksekti. Yani squatta ön bacak tek başına çalışmıyor, arka bacak da işin içinde.",
+     "visual": {
+      "type": "diagram",
+      "name": "bar",
+      "text": "Hamstring aktivitesi",
+      "params": {
+       "unit": "x",
+       "items": [
+        {"label": "Squat", "value": 2},
+        {"label": "Leg press", "value": 1},
+        {"label": "Leg extension", "value": 1}
+       ]
+      }
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "Buna ko-kontraksiyon, yani eş zamanlı kasılma denir. Ön ve arka bacak kasları aynı anda kasılarak dizi iki taraftan, bir mengene gibi sabitler. Kapalı zincirin sınavda en çok sorulan özelliği budur.",
+     "visual": {
+      "type": "keyword",
+      "text": "Eş zamanlı kasılma",
+      "highlight": "Eş zamanlı",
+      "images": [
+       {"provider": "pixabay", "id": "1839086", "url": "https://pixabay.com/get/gb690adc18cb107d855245db0492373048c71f9103b767145e9384eae5e5af69bf935549ecf88260fa8717f450b7c1758a3ee9646a890f2d09065be721344a5ee_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/barbell-bodybuilding-effort-1839086/", "checked": "man in a barbell squat with the bar held at shoulder level, front view, dark gym"}
+      ]
+     }
+    },
+    {
+     "text": "Bu eş zamanlı kasılmanın, kaval kemiğinin öne kaymasını ve ön çapraz bağdaki gerilimi azalttığı düşünülür. Stabilizasyon, yani eklemi dengede tutmak, tam olarak budur.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "shield", "label": "Daha az kayma"},
+       {"icon": "muscle", "label": "İki kas birlikte"}
+      ]
+     }
+    },
+    {
+     "text": "Aynı çalışmada ön çapraz bağ gerilimi yalnızca leg extension'da, diz tam düzleşmeye yaklaşırken görüldü. Arka çapraz bağ gerilimi ise kapalı zincir hareketlerde yaklaşık iki kat fazlaydı.",
+     "visual": {
+      "type": "diagram",
+      "name": "kinetic_chain",
+      "params": {"mode": "both", "openExample": "Leg extension: ÖÇB gerilimi", "closedExample": "Squat: arka çapraz bağ yükü"}
+     }
+    },
+    {
+     "text": "Bu, leg extension kötü bir egzersiz demek değil. Her hareket dizdeki yapılara farklı bir yük bindirir. Doğru seçim, amaca ve kişinin durumuna bağlıdır. Sağlıklı bir dizde kontrollü yapılan leg extension, programın değerli bir parçası olabilir.",
+     "visual": {
+      "type": "title",
+      "text": "Kötü egzersiz yok",
+      "highlight": "yok",
+      "icon": "check"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Salonda iki zinciri birlikte kullan",
+   "layer": "gym",
+   "beats": [
+    {
+     "text": "Gelelim salona. Programının temelini kapalı zincir hareketler oluştursun: squat, lunge, şınav ve barfiks. Bunlar birden çok eklemi ve kası birlikte, koordineli şekilde çalıştırır.",
+     "visual": {
+      "type": "image",
+      "text": "Temel: kapalı zincir",
+      "images": [
+       {"provider": "pixabay", "id": "1839086", "url": "https://pixabay.com/get/gb690adc18cb107d855245db0492373048c71f9103b767145e9384eae5e5af69bf935549ecf88260fa8717f450b7c1758a3ee9646a890f2d09065be721344a5ee_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/barbell-bodybuilding-effort-1839086/", "checked": "man in a barbell squat with the bar held at shoulder level, front view, dark gym"}
+      ]
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "Günlük hayattaki hareketler de çoğunlukla böyledir: merdiven çıkmak, sandalyeden kalkmak, yerden bir şey almak. Ayak yerdeyken bütün zincir birlikte çalışır. Bu yüzden kapalı zincir antrenman, günlük hayata doğrudan taşınır.",
+     "visual": {
+      "type": "image",
+      "text": "Günlük hayat",
+      "images": [
+       {"provider": "pixabay", "id": "4559333", "url": "https://pixabay.com/get/g60f1e648856361a0156c5c5c9af5d681d791cf97cf320afbc89e2580e612bbf03f9e804d98d71e127e7bacd4391e97c20b713dd5088557e3452fa2322f83d14a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/remove-weight-loss-slim-diet-4559333/", "checked": "legs of a woman in black leggings and blue trainers walking up outdoor stone stairs, no face"}
+      ]
+     }
+    },
+    {
+     "text": "Açık zincir hareketler ise bir kası ayrı çalıştırmak için harika. Quadriceps kasın geride kaldıysa, squattan sonra leg extension eklemek mantıklı bir tamamlayıcıdır.",
+     "visual": {
+      "type": "image",
+      "text": "Eksiği tamamla",
+      "images": [
+       {"provider": "pixabay", "id": "7200528", "url": "https://pixabay.com/get/g684ac025331f9c6e00bc12abddb0b2e61244b785652e98236f4dde515752fac8128bc5848be76c55a1c0dad400895b8b9f13a4b96aadc9a4748366b8f3d050ac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-leg-day-exercise-fitness-7200528/", "checked": "woman seated on a leg extension machine, shins under the roller pad, feet in the air, bright gym"}
+      ]
+     }
+    },
+    {
+     "text": "Leg extension yaparken tempoyu kontrollü tut, sırtını pede yasla ve ağrısız bir hareket açıklığında çalış. Ağırlığı sallayarak kaldırma; en üstte dizini kilitlemeden, kontrollü şekilde dur ve yavaşça indir.",
+     "visual": {
+      "type": "exercise_card",
+      "text": "Leg extension",
+      "cues": ["Kontrollü tempo", "Sırt pedde", "Ağrısız açıklık"],
+      "icon": "dumbbell"
+     }
+    },
+    {
+     "text": "Üst vücutta da aynı mantık geçerli. Şınav kapalı zincirdir, bench press açık zincir. İkisi de göğüs, ön omuz ve triceps kasını çalıştırır; ikisini birlikte kullanabilirsin.",
+     "visual": {
+      "type": "split",
+      "left": "Şınav: kapalı",
+      "right": "Bench press: açık",
+      "verdict": "both",
+      "images": [
+       {"provider": "pixabay", "id": "2557453", "url": "https://pixabay.com/get/g05a0ebb7942c619c5df5ddeecd8f79d90fa5eb30d5afab0a38d0e0564f807aee493d10d77ad1224d8325f71a5055f56708eb20411f7236b91ab86d4f8533ff12_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/people-woman-yoga-mat-meditation-2557453/", "checked": "woman in a push-up top position on a pink mat, side view, hands on the floor, white background"},
+       {"provider": "pixabay", "id": "9180669", "url": "https://pixabay.com/get/gea9103571286227a2db689860121f583b03bb93de89d536bc29e212d68998355f763f99c846f68e4c5041f7a90dfb7b49710c42732ac6f522477fded376e7a55_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/fitness-exercise-men-work-out-gym-9180669/", "checked": "man lying on a bench doing a barbell bench press while a spotter stands behind, bright gym"}
+      ]
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "Şınavda kürek kemiklerin yerde sabit ellerin üzerinde serbestçe hareket eder. Bench presste ise sırtın sehpaya dayalıdır. Bu yüzden şınav, omuz kuşağını farklı bir şekilde çalıştırır.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "person", "label": "Kürek kemiği serbest"},
+       {"icon": "shield", "label": "Sırt sehpada"}
+      ]
+     }
+    },
+    {
+     "text": "Sırt için de bir ikili var: barfiks kapalı zincirdir, çünkü eller barda sabit ve vücut yukarı çıkar. Lat pulldown ise açık zincirdir; bar ellerle birlikte aşağı iner.",
+     "visual": {
+      "type": "split",
+      "left": "Barfiks: kapalı",
+      "right": "Lat pulldown: açık",
+      "verdict": "both",
+      "images": [
+       {"provider": "pixabay", "id": "5865453", "url": "https://pixabay.com/get/g521bc2c827f2566759771270a86621973d3bc7cb98161f9a3c6ab181142ad2c872b8dd1583770328d8673bf269622a2323bb7dc51ccdec372b8edff1e06c5546_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-strong-fitness-equipment-fit-5865453/", "checked": "shirtless man hanging from an outdoor pull-up bar, hands fixed on the bar"},
+       {"provider": "pixabay", "id": "9248942", "url": "https://pixabay.com/get/g26c808a20dcf8fb6d3ef3cbe31e048915db6f2252ffa3206d349fc22d1ef5a539335302a9c21be771b554ac878dbe9a75d449d484cdb1d9cb46b7602c80e8705_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-simulators-fitness-9248942/", "checked": "woman standing at a lat pulldown machine holding the bar overhead with a wide grip, gym with dumbbells"}
+      ]
+     }
+    },
+    {
+     "text": "Henüz barfiks çekemiyorsan lat pulldown harika bir basamaktır. Yükü kendi vücut ağırlığından daha hafif ayarlayabilir, hareketi kontrollü şekilde öğrenebilirsin. Göğsünü hafifçe yukarı tut ve barı üst göğsüne doğru çek.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "up", "label": "Basamak"},
+       {"icon": "scale", "label": "Ayarlanabilir yük"}
+      ]
+     }
+    },
+    {
+     "text": "Ama sonunda hedefin barfiks olsun. Vücudunu bara doğru çekmek, gövde ve omuz kuşağının birlikte çalışmasını gerektirir; bu da kapalı zincirin güzelliği.",
+     "visual": {
+      "type": "image",
+      "text": "Hedef: barfiks",
+      "images": [
+       {"provider": "pixabay", "id": "3746910", "url": "https://pixabay.com/get/ge0bd755b3223abaf80147454a6b4763997d6965b2a3596506db2d51e021254572f64e0c5ffd5a36a4df07c9d908f9234752912050da9c455dc0b66488fe66967_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/pull-ups-sports-weight-training-3746910/", "checked": "close-up of two hands gripping a pull-up bar from above, wristbands, autumn trees behind"}
+      ]
+     }
+    },
+    {
+     "text": "Peki dizinde bir sorun varsa? Ameliyat ya da sakatlık sonrasında hangi hareketin ne zaman ekleneceğine sen değil, seni takip eden fizyoterapist ya da hekim karar vermeli.",
+     "visual": {
+      "type": "keyword",
+      "text": "Uzmana danış",
+      "highlight": "Uzmana",
+      "icon": "cross"
+     }
+    },
+    {
+     "text": "Sağlıklı bir dizde ise iki zincir birbirinin rakibi değil, tamamlayıcısıdır. Önce kapalı zincir temel hareket, sonra ihtiyaca göre açık zincir bir ek hareket.",
+     "visual": {
+      "type": "split",
+      "left": "Önce temel",
+      "right": "Sonra ek",
+      "verdict": "both",
+      "images": [
+       {"provider": "pixabay", "id": "3516208", "url": "https://pixabay.com/get/g703478b77fb5eb85c543a67adf14a7a73df4afb62a49ba5de9e67fa67dd19a5fbb5e667a2b1ce7752b5c81fd3c610cfbd8c0c7a2cc4fa11293e81408a4401cac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-lift-training-bodybuilding-3516208/", "checked": "woman in a barbell back squat inside a rack, side view, feet flat on the floor"},
+       {"provider": "pixabay", "id": "1850925", "url": "https://pixabay.com/get/gb2f45dee7d2c4b4a9a709ca0c95d011b0b35ed377ba75a19de7f90e3e6307b071c8222f35f11ad34f22df0d958798fb535a3c6ae14a7dc6fc54a8935e6f58800_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/adult-gym-athlete-dark-energy-1850925/", "checked": "woman on a leg press machine pushing the platform with her feet, dark gym"}
+      ]
+     }
+    },
+    {
+     "text": "Örnek bir bacak günü: squat ya da lunge ile başla, leg press ile devam et, sonunda leg extension ve leg curl ile ön ve arka bacağı ayrı ayrı bitir.",
+     "visual": {
+      "type": "diagram",
+      "name": "timeline",
+      "text": "Örnek bacak günü",
+      "params": {
+       "points": [
+        {"t": "1", "label": "Squat / lunge"},
+        {"t": "2", "label": "Leg press"},
+        {"t": "3", "label": "Extension + curl"}
+       ]
+      }
+     }
+    },
+    {
+     "text": "Üst vücut gününde de aynı sıra işe yarar: önce barfiks ve şınav gibi kapalı zincir hareketler, ardından lat pulldown, bench press ya da kablo hareketleri gibi açık zincir ekler.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "lift", "label": "Önce barfiks"},
+       {"icon": "dumbbell", "label": "Sonra kablo"}
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Sınavda hatırla / Salonda uygula",
+   "layer": "summary",
+   "beats": [
+    {
+     "text": "Toparlayalım. Sınavda hatırla: açık ya da kapalı zinciri, distal segmentin, yani el ya da ayağın sabit mi serbest mi olduğu belirler.",
+     "visual": {
+      "type": "list",
+      "text": "Sınavda hatırla",
+      "items": ["Uç sabit: kapalı", "Uç serbest: açık", "Eş zamanlı kasılma"],
+      "images": [
+       {"provider": "pixabay", "id": "2227803", "url": "https://pixabay.com/get/gf95ba894cc5f3219839055065fc322f1ea0d8db92adb3b6bdd08de87bb782e8860829bf3ea69fc7fecae27336b24a37746f90e5b7cd44ecbffbe3c753df9ea3b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-sport-fitness-muscle-girl-2227803/", "checked": "woman seen from behind at a lat pulldown machine, wide bar overhead, dark stylised background"}
+      ]
+     },
+     "sfx": "reveal"
+    },
+    {
+     "text": "Tuzaklara dikkat: açık zincir tek eklemli olmak zorunda değil, kapalı zincir ağır yük demek değil, çok düzlemlilik de tanımın parçası değil. Kapalı zincirin en tipik özelliği ise eş zamanlı kasılmadır.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "cross", "label": "Tek eklem şart değil"},
+       {"icon": "cross", "label": "Ağır yük değil"},
+       {"icon": "cross", "label": "Düzlem değil"}
+      ]
+     }
+    },
+    {
+     "text": "Salonda uygula: temeli kapalı zincirle kur, eksikleri açık zincirle tamamla. Şınavla bench pressi, barfiksle lat pulldown'ı, squatla leg extension'ı birlikte düşün. Dizinde sorun varsa önce uzmana danış.",
+     "visual": {
+      "type": "list",
+      "text": "Salonda uygula",
+      "items": ["Temel: kapalı zincir", "Ek: açık zincir", "İkilileri eşleştir"],
+      "images": [
+       {"provider": "pixabay", "id": "2664707", "url": "https://pixabay.com/get/g8a771e10326e9c09cbeafcff5a908e88579b0d9fbffb3118c29e045048c211ed59def014f0e16c4429022230a2cc3cff62849a20de7858db19ea6952b97ecfe3_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/hls-lotus-maria-2664707/", "checked": "woman seated at a lat pulldown machine pulling the bar down, side view, colourful gym"}
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Senin cevabın?",
+   "layer": "cta",
+   "beats": [
+    {
+     "text": "Şimdi küçük bir test: lat pulldown açık zincir mi, kapalı zincir mi? Peki ya leg press? Cevabını ve nedenini yorumlara yaz. Videodaki tek soruyu sorman yeterli.",
+     "visual": {
+      "type": "title",
+      "text": "Açık mı, kapalı mı?",
+      "highlight": "kapalı",
+      "icon": "question",
+      "images": [
+       {"provider": "pixabay", "id": "1850925", "url": "https://pixabay.com/get/gb2f45dee7d2c4b4a9a709ca0c95d011b0b35ed377ba75a19de7f90e3e6307b071c8222f35f11ad34f22df0d958798fb535a3c6ae14a7dc6fc54a8935e6f58800_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/adult-gym-athlete-dark-energy-1850925/", "checked": "woman on a leg press machine pushing the platform with her feet, dark gym"}
+      ]
+     }
+    },
+    {
+     "text": "Fitness eğitmenliği sınavına hazırlanıyorsan oynatma listesindeki diğer bölümlere de göz at. Hareket düzlemleri ve plank testi bölümleri bu konuyla doğrudan bağlantılı. Bir sonraki videoda görüşürüz.",
+     "visual": {
+      "type": "image",
+      "text": "Sınav listesi",
+      "images": [
+       {"provider": "pixabay", "id": "828760", "url": "https://pixabay.com/get/ga8e01756c01bc3216ed70f329ad50937fe65dc301d8247c09d1c64c93485ab5523193f8fa856c0bc1a7e6a87adf9c2890cde2565eea9090b4378d9874b991b88_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/training-press-legs-workout-828760/", "checked": "woman on an incline leg press machine, feet pressed on the platform, dark gym"}
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.2, "notes": [
+  "HARD ok: definitions (distal segment free = open, fixed = closed) per Physiopedia/Frontiers 2024; Steindler 1955 'considerable external resistance' re-verified (Physiopedia, NSCA, ACE).",
+  "Escamilla 1998 (PubMed 9565938): 12RM loads, squat ~2x hamstring activity vs leg press and knee extension, ACL tension only in knee extension near full extension, PCL tension ~2x in CKC - all stated as 'yaklaşık'.",
+  "Exam traps (OKC not always single-joint, CKC not defined by load, multi-plane not a definition criterion) match the AHA concepts without copying wording; leg press flagged as grey zone.",
+  "Safety: knee injury/surgery -> physiotherapist or physician; leg extension framed as not harmful for healthy knees with controlled tempo.",
+  "Soft: bar diagram values 2/1/1 are a schematic of 'about twice' (narration says yaklaşık); no stock clips (Pexels 401)."
+ ]}
+}
