@@ -82,8 +82,7 @@
    "uploaded_at": "2026-12-02T12:04:03+00:00",
    "seconds": 559.5,
    "music": null,
-   "thumb": true,
-   "comment_pending": "Küçük test: yana lunge hangi düzlemde yapılır? Cevabını yaz, sonra programındaki en sevdiğin hareketi de ekle!"
+   "thumb": true
   },
   {
    "id": "S-20261202-bench-omuz",
@@ -95,8 +94,7 @@
    "uploaded_at": "2026-12-02T12:06:23+00:00",
    "seconds": 24.6,
    "music": null,
-   "thumb": null,
-   "comment_pending": "Bench presste en çok nereni hissediyorsun: göğüs, omuz, triceps? Yorumlara yaz!"
+   "thumb": null
   },
   {
    "id": "S-20261203-biceps-curl-duzlem",
