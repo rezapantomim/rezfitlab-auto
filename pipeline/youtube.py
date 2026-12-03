@@ -3,7 +3,7 @@
 Credentials: env YT_TOKEN_JSON = {"client_id","client_secret","refresh_token","token_uri"} made once by tools/yt_auth.py.
 The Google Cloud OAuth app must be in "In production" mode, otherwise the refresh token dies after 7 days.
 """
-import datetime as dt, json, os
+import datetime as dt, json, os, sys, time
 from google.oauth2.credentials import Credentials
 from google.auth.transport.requests import Request
 from googleapiclient.discovery import build
@@ -34,9 +34,18 @@ def upload(yt, video, ep, title, description, tags):
     body = {'snippet': {'title': title[:100], 'description': description[:4900], 'tags': tags, 'categoryId': CFG['channel']['category_id'],
                         'defaultLanguage': 'tr', 'defaultAudioLanguage': 'tr'}, 'status': status}
     req = yt.videos().insert(part='snippet,status', body=body, media_body=MediaFileUpload(str(video), chunksize=8 * 1024 * 1024, resumable=True))
-    resp = None
+    resp, fails = None, 0
     while resp is None:
-        _, resp = req.next_chunk()
+        try:
+            _, resp = req.next_chunk(num_retries=3)
+            fails = 0
+        except Exception as e:                           # SSL EOF / reset / timeout: resume the same upload from the last chunk
+            code = getattr(getattr(e, 'resp', None), 'status', None)
+            if (code is not None and int(code) < 500) or fails >= 8:
+                raise
+            fails += 1
+            print(f'upload chunk failed ({type(e).__name__}: {e}), retry {fails}/8', file=sys.stderr)
+            time.sleep(min(60, 5 * 2 ** (fails - 1)))
     return resp['id']
 
 

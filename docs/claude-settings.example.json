@@ -10,7 +10,6 @@
       "WebSearch",
       "WebFetch",
       "Read",
-      "Write(work/**)",
       "Edit(work/**)",
       "Edit(data/topics.json)",
       "Edit(data/quiz.json)",
