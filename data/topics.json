@@ -46,8 +46,9 @@
   ],
   "gym_angle": "core dayanıklılığı, en sık plank hataları",
   "order": 3,
-  "status": "queued",
-  "episode": "L-20261205-plank-testi"
+  "status": "done",
+  "episode": "L-20261205-plank-testi",
+  "video_id": "MmgXWOXQb8Q"
  },
  {
   "id": "T11",
