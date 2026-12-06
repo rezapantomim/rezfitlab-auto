@@ -13,4 +13,4 @@ def send(text):
 
 
 if __name__ == '__main__':
-    send(sys.stdin.read() if len(sys.argv) < 2 else ' '.join(sys.argv[1:]))
+    send(sys.stdin.read().lstrip('﻿') if len(sys.argv) < 2 else ' '.join(sys.argv[1:]))

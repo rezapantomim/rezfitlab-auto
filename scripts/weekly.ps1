@@ -1,6 +1,10 @@
 # Weekly writer: runs Claude Code headless with the rezfitlab-weekly skill, then sends the report to Telegram.
 # Started by Windows Task Scheduler (see scripts/install-schedule.ps1). Log: work/weekly-<date>.log
 $ErrorActionPreference = 'Continue'
+# UTF-8 everywhere, or Turkish letters (ı ş ğ ç ö ü İ) arrive in Telegram as "??"
+[Console]::OutputEncoding = New-Object System.Text.UTF8Encoding $false
+$OutputEncoding = New-Object System.Text.UTF8Encoding $false
+$env:PYTHONIOENCODING = 'utf-8'
 $root = Split-Path -Parent $PSScriptRoot
 Set-Location $root
 New-Item -ItemType Directory -Force -Path "$root\work" | Out-Null
