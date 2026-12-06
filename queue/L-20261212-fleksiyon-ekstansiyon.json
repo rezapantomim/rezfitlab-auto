@@ -1,0 +1,672 @@
+{
+ "id": "L-20261212-fleksiyon-ekstansiyon",
+ "kind": "long",
+ "topic_id": "T03",
+ "publish_at": "2026-12-12T17:00:00Z",
+ "playlist": "exam",
+ "thumb_text": "İnerken Hangi Kas?",
+ "thumb_highlight": "İnerken",
+ "thumb_pose": "dumbbell-curl",
+ "upload": {
+  "title": "Fleksiyon ve Ekstansiyon: Squatta İnerken Hangi Kas Çalışır?",
+  "description": "Fleksiyon ve ekstansiyon, fitness eğitmenliği sınavının en temel iki terimi; ama squatta inerken hangi kasın çalıştığını sorduğunda çoğu kişi yanılıyor. Bu videoda fleksiyon, ekstansiyon, hiperekstansiyon ve dorsifleksiyon tanımlarını, konsantrik ve eksantrik kasılma farkını ve en sık sınav tuzaklarını öğreniyorsun. Sonra squatı ve biceps curl'ü eklem açısıyla okuyarak tekniğini nasıl düzelteceğini görüyorsun.\n\n{CHAPTERS}\n\nKaynaklar:\nOpenStax Anatomy and Physiology 2e — 9.6 Types of Body Movements: https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-types-of-body-movements\nSchoenfeld (2010), Journal of Strength and Conditioning Research — Squatting kinematics and kinetics and their application to exercise performance: https://pubmed.ncbi.nlm.nih.gov/20182386/\nEscamilla (2001), Medicine & Science in Sports & Exercise — Knee biomechanics of the dynamic squat exercise: https://pubmed.ncbi.nlm.nih.gov/11194098/\n\n#anatomi #fitnesseğitmeni #squat",
+  "tags": [
+   "fleksiyon",
+   "ekstansiyon",
+   "fleksiyon ekstansiyon nedir",
+   "hiperekstansiyon",
+   "dorsifleksiyon",
+   "eksantrik kasılma",
+   "konsantrik kasılma",
+   "squat",
+   "squat tekniği",
+   "biceps curl",
+   "quadriceps",
+   "kalça kası",
+   "hareket anatomisi",
+   "anatomi",
+   "fitness eğitmenliği",
+   "fitness eğitmenliği sınavı",
+   "EREPS",
+   "antrenman bilimi",
+   "flexion extension",
+   "eccentric contraction"
+  ],
+  "hashtags": ["#anatomi", "#fitnesseğitmeni", "#squat"],
+  "pinned_comment": "Küçük test: deadliftte yerden kalkarken kalçada fleksiyon mu olur, ekstansiyon mu? Cevabını ve nedenini yaz!"
+ },
+ "sources": [
+  {"title": "OpenStax Anatomy and Physiology 2e — 9.6 Types of Body Movements", "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-types-of-body-movements"},
+  {"title": "Schoenfeld (2010), J Strength Cond Res — Squatting kinematics and kinetics and their application to exercise performance", "url": "https://pubmed.ncbi.nlm.nih.gov/20182386/"},
+  {"title": "Escamilla (2001), Med Sci Sports Exerc — Knee biomechanics of the dynamic squat exercise", "url": "https://pubmed.ncbi.nlm.nih.gov/11194098/"}
+ ],
+ "scenes": [
+  {
+   "title": "İnerken hangi kas çalışıyor?",
+   "layer": "hook",
+   "beats": [
+    {
+     "text": "Squatta aşağı inerken hangi kas çalışıyor? Çoğu kişi hemen arka bacak der, çünkü diz bükülüyor. Ama bu cevap seni hem salonda hem de sınavda yanıltır.",
+     "visual": {
+      "type": "image",
+      "text": "İnerken kim çalışıyor?",
+      "images": [
+       {"provider": "pixabay", "id": "1282232", "url": "https://pixabay.com/get/g68660d362a2024c5438775701e41cb5bf94c36a37cb94d8c1d4825b814145c18875db0f93c869b51709c157405cc8a8672da5307d5b21a89a5742e55e394ab8a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-person-power-strength-strong-1282232/", "checked": "tattooed man in a deep barbell back squat, front view, hips and knees fully bent, dark gym"}
+      ]
+     },
+     "sfx": "impact"
+    },
+    {
+     "text": "Aynı tuzak biceps curl'de de var. Ağırlığı indirirken çalışan kas triceps mi, yoksa yine biceps mi? Doğru cevabı bilenler bile nedenini çoğu zaman açıklayamaz.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "question", "label": "Triceps mi?"},
+       {"icon": "muscle", "label": "Biceps mi?"}
+      ]
+     }
+    },
+    {
+     "text": "Bu videoda iki kelimeyi gerçekten öğreneceksin: fleksiyon ve ekstansiyon. Önce sınavda istenen tanımları ve tuzakları, sonra squatı ve curl'ü eklem açısıyla okumayı göreceğiz.",
+     "visual": {
+      "type": "title",
+      "text": "Fleksiyon ve ekstansiyon",
+      "highlight": "Fleksiyon",
+      "icon": "bone",
+      "images": [
+       {"provider": "pixabay", "id": "8246973", "url": "https://pixabay.com/get/gb01820ab30a1be1f5ca4d224186f1a6a83eafb73afff9f6c2521617ae8f78308a74c1cef938514cd6ab671c7cf200ce64ef46c55b3824fc10be3c096b56b52d6_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/weight-dumbbell-strength-arm-force-8246973/", "checked": "close-up of a man's arm in a dark t-shirt holding a dumbbell with the elbow bent, dumbbell rack behind, no face"}
+      ]
+     }
+    },
+    {
+     "text": "Üstelik bu sadece teorik bir ayrıntı değil. Hangi kasın ne zaman ve nasıl çalıştığını bilmek; iniş temposunu, squat derinliğini ve her setin kalitesini doğrudan belirler.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "timer", "label": "Tempo"},
+       {"icon": "squat", "label": "Derinlik"},
+       {"icon": "check", "label": "Set kalitesi"}
+      ]
+     }
+    },
+    {
+     "text": "Bunu bir kez oturttuğunda, iniş temposundan curl'deki sallanmaya kadar pek çok teknik hatayı kendi kendine fark edebileceksin. Videonun sonunda da baştaki soruyu iki saniyede cevaplayacaksın.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {"provider": "pixabay", "id": "3516208", "url": "https://pixabay.com/get/g703478b77fb5eb85c543a67adf14a7a73df4afb62a49ba5de9e67fa67dd19a5fbb5e667a2b1ce7752b5c81fd3c610cfbd8c0c7a2cc4fa11293e81408a4401cac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-lift-training-bodybuilding-3516208/", "checked": "woman in a barbell back squat inside a rack, side view, ankles knees and hips all bent", "caption": "Squat"},
+       {"provider": "pixabay", "id": "5807825", "url": "https://pixabay.com/get/ga705a2f76d4dd58893e514e93eb58c361811e668faa66a1e5ba45ad6c17805ced1f6e62485e41c3bd80c495f3b8ca65a6315f18eab4ae8725f6d8298de747d1b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-exercise-workout-5807825/", "checked": "trainer standing next to a woman doing a dumbbell curl, guiding her arm, white background", "caption": "Curl"}
+      ]
+     },
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "title": "Fleksiyon ve ekstansiyon nedir?",
+   "layer": "exam",
+   "beats": [
+    {
+     "text": "Önce tanım. Fleksiyon, bir eklemi oluşturan iki kemik arasındaki açının küçülmesidir. Günlük dilde buna bükülme diyoruz.",
+     "visual": {
+      "type": "diagram",
+      "name": "joint_action",
+      "text": "Fleksiyon",
+      "params": {"from": 170, "to": 50, "label": "Açı küçülür"}
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "Ekstansiyon ise tam tersi: aynı açının büyümesi, yani eklemin açılıp düzleşmesi. Bükülmüş dirseğini düzelttiğinde ekstansiyon yapmış olursun.",
+     "visual": {
+      "type": "diagram",
+      "name": "joint_action",
+      "text": "Ekstansiyon",
+      "params": {"from": 50, "to": 170, "label": "Açı büyür"}
+     }
+    },
+    {
+     "text": "Bu açıları anatomik pozisyona göre konuşuruz: dik duruş, kollar yanda, avuç içleri önde. Bu başlangıç pozisyonunda dirsek, diz ve kalça açık, yani ekstansiyondadır. Hareketleri hep bu noktaya göre adlandırırız.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "person", "label": "Anatomik pozisyon"},
+       {"icon": "check", "label": "Eklemler açık"}
+      ]
+     }
+    },
+    {
+     "text": "Dirsekte bunu görmek çok kolay. Ağırlığı omzuna doğru kaldırdığında ön kolun pazuna yaklaşır ve dirsek açısı küçülür. İşte bu, dirsek fleksiyonu.",
+     "visual": {
+      "type": "image",
+      "text": "Dirsek fleksiyonu",
+      "images": [
+       {"provider": "pixabay", "id": "4378914", "url": "https://pixabay.com/get/gfa429a9fa406d80d27c407497446ffc11f50356592d506eb2400abb94b34b9c9994f01183511d871d5dba6e917fc635559120f3493fb4d08bb6e4f85192f6908_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/nov-weight-fitness-education-sport-4378914/", "checked": "a bare arm holding a blue dumbbell with the elbow fully bent, black background, no face"}
+      ]
+     }
+    },
+    {
+     "text": "Fleksiyon ve ekstansiyon sagittal düzlemde olur. Sagittal düzlem, vücudu sağ ve sol diye ayıran düzlemdir. Bu yüzden bu hareketleri en iyi yandan bakarak görürsün.",
+     "visual": {
+      "type": "diagram",
+      "name": "planes",
+      "text": "Sagittal düzlem",
+      "params": {"highlight": "sagittal"}
+     }
+    },
+    {
+     "text": "Peki dizde ne oluyor? Diz bükülürken baldır geriye doğru gider; dirsekte ise ön kol öne gelir. Yönler tam ters, ama ikisi de fleksiyondur.",
+     "visual": {
+      "type": "split",
+      "left": "Dirsek: öne",
+      "right": "Diz: geriye",
+      "verdict": "both",
+      "images": [
+       {"provider": "pixabay", "id": "8246973", "url": "https://pixabay.com/get/gb01820ab30a1be1f5ca4d224186f1a6a83eafb73afff9f6c2521617ae8f78308a74c1cef938514cd6ab671c7cf200ce64ef46c55b3824fc10be3c096b56b52d6_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/weight-dumbbell-strength-arm-force-8246973/", "checked": "close-up of a man's arm holding a dumbbell with the elbow bent, forearm raised in front, no face"},
+       {"provider": "pixabay", "id": "2699780", "url": "https://pixabay.com/get/g45285e0d1c8e6c118eeeef8631d172185f49ac01407467eb26714ebf9f8e758df1062b6dde08eb5e6c90b8a303dbbac500ad69927820795e5275f65941a75c12_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/young-woman-girl-athletic-nature-2699780/", "checked": "woman in a forward lunge by a river, side view, both knees bent, rear lower leg pointing backwards"}
+      ]
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "İşte ilk sınav tuzağı: fleksiyonu öne bükülme diye ezberleme. Kol ve bacak eklemlerinde ölçüt yön değil, açıdır. Açı küçülüyorsa fleksiyon, büyüyorsa ekstansiyon.",
+     "visual": {
+      "type": "keyword",
+      "text": "Yön değil, açı",
+      "highlight": "açı",
+      "images": [
+       {"provider": "pixabay", "id": "2699780", "url": "https://pixabay.com/get/g45285e0d1c8e6c118eeeef8631d172185f49ac01407467eb26714ebf9f8e758df1062b6dde08eb5e6c90b8a303dbbac500ad69927820795e5275f65941a75c12_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/young-woman-girl-athletic-nature-2699780/", "checked": "woman in a forward lunge by a river, side view, both knees bent"}
+      ]
+     }
+    },
+    {
+     "text": "Akılda tutman gereken tek istisna omuz. Omuzda kolu öne ve yukarı kaldırmak fleksiyon, kolu geriye götürmek ekstansiyon olarak tanımlanır. Burada açı kuralı yerine yönü ezberlemek daha güvenli.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "up", "label": "Omuz: öne kaldır"},
+       {"icon": "down", "label": "Omuz: geriye"}
+      ]
+     }
+    },
+    {
+     "text": "Kalçada da aynı kural geçerli. Uyluğunu karnına doğru kaldırdığında kalça açısı küçülür. Ama uyluk yerinde dururken gövden öne eğilirse de aynı açı küçülür; bu da kalça fleksiyonudur.",
+     "visual": {
+      "type": "image",
+      "text": "Kalça fleksiyonu",
+      "images": [
+       {"provider": "pixabay", "id": "1845753", "url": "https://pixabay.com/get/g29911aecd5dbf8dbc361624219e7e90721769639a3f08cd14fc224e24bb9b97b334376427098a07e85c2051d35c795502e1520da1e368751882fa7cba5789973_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/exercise-fitness-man-model-1845753/", "checked": "man in a bodyweight squat, side view, arms straight forward, torso leaning forward over the thighs, hips and knees bent, white background"}
+      ]
+     }
+    },
+    {
+     "text": "Squatın inişinde olan tam olarak budur. Bacağını kaldırmana gerek yok; gövden uyluğuna yaklaştığı anda kalça fleksiyona girer. Sınavlarda bu ayrıntı sık sorulur.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "person", "label": "Gövde öne"},
+       {"icon": "down", "label": "Açı küçülür"}
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Squatın eklem haritası",
+   "layer": "exam",
+   "beats": [
+    {
+     "text": "Şimdi squatı yandan, eklem eklem okuyalım. Önce dizin içine bakalım: üstte uyluk kemiği, altta kaval kemiği, önde diz kapağı. Diz, bu iki uzun kemik arasındaki açıyla çalışır.",
+     "visual": {
+      "type": "image",
+      "layout": "card",
+      "images": [
+       {"provider": "wikimedia", "id": "Gray350.png", "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Gray350.png", "license": "Public domain", "credit": "Henry Gray, Anatomy of the Human Body (1918)", "page": "https://commons.wikimedia.org/wiki/File:Gray350.png", "checked": "Gray's Anatomy sagittal section of the knee: femur above, tibia below, patella at the front on the right, small English labels on the right edge"}
+      ],
+      "labels": [
+       {"text": "Uyluk kemiği", "x": 38, "y": 28},
+       {"text": "Diz kapağı", "x": 66, "y": 44},
+       {"text": "Kaval kemiği", "x": 42, "y": 84}
+      ]
+     },
+     "sfx": "reveal"
+    },
+    {
+     "text": "Bir de hiperekstansiyon var: eklemin normal düz pozisyonunun da ötesine açılması. Dizin geriye doğru kilitlenmesi ya da belin aşırı geriye bükülmesi buna örnektir. İkisi de yük altında kaçındığımız pozisyonlardır.",
+     "visual": {
+      "type": "keyword",
+      "text": "Hiperekstansiyon",
+      "highlight": "Hiper",
+      "icon": "warning"
+     }
+    },
+    {
+     "text": "Squatta üç büyük eklem birlikte çalışır: kalça, diz ve ayak bileği. İnişte bu üç eklemin üçünde de açı küçülür. Bu yüzden squat, çok eklemli bir hareket olarak sınıflandırılır.",
+     "visual": {
+      "type": "image",
+      "text": "Üç eklem birlikte",
+      "images": [
+       {"provider": "pixabay", "id": "1839086", "url": "https://pixabay.com/get/gb690adc18cb107d855245db0492373048c71f9103b767145e9384eae5e5af69bf935549ecf88260fa8717f450b7c1758a3ee9646a890f2d09065be721344a5ee_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/barbell-bodybuilding-effort-1839086/", "checked": "man in a barbell squat with the bar held at shoulder level, front view, dark gym"}
+      ]
+     }
+    },
+    {
+     "text": "Kalça fleksiyona girer, çünkü gövde öne eğilirken uyluğa yaklaşır. Diz de fleksiyona girer; baldır ile uyluk arasındaki açı daralır. İyi bir squatta bu iki hareket aynı anda başlar.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "down", "label": "Kalça fleksiyonu"},
+       {"icon": "down", "label": "Diz fleksiyonu"}
+      ]
+     }
+    },
+    {
+     "text": "Ayak bileğinde ise özel bir terim kullanılır: dorsifleksiyon, yani kaval kemiğinin ayağın üst yüzüne yaklaşması. Squatta dizlerin öne doğru ilerlemesi bu hareketle olur.",
+     "visual": {
+      "type": "diagram",
+      "name": "joint_action",
+      "text": "Dorsifleksiyon",
+      "params": {"from": 90, "to": 65, "label": "Kaval öne gelir"}
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "Bunun tersi plantar fleksiyondur: ayak ucunun aşağı doğru itilmesi, yani parmak ucunda yükselmek. Calf raise bunun salondaki örneğidir. Sınavda bu iki terim sık sık birbirine karıştırılır.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "up", "label": "Plantar fleksiyon"},
+       {"icon": "down", "label": "Dorsifleksiyon"}
+      ]
+     }
+    },
+    {
+     "text": "Kalkışta her şey tersine döner. Kalça ve diz ekstansiyona gelir, ayak bileği de başlangıç pozisyonuna geri döner. Yani squat, bir fleksiyon ve bir ekstansiyon evresinden oluşur.",
+     "visual": {
+      "type": "diagram",
+      "name": "timeline",
+      "text": "Squatın iki evresi",
+      "params": {
+       "points": [
+        {"t": "1", "label": "İniş: fleksiyon"},
+        {"t": "2", "label": "Dip: en dar açı"},
+        {"t": "3", "label": "Kalkış: ekstansiyon"}
+       ]
+      }
+     }
+    },
+    {
+     "text": "Sınavda squattan kalkarken dizde ne olduğu sorulursa cevap net: diz açısı büyür, yani diz ekstansiyonu olur. Bu işi yapan ana kas grubu, uyluğun önündeki quadriceps'tir.",
+     "visual": {
+      "type": "image",
+      "text": "Diz ekstansiyonu",
+      "images": [
+       {"provider": "pixabay", "id": "7200528", "url": "https://pixabay.com/get/g684ac025331f9c6e00bc12abddb0b2e61244b785652e98236f4dde515752fac8128bc5848be76c55a1c0dad400895b8b9f13a4b96aadc9a4748366b8f3d050ac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-leg-day-exercise-fitness-7200528/", "checked": "woman seated on a leg extension machine, shins under the roller pad, feet in the air, bright gym"}
+      ]
+     }
+    },
+    {
+     "text": "Kalça ekstansiyonunu ise büyük ölçüde gluteus maximus, yani büyük kalça kası üretir; arka bacak kasları da ona yardım eder. Kalkarken kalçanı öne itme hissi buradan gelir.",
+     "visual": {
+      "type": "image",
+      "text": "Kalça ekstansiyonu",
+      "images": [
+       {"provider": "pixabay", "id": "6894895", "url": "https://pixabay.com/get/g74a1c65e7d8e1a9a1f54e82ac8c505862277d28ace44fffd56daabd9d6f9c665ed2e4e601ed5cd1fe9e6d15532b97555762b9d28e77f5d1d797a8376ae3cb1a3_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-fitness-exercise-health-6894895/", "checked": "woman in a glute bridge on the floor, hips lifted, side view, bright room"}
+      ]
+     }
+    },
+    {
+     "text": "İnişi üç noktada durdurduğunu düşün: çeyrek, yarım ve tam derinlik. Her durakta kalça ve diz açısı biraz daha küçülür. Yani derinlik arttıkça fleksiyon da artar.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "down", "label": "Çeyrek"},
+       {"icon": "down", "label": "Yarım"},
+       {"icon": "down", "label": "Tam"}
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "En büyük tuzak: hareket mi, kas mı?",
+   "layer": "exam",
+   "beats": [
+    {
+     "text": "Şimdi videonun başındaki soruya dönelim. İnişte diz bükülüyor, evet. Ama bu, dizi büken kasların çalıştığı anlamına gelmez.",
+     "visual": {
+      "type": "keyword",
+      "text": "Hareket mi, kas mı?",
+      "highlight": "kas",
+      "icon": "question",
+      "images": [
+       {"provider": "pixabay", "id": "5807825", "url": "https://pixabay.com/get/ga705a2f76d4dd58893e514e93eb58c361811e668faa66a1e5ba45ad6c17805ced1f6e62485e41c3bd80c495f3b8ca65a6315f18eab4ae8725f6d8298de747d1b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-exercise-workout-5807825/", "checked": "trainer standing next to a woman doing a dumbbell curl, guiding her arm, white background"}
+      ]
+     },
+     "sfx": "impact"
+    },
+    {
+     "text": "Kasların iki temel çalışma şekli var. Konsantrik kasılmada kas kısalarak kuvvet üretir. Eksantrik kasılmada ise kas gerilim altında uzar ve hareketi frenler.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "up", "label": "Konsantrik: kısalır"},
+       {"icon": "down", "label": "Eksantrik: uzar"}
+      ]
+     }
+    },
+    {
+     "text": "Squatın inişinde quadriceps ve kalça kasları uzar, ama gevşemez. Vücudunun yere çökmesini eksantrik olarak frenler. Yani inişte de asıl çalışan, ön bacak ve kalçadır.",
+     "visual": {
+      "type": "image",
+      "text": "İnişte frenleyen",
+      "images": [
+       {"provider": "pixabay", "id": "1282232", "url": "https://pixabay.com/get/g68660d362a2024c5438775701e41cb5bf94c36a37cb94d8c1d4825b814145c18875db0f93c869b51709c157405cc8a8672da5307d5b21a89a5742e55e394ab8a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-person-power-strength-strong-1282232/", "checked": "tattooed man in a deep barbell back squat, front view, thighs loaded at the bottom position, dark gym"}
+      ]
+     }
+    },
+    {
+     "text": "Üçüncü bir kasılma türü daha var: izometrik kasılma. Burada kas kuvvet üretir, ama uzunluğu değişmez ve eklem hareket etmez. Plankta ya da squatın dibinde kısa bir an beklediğinde olan budur.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "timer", "label": "İzometrik"},
+       {"icon": "minus", "label": "Uzunluk sabit"}
+      ]
+     }
+    },
+    {
+     "text": "Kalkışta aynı kaslar bu kez kısalarak, yani konsantrik olarak çalışır. Eklemdeki hareket tersine döner, ama işi yapan kas grubu aynı kalır. Squatı bu iki evreyle düşünmek, tekniği anlamanın en kısa yoludur.",
+     "visual": {
+      "type": "keyword",
+      "text": "Aynı kas, iki görev",
+      "highlight": "iki görev",
+      "images": [
+       {"provider": "pixabay", "id": "1839086", "url": "https://pixabay.com/get/gb690adc18cb107d855245db0492373048c71f9103b767145e9384eae5e5af69bf935549ecf88260fa8717f450b7c1758a3ee9646a890f2d09065be721344a5ee_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/barbell-bodybuilding-effort-1839086/", "checked": "man in a barbell squat with the bar held at shoulder level, front view, dark gym"}
+      ]
+     }
+    },
+    {
+     "text": "Biceps curl'de de durum aynı. Kaldırırken dirsek fleksiyonu olur ve biceps konsantrik çalışır. İndirirken dirsek ekstansiyonu olur, ama triceps devreye girmez; biceps ağırlığı eksantrik olarak frenler.",
+     "visual": {
+      "type": "image",
+      "text": "İnişte de biceps",
+      "images": [
+       {"provider": "pixabay", "id": "4378914", "url": "https://pixabay.com/get/gfa429a9fa406d80d27c407497446ffc11f50356592d506eb2400abb94b34b9c9994f01183511d871d5dba6e917fc635559120f3493fb4d08bb6e4f85192f6908_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/nov-weight-fitness-education-sport-4378914/", "checked": "a bare arm holding a blue dumbbell with the elbow fully bent, biceps visible, black background, no face"}
+      ]
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "Bu yüzden sınavda curl'ün inişinde hangi kasın eksantrik çalıştığı sorulursa, şıklarda triceps'i görmek seni yanıltmasın. Doğru cevap yine biceps'tir.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "cross", "label": "Triceps"},
+       {"icon": "check", "label": "Biceps"}
+      ]
+     }
+    },
+    {
+     "text": "Sınav için altın kural şu: eklem hareketinin adı, o anda çalışan kası söylemez. Önce eklemin açısına bak, sonra kasın uzadığını mı, kısaldığını mı düşün.",
+     "visual": {
+      "type": "keyword",
+      "text": "Önce açı, sonra kas",
+      "highlight": "açı",
+      "icon": "target",
+      "images": [
+       {"provider": "pixabay", "id": "5807825", "url": "https://pixabay.com/get/ga705a2f76d4dd58893e514e93eb58c361811e668faa66a1e5ba45ad6c17805ced1f6e62485e41c3bd80c495f3b8ca65a6315f18eab4ae8725f6d8298de747d1b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-exercise-workout-5807825/", "checked": "trainer standing next to a woman doing a dumbbell curl, guiding her arm, white background"}
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Salonda: squatı açıyla oku",
+   "layer": "gym",
+   "beats": [
+    {
+     "text": "Bu bilgi salonda neyi değiştirir? Birincisi: iniş de antrenmandır. Kaslar inişte eksantrik çalıştığı için kendini aşağı bırakmak, setin yarısını boşa harcamak demektir.",
+     "visual": {
+      "type": "image",
+      "text": "İniş de antrenman",
+      "images": [
+       {"provider": "pixabay", "id": "4559339", "url": "https://pixabay.com/get/g67c4373b3deb5a19338290e2e095acb8557e75a4137ec2598e4dee2768326d16d78d043db7486a3c209211c26a1da7567369fb1630c52290ecb3a1f58246193f_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/remove-weight-loss-slim-diet-4559339/", "checked": "woman in a bodyweight squat on grass in a park, side view, arms forward, hips back and knees bent, face cropped out"}
+      ]
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "Basit bir kural: inişi kalkıştan biraz daha yavaş yap. Ağırlığı aşağı bırakma, aşağı taşı. Böylece eksantrik evreyi bilinçli olarak çalıştırır ve hareketin kontrolünü baştan sona elinde tutarsın.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "down", "label": "Yavaş iniş"},
+       {"icon": "up", "label": "Güçlü kalkış"}
+      ]
+     }
+    },
+    {
+     "text": "Kontrollü in, dipte dengeni koru, sonra güçlü ama kontrollü kalk. Sırtın nötr, göğsün dik, dizlerin de ayak parmaklarınla aynı yönde olsun.",
+     "visual": {
+      "type": "exercise_card",
+      "text": "Squat",
+      "cues": ["Kontrollü iniş", "Nötr sırt", "Diz parmak yönünde"],
+      "icon": "squat",
+      "images": [
+       {"provider": "pixabay", "id": "3516208", "url": "https://pixabay.com/get/g703478b77fb5eb85c543a67adf14a7a73df4afb62a49ba5de9e67fa67dd19a5fbb5e667a2b1ce7752b5c81fd3c610cfbd8c0c7a2cc4fa11293e81408a4401cac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-lift-training-bodybuilding-3516208/", "checked": "woman in a barbell back squat inside a rack, side view, neutral back, feet flat on the floor"}
+      ]
+     }
+    },
+    {
+     "text": "İkincisi: derinliği eklemlerle oku. Kalça ve diz birlikte bükülmeli. Kalça neredeyse hiç bükülmeden sadece dizler öne gidiyorsa ya da gövde aşırı katlanıyorsa, eklemler arasındaki iş bölümü bozulur.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "check", "label": "Kalça + diz"},
+       {"icon": "warning", "label": "Tek eklem"}
+      ]
+     }
+    },
+    {
+     "text": "Telefonunla kendini yandan kısa bir videoya çek ve dipte durdur. Kalça ve diz açısını gözünle takip et; ikisi birlikte mi küçülüyor, buna bak.",
+     "visual": {
+      "type": "image",
+      "text": "Yandan çek, durdur",
+      "images": [
+       {"provider": "pixabay", "id": "3516208", "url": "https://pixabay.com/get/g703478b77fb5eb85c543a67adf14a7a73df4afb62a49ba5de9e67fa67dd19a5fbb5e667a2b1ce7752b5c81fd3c610cfbd8c0c7a2cc4fa11293e81408a4401cac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-lift-training-bodybuilding-3516208/", "checked": "woman in a barbell back squat inside a rack, side view, hip and knee angles clearly visible"}
+      ]
+     }
+    },
+    {
+     "text": "Derinliği ise ağrısız hareket açıklığın belirler. Teknik ve hareketlilik geliştikçe derinlik de artabilir. Squat sırasında dizinde ya da belinde ağrı varsa, bir sağlık uzmanına danış.",
+     "visual": {
+      "type": "keyword",
+      "text": "Ağrısız aralık",
+      "highlight": "Ağrısız",
+      "icon": "shield",
+      "images": [
+       {"provider": "pixabay", "id": "1845753", "url": "https://pixabay.com/get/g29911aecd5dbf8dbc361624219e7e90721769639a3f08cd14fc224e24bb9b97b334376427098a07e85c2051d35c795502e1520da1e368751882fa7cba5789973_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/exercise-fitness-man-model-1845753/", "checked": "man in a bodyweight squat, side view, arms straight forward, hips and knees bent, white background"}
+      ]
+     }
+    },
+    {
+     "text": "Üçüncüsü: kalkışın sonunda tam ekstansiyona gel, ama hiperekstansiyona geçme. Kalçanı sıkarak dik dur; belini geriye bükerek ya da dizlerini sertçe geriye kilitleyerek bitirme.",
+     "visual": {
+      "type": "diagram",
+      "name": "joint_action",
+      "text": "Kalkışın sonu",
+      "params": {"from": 70, "to": 175, "label": "Dik dur, aşırıya kaçma"}
+     }
+    },
+    {
+     "text": "Bu üç kuralı tek cümlede toplayalım: kontrollü in, kalça ve dizi birlikte bük, dik ve sakin bitir. Ağırlığı artırmadan önce bu üçünü oturt.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "down", "label": "Kontrollü in"},
+       {"icon": "squat", "label": "Birlikte bük"},
+       {"icon": "check", "label": "Dik bitir"}
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Salonda: curl ve diğer hareketler",
+   "layer": "gym",
+   "beats": [
+    {
+     "text": "Dördüncüsü: curl'de hareket sadece dirsekte olsun. Gövdeni geriye atıp ağırlığı sallıyorsan, işin bir kısmını kalça ve bel ekstansiyonu yapıyor demektir.",
+     "visual": {
+      "type": "image",
+      "text": "Sadece dirsek",
+      "images": [
+       {"provider": "pixabay", "id": "4378914", "url": "https://pixabay.com/get/gfa429a9fa406d80d27c407497446ffc11f50356592d506eb2400abb94b34b9c9994f01183511d871d5dba6e917fc635559120f3493fb4d08bb6e4f85192f6908_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/nov-weight-fitness-education-sport-4378914/", "checked": "a bare arm holding a blue dumbbell with the elbow fully bent, black background, no face"}
+      ]
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "text": "Dirseklerini gövdenin yanında sabit tut, ağırlığı kontrollü kaldır ve en az kaldırdığın kadar yavaş indir. Unutma, inişte de biceps çalışıyor.",
+     "visual": {
+      "type": "exercise_card",
+      "text": "Biceps curl",
+      "cues": ["Dirsek sabit", "Gövde sabit", "Yavaş iniş"],
+      "icon": "dumbbell",
+      "images": [
+       {"provider": "pixabay", "id": "8246973", "url": "https://pixabay.com/get/gb01820ab30a1be1f5ca4d224186f1a6a83eafb73afff9f6c2521617ae8f78308a74c1cef938514cd6ab671c7cf200ce64ef46c55b3824fc10be3c096b56b52d6_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/weight-dumbbell-strength-arm-force-8246973/", "checked": "close-up of a man's arm holding a dumbbell with the elbow bent and the upper arm by the side, no face"}
+      ]
+     }
+    },
+    {
+     "text": "En altta kolunu kontrollü şekilde düzelt. Dirseği sertçe kilitleyip ağırlığı aşağı bırakma; hareketi baştan sona sen yönet.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "down", "label": "Kontrollü aç"},
+       {"icon": "cross", "label": "Sert kilit yok"}
+      ]
+     }
+    },
+    {
+     "text": "Günlük hayat da aynı dili konuşur. Sandalyeye otururken kalça ve diz fleksiyona, kalkarken ekstansiyona gelir. Merdiven inerken ise quadriceps, tıpkı squatın inişindeki gibi eksantrik çalışır.",
+     "visual": {
+      "type": "image",
+      "text": "Günlük hayat",
+      "images": [
+       {"provider": "pixabay", "id": "4559333", "url": "https://pixabay.com/get/g60f1e648856361a0156c5c5c9af5d681d791cf97cf320afbc89e2580e612bbf03f9e804d98d71e127e7bacd4391e97c20b713dd5088557e3452fa2322f83d14a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/remove-weight-loss-slim-diet-4559333/", "checked": "legs of a woman in black leggings and blue trainers on outdoor stone stairs, no face"}
+      ]
+     }
+    },
+    {
+     "text": "Bu okuma her harekette işe yarar. Leg extension'da diz ekstansiyonu, kalça köprüsünde kalça ekstansiyonu, lunge'da ise kalça ve diz fleksiyonu ile başlayan bir hareket var.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {"provider": "pixabay", "id": "7200528", "url": "https://pixabay.com/get/g684ac025331f9c6e00bc12abddb0b2e61244b785652e98236f4dde515752fac8128bc5848be76c55a1c0dad400895b8b9f13a4b96aadc9a4748366b8f3d050ac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-leg-day-exercise-fitness-7200528/", "checked": "woman seated on a leg extension machine, shins under the roller pad, feet in the air, bright gym", "caption": "Diz açılır"},
+       {"provider": "pixabay", "id": "6894895", "url": "https://pixabay.com/get/g74a1c65e7d8e1a9a1f54e82ac8c505862277d28ace44fffd56daabd9d6f9c665ed2e4e601ed5cd1fe9e6d15532b97555762b9d28e77f5d1d797a8376ae3cb1a3_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-fitness-exercise-health-6894895/", "checked": "woman in a glute bridge on the floor, hips lifted, side view, bright room", "caption": "Kalça açılır"},
+       {"provider": "pixabay", "id": "2699780", "url": "https://pixabay.com/get/g45285e0d1c8e6c118eeeef8631d172185f49ac01407467eb26714ebf9f8e758df1062b6dde08eb5e6c90b8a303dbbac500ad69927820795e5275f65941a75c12_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/young-woman-girl-athletic-nature-2699780/", "checked": "woman in a forward lunge by a river, side view, front knee bent", "caption": "Bükülme"}
+      ]
+     }
+    },
+    {
+     "text": "Bir pratik sonuç daha: squatta arka bacak kaslarının katkısı, quadriceps'e göre daha sınırlıdır. Arka bacağı da güçlendirmek istiyorsan programına leg curl ya da Romanian deadlift gibi bir hareket ekle.",
+     "visual": {
+      "type": "keyword",
+      "text": "Arka bacak ayrıca",
+      "highlight": "Arka bacak",
+      "images": [
+       {"provider": "pixabay", "id": "375482", "url": "https://pixabay.com/get/g57ae434ef5b0b15f20e92f8c63be79311247f36ee9bc37736e29ed18b3d75c55a8a83179bb7f63da00caa45b55cbf25d3a869b6530456143c5cf1e72b8ed04fa_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/barbell-crossfit-lifting-gym-375482/", "checked": "feet in red shoes standing right behind a loaded barbell on the gym floor, deadlift setup"}
+      ]
+     }
+    },
+    {
+     "text": "Yeni bir hareket öğrenirken kendine iki soru sor: hangi eklemde açı değişiyor ve bu değişimi hangi kas kontrol ediyor? İki cevabı da biliyorsan, hareketi gerçekten anlamışsın demektir.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "question", "label": "Hangi eklem?"},
+       {"icon": "muscle", "label": "Hangi kas?"}
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Sınavda hatırla / Salonda uygula",
+   "layer": "summary",
+   "beats": [
+    {
+     "text": "Toparlayalım. Sınavda hatırla: fleksiyon açının küçülmesi, ekstansiyon büyümesidir. Ölçüt yön değil, açıdır. Squatın inişinde kalça, diz ve ayak bileği birlikte bükülür.",
+     "visual": {
+      "type": "list",
+      "text": "Sınavda hatırla",
+      "items": ["Fleksiyon: açı küçülür", "Ekstansiyon: açı büyür", "Ölçüt: açı"],
+      "images": [
+       {"provider": "pixabay", "id": "1282232", "url": "https://pixabay.com/get/g68660d362a2024c5438775701e41cb5bf94c36a37cb94d8c1d4825b814145c18875db0f93c869b51709c157405cc8a8672da5307d5b21a89a5742e55e394ab8a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-person-power-strength-strong-1282232/", "checked": "tattooed man in a deep barbell back squat, front view, dark gym"}
+      ]
+     },
+     "sfx": "reveal"
+    },
+    {
+     "text": "En sık tuzağı da unutma: eklem hareketinin adı, çalışan kası söylemez. Squatın inişinde quadriceps, curl'ün inişinde ise biceps eksantrik olarak çalışır.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "cross", "label": "Triceps değil"},
+       {"icon": "check", "label": "Biceps eksantrik"}
+      ]
+     }
+    },
+    {
+     "text": "Salonda uygula: inişi kontrol et, derinliği eklemlerle ve ağrısız aralıkla belirle, kalkışı da hiperekstansiyona kaçmadan dik bitir. Curl'de dirseği sabit tut, arka bacağı da ayrıca çalıştır.",
+     "visual": {
+      "type": "list",
+      "text": "Salonda uygula",
+      "items": ["Kontrollü iniş", "Ağrısız derinlik", "Dik bitiş"],
+      "images": [
+       {"provider": "pixabay", "id": "1839086", "url": "https://pixabay.com/get/gb690adc18cb107d855245db0492373048c71f9103b767145e9384eae5e5af69bf935549ecf88260fa8717f450b7c1758a3ee9646a890f2d09065be721344a5ee_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/barbell-bodybuilding-effort-1839086/", "checked": "man in a barbell squat with the bar held at shoulder level, front view, dark gym"}
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "Senin cevabın?",
+   "layer": "cta",
+   "beats": [
+    {
+     "text": "Şimdi senin sıran: deadliftte bar yerden kalkarken kalçada hangi hareket olur, fleksiyon mu, ekstansiyon mu? Cevabını ve nedenini yorumlara yaz. İpucu: kalça açısı büyüyor mu, küçülüyor mu, ona bak.",
+     "visual": {
+      "type": "title",
+      "text": "Fleksiyon mu, ekstansiyon mu?",
+      "highlight": "ekstansiyon",
+      "icon": "question",
+      "images": [
+       {"provider": "pixabay", "id": "375482", "url": "https://pixabay.com/get/g57ae434ef5b0b15f20e92f8c63be79311247f36ee9bc37736e29ed18b3d75c55a8a83179bb7f63da00caa45b55cbf25d3a869b6530456143c5cf1e72b8ed04fa_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/barbell-crossfit-lifting-gym-375482/", "checked": "feet in red shoes standing right behind a loaded barbell on the gym floor, deadlift setup"}
+      ]
+     }
+    },
+    {
+     "text": "Fitness eğitmenliği sınavına hazırlanıyorsan oynatma listesindeki hareket düzlemleri ve açık-kapalı zincir bölümlerine de göz at. Bu üç video birbirini tamamlıyor. Bir sonraki videoda görüşürüz.",
+     "visual": {
+      "type": "image",
+      "text": "Sınav listesi",
+      "images": [
+       {"provider": "pixabay", "id": "1850925", "url": "https://pixabay.com/get/g3887d3f2f78b2283599862f80e58561d2c5e968bb59b9367b08f94969a70b02a7a3440c267e59b510fb02cb5d5d2bd3b897325f6b4b1641e181cfbac1fbc3556_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/adult-gym-athlete-dark-energy-1850925/", "checked": "woman on a leg press machine pushing the platform with her feet, dark gym"}
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.3, "notes": [
+  "Definitions match OpenStax 9.6: flexion = joint angle decreases, extension = increases, sagittal plane; the shoulder exception (forward = flexion) is stated so the angle rule is limited to limb hinge-type joints. Anatomical position = elbow/knee/hip extended.",
+  "Squat joint actions (hip/knee flexion + ankle dorsiflexion on the descent, reversed on the ascent), quadriceps eccentric on the descent, gluteus maximus + hamstrings as hip extensors and lower hamstring than quadriceps activity are consistent with Schoenfeld 2010 and Escamilla 2001.",
+  "Curl lowering = biceps eccentric (not triceps) is a correct, standard exam trap. Isometric example (plank, pause at the bottom) correct.",
+  "Safety: pain in knee/back -> sağlık uzmanı; cues conservative (neutral back, knees track toes, pain-free depth, no lumbar hyperextension or hard knee lock).",
+  "No stock clips (Pexels key returned 401; Pixabay video results irrelevant) - photos, diagrams and icons only; Gray350 English labels are tiny, Turkish labels added. Photo 1839086 (front view squat, bar at shoulders) is a loose fit for 'üç eklem' - acceptable.",
+  "Hook, title and CTA question not in history; thumb pose dumbbell-curl differs from the previous long video (arms-folded)."
+ ]}
+}

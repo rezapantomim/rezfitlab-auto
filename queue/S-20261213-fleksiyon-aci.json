@@ -1,0 +1,102 @@
+{
+ "id": "S-20261213-fleksiyon-aci",
+ "kind": "short",
+ "short_type": "quiz",
+ "topic_id": "Q002",
+ "related_long_topic": "T03",
+ "publish_at": "2026-12-13T15:00:00Z",
+ "playlist": "quiz",
+ "quiz": {
+  "question": "Fleksiyon sırasında eklemdeki açıya ne olur?",
+  "options": ["Açı büyür", "Açı küçülür", "Açı değişmez", "Eklem döner"],
+  "answer": 1,
+  "explanation": "Fleksiyon, eklemi oluşturan iki kemik arasındaki açının küçülmesidir; yani bükülmedir.",
+  "countdown_s": 4
+ },
+ "upload": {
+  "title": "Fleksiyon sırasında eklemdeki açıya ne olur?",
+  "description": "Anatomi sınav sorusu: fleksiyon nedir? Cevap, curl ve squat örneği ve en sık tuzak 30 saniyede.\n\nDetaylı anlatım: {LONG_URL}",
+  "tags": [
+   "fleksiyon",
+   "ekstansiyon",
+   "fleksiyon nedir",
+   "eklem hareketleri",
+   "biceps curl",
+   "squat",
+   "anatomi",
+   "fitness eğitmenliği",
+   "fitness sınavı",
+   "fitness quiz"
+  ],
+  "hashtags": ["#anatomi", "#fitnesseğitmeni", "#shorts"],
+  "pinned_comment": "Sen kaç saniyede bildin? Detaylı anlatım: {LONG_URL}"
+ },
+ "sources": [
+  {"title": "OpenStax Anatomy and Physiology 2e — 9.6 Types of Body Movements", "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-types-of-body-movements"}
+ ],
+ "scenes": [
+  {
+   "title": "Soru",
+   "beats": [
+    {
+     "text": "Fleksiyon sırasında eklemdeki açıya ne olur? Süren başladı!",
+     "visual": {"type": "keyword", "text": "Açıya ne olur?", "highlight": "Açıya", "icon": "question"},
+     "sfx": "riser"
+    }
+   ]
+  },
+  {
+   "title": "Cevap",
+   "beats": [
+    {
+     "text": "Doğru cevap B: açı küçülür. Fleksiyon, iki kemik arasındaki açının küçülmesi, yani bükülmedir.",
+     "visual": {
+      "type": "diagram",
+      "name": "joint_action",
+      "text": "Fleksiyon",
+      "params": {"from": 170, "to": 50, "label": "Açı küçülür"}
+     },
+     "sfx": "reveal"
+    },
+    {
+     "text": "Curl'de ağırlığı kaldırırken dirsek açısı küçülür: dirsek fleksiyonu.",
+     "visual": {
+      "type": "image",
+      "text": "Dirsek fleksiyonu",
+      "images": [
+       {"provider": "pixabay", "id": "4378914", "url": "https://pixabay.com/get/gfa429a9fa406d80d27c407497446ffc11f50356592d506eb2400abb94b34b9c9994f01183511d871d5dba6e917fc635559120f3493fb4d08bb6e4f85192f6908_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/nov-weight-fitness-education-sport-4378914/", "checked": "a bare arm holding a blue dumbbell with the elbow fully bent, black background, no face"}
+      ]
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "Tuzak şu: dizde baldır geriye gider, ama bu da fleksiyondur. Ölçüt yön değil, açıdır.",
+     "visual": {
+      "type": "image",
+      "text": "Yön değil, açı",
+      "images": [
+       {"provider": "pixabay", "id": "2699780", "url": "https://pixabay.com/get/g45285e0d1c8e6c118eeeef8631d172185f49ac01407467eb26714ebf9f8e758df1062b6dde08eb5e6c90b8a303dbbac500ad69927820795e5275f65941a75c12_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/young-woman-girl-athletic-nature-2699780/", "checked": "woman in a forward lunge by a river, side view, both knees bent, rear lower leg pointing backwards"}
+      ]
+     }
+    },
+    {
+     "text": "Detaylı anlatım kanalda. Sen kaç saniyede bildin? Yorumlara yaz!",
+     "visual": {
+      "type": "title",
+      "text": "Kaç saniyede?",
+      "highlight": "saniyede",
+      "icon": "timer",
+      "images": [
+       {"provider": "pixabay", "id": "8246973", "url": "https://pixabay.com/get/gb01820ab30a1be1f5ca4d224186f1a6a83eafb73afff9f6c2521617ae8f78308a74c1cef938514cd6ab671c7cf200ce64ef46c55b3824fc10be3c096b56b52d6_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/weight-dumbbell-strength-arm-force-8246973/", "checked": "close-up of a man's arm holding a dumbbell with the elbow bent, dumbbell rack behind, no face"}
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.0, "notes": [
+  "Exactly one correct option: flexion decreases the joint angle (OpenStax 9.6). 'Eklem döner' is rotation, clearly distinct.",
+  "Knee-flexion-goes-backward trap is accurate and matches the 2026-12-12 long video, which publishes the day before.",
+  "Question wording original; history has a curl-plane quiz but no flexion-angle question."
+ ]}
+}

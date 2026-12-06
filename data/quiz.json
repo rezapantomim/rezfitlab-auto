@@ -23,7 +23,8 @@
   ],
   "source_note": "",
   "long_topic": "T03",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20261213-fleksiyon-aci"
  },
  {
   "id": "Q003",
@@ -345,7 +346,8 @@
   ],
   "source_note": "Soru kökü bozuk. Anahtar birden fazla bölümün katılımını gösteriyor.",
   "long_topic": "T11",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20261211-kapali-zincir-eklem"
  },
  {
   "id": "Q027",

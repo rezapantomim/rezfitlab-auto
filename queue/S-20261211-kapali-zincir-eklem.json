@@ -1,0 +1,104 @@
+{
+ "id": "S-20261211-kapali-zincir-eklem",
+ "kind": "short",
+ "short_type": "quiz",
+ "topic_id": "Q026",
+ "related_long_topic": "T11",
+ "publish_at": "2026-12-11T15:00:00Z",
+ "playlist": "quiz",
+ "quiz": {
+  "question": "Kapalı zincir squatta hangi eklemler birlikte hareket eder?",
+  "options": ["Yalnızca diz", "Yalnızca kalça", "Kalça, diz, ayak bileği", "Omuz ve dirsek"],
+  "answer": 2,
+  "explanation": "Ayak yerde sabit olduğu için diz bükülünce kalça ve ayak bileği de onunla birlikte bükülür.",
+  "countdown_s": 4
+ },
+ "upload": {
+  "title": "Kapalı zincir squatta hangi eklemler birlikte hareket eder?",
+  "description": "Kinetik zincir sınav sorusu: ayak yerdeyken squatta hangi eklemler birlikte çalışır? Cevap ve leg extension ile farkı 30 saniyede.\n\nDetaylı anlatım: {LONG_URL}",
+  "tags": [
+   "kapalı zincir",
+   "kapalı kinetik zincir",
+   "kinetik zincir",
+   "squat",
+   "leg extension",
+   "eklem hareketleri",
+   "anatomi",
+   "fitness eğitmenliği",
+   "fitness sınavı",
+   "fitness quiz"
+  ],
+  "hashtags": ["#squat", "#anatomi", "#shorts"],
+  "pinned_comment": "Sen kaç saniyede bildin? Detaylı anlatım: {LONG_URL}"
+ },
+ "sources": [
+  {"title": "Escamilla et al. (1998), Med Sci Sports Exerc — Biomechanics of the knee during closed kinetic chain and open kinetic chain exercises", "url": "https://pubmed.ncbi.nlm.nih.gov/9565938/"},
+  {"title": "Physiopedia — Kinetic Chain", "url": "https://www.physio-pedia.com/Kinetic_Chain"}
+ ],
+ "scenes": [
+  {
+   "title": "Soru",
+   "beats": [
+    {
+     "text": "Kapalı zincir squatta hangi eklemler birlikte hareket eder? Süren başladı!",
+     "visual": {"type": "keyword", "text": "Hangi eklemler?", "highlight": "eklemler", "icon": "question"},
+     "sfx": "riser"
+    }
+   ]
+  },
+  {
+   "title": "Cevap",
+   "beats": [
+    {
+     "text": "Doğru cevap C: kalça, diz ve ayak bileği.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "check", "label": "Kalça"},
+       {"icon": "check", "label": "Diz"},
+       {"icon": "check", "label": "Ayak bileği"}
+      ]
+     },
+     "sfx": "reveal"
+    },
+    {
+     "text": "Ayakların yerde sabit. Dizini büktüğün anda kalçan ve ayak bileğin de onunla birlikte bükülür.",
+     "visual": {
+      "type": "image",
+      "text": "Ayak sabit",
+      "images": [
+       {"provider": "pixabay", "id": "3516208", "url": "https://pixabay.com/get/g703478b77fb5eb85c543a67adf14a7a73df4afb62a49ba5de9e67fa67dd19a5fbb5e667a2b1ce7752b5c81fd3c610cfbd8c0c7a2cc4fa11293e81408a4401cac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-lift-training-bodybuilding-3516208/", "checked": "woman in a barbell back squat inside a rack, side view, feet flat, ankles knees and hips all bent"}
+      ]
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "Leg extension'da ise ayak havada, serbest. Hareket neredeyse yalnızca dizde olur; bu da açık zincir.",
+     "visual": {
+      "type": "image",
+      "text": "Ayak serbest",
+      "images": [
+       {"provider": "pixabay", "id": "7200528", "url": "https://pixabay.com/get/g684ac025331f9c6e00bc12abddb0b2e61244b785652e98236f4dde515752fac8128bc5848be76c55a1c0dad400895b8b9f13a4b96aadc9a4748366b8f3d050ac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-leg-day-exercise-fitness-7200528/", "checked": "woman seated on a leg extension machine, shins under the roller pad, feet in the air, bright gym"}
+      ]
+     }
+    },
+    {
+     "text": "Detaylı anlatım kanalda. Sen kaç saniyede bildin? Yorumlara yaz!",
+     "visual": {
+      "type": "title",
+      "text": "Kaç saniyede?",
+      "highlight": "saniyede",
+      "icon": "timer",
+      "images": [
+       {"provider": "pixabay", "id": "1282232", "url": "https://pixabay.com/get/g68660d362a2024c5438775701e41cb5bf94c36a37cb94d8c1d4825b814145c18875db0f93c869b51709c157405cc8a8672da5307d5b21a89a5742e55e394ab8a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-person-power-strength-strong-1282232/", "checked": "man in a deep barbell back squat, front view, feet flat on the floor, dark gym"}
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.1, "notes": [
+  "Exactly one correct option: in a closed-chain squat the fixed foot couples ankle, knee and hip (Escamilla 1998; Physiopedia). Distractors clearly wrong (single joint or upper-body joints).",
+  "Consistent with the 2026-12-08 open/closed chain long video; question wording original, not in history."
+ ]}
+}

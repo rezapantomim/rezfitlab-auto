@@ -1,0 +1,107 @@
+{
+ "id": "S-20261212-isinma-5dk",
+ "kind": "short",
+ "short_type": "gym",
+ "topic_id": "G-isinma-5dk",
+ "publish_at": "2026-12-12T15:00:00Z",
+ "playlist": "gym",
+ "upload": {
+  "title": "Bacak gününden önce nasıl ısınmalısın? Kısa ve doğru sıra",
+  "description": "Bacak gününe direkt ağır squatla başlama, ama yarım saat esnemeye de gerek yok. Hafif kardiyo, vücut ağırlığıyla hareket ve asıl hareketin hafif ısınma setleri: kısa ve doğru sıralı bir ısınma.",
+  "tags": [
+   "ısınma",
+   "bacak günü",
+   "antrenman öncesi ısınma",
+   "squat ısınma",
+   "ısınma hareketleri",
+   "ısınma seti",
+   "bacak antrenmanı",
+   "salon ipuçları",
+   "squat",
+   "fitness"
+  ],
+  "hashtags": ["#ısınma", "#bacakgünü", "#shorts"],
+  "pinned_comment": "Sen bacak gününden önce nasıl ısınıyorsun? Yaz bakalım!"
+ },
+ "sources": [
+  {"title": "Human Kinetics — Essential warm-up techniques for resistance training (general and specific warm-up)", "url": "https://us.humankinetics.com/blogs/excerpt/essential-warm-up-techniques-for-resistance-training"},
+  {"title": "Ribeiro et al. (2020) — The Role of Specific Warm-up during Bench Press and Squat Exercises: A Novel Approach", "url": "https://pubmed.ncbi.nlm.nih.gov/32971729/"}
+ ],
+ "scenes": [
+  {
+   "title": "Bacak günü ısınması",
+   "beats": [
+    {
+     "text": "Bacak gününe direkt ağır squatla başlıyorsan, ilk ağır setin aslında ısınma oluyor.",
+     "visual": {
+      "type": "image",
+      "text": "Direkt ağır mı?",
+      "images": [
+       {"provider": "pixabay", "id": "1282232", "url": "https://pixabay.com/get/g68660d362a2024c5438775701e41cb5bf94c36a37cb94d8c1d4825b814145c18875db0f93c869b51709c157405cc8a8672da5307d5b21a89a5742e55e394ab8a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-person-power-strength-strong-1282232/", "checked": "man in a deep barbell back squat with a loaded bar, front view, dark gym"}
+      ]
+     },
+     "sfx": "impact"
+    },
+    {
+     "text": "Ama ısınma yarım saatlik bir esneme seansı da değil. Kısa ve doğru sıralı birkaç dakika yeter.",
+     "visual": {
+      "type": "icons",
+      "icons": [
+       {"icon": "clock", "label": "Birkaç dakika"},
+       {"icon": "check", "label": "Doğru sıra"}
+      ]
+     }
+    },
+    {
+     "text": "Önce birkaç dakika hafif bisiklet ya da tempolu yürüyüş. Nabzın ve vücut ısın yükselsin.",
+     "visual": {
+      "type": "image",
+      "text": "Hafif kardiyo",
+      "images": [
+       {"provider": "pixabay", "id": "3338256", "url": "https://pixabay.com/get/g751325007d2bf861144003bc54ddb7c05252501259e0abc3eee97b85f1a4acf076b90951216441153fce607cb5bf1bfec72737b525bde55e44bf8790d3996a88_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/people-adult-music-portrait-woman-3338256/", "checked": "black-and-white photo of a woman riding a stationary bike in a gym, front three-quarter view"}
+      ]
+     },
+     "sfx": "pop"
+    },
+    {
+     "text": "Sonra vücut ağırlığıyla birkaç yavaş squat ve lunge. Kalça, diz ve ayak bileğin hareket açıklığına alışsın.",
+     "visual": {
+      "type": "collage",
+      "images": [
+       {"provider": "pixabay", "id": "4559339", "url": "https://pixabay.com/get/g67c4373b3deb5a19338290e2e095acb8557e75a4137ec2598e4dee2768326d16d78d043db7486a3c209211c26a1da7567369fb1630c52290ecb3a1f58246193f_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/remove-weight-loss-slim-diet-4559339/", "checked": "woman in a bodyweight squat on grass in a park, side view, arms forward, face cropped out", "caption": "Squat"},
+       {"provider": "pixabay", "id": "2699780", "url": "https://pixabay.com/get/g45285e0d1c8e6c118eeeef8631d172185f49ac01407467eb26714ebf9f8e758df1062b6dde08eb5e6c90b8a303dbbac500ad69927820795e5275f65941a75c12_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/young-woman-girl-athletic-nature-2699780/", "checked": "woman in a forward lunge by a river, side view, front knee bent", "caption": "Lunge"}
+      ]
+     }
+    },
+    {
+     "text": "Ve en önemli kısım: asıl hareketi hafif ağırlıkla bir iki set yap, ağırlığı kademeli artır.",
+     "visual": {
+      "type": "exercise_card",
+      "text": "Kısa ısınma",
+      "cues": ["Hafif kardiyo", "Vücut ağırlığı", "Hafif setler"],
+      "icon": "flame",
+      "images": [
+       {"provider": "pixabay", "id": "1845753", "url": "https://pixabay.com/get/g29911aecd5dbf8dbc361624219e7e90721769639a3f08cd14fc224e24bb9b97b334376427098a07e85c2051d35c795502e1520da1e368751882fa7cba5789973_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/exercise-fitness-man-model-1845753/", "checked": "man in a bodyweight squat, side view, arms straight forward, white background"}
+      ]
+     }
+    },
+    {
+     "text": "Böylece ilk ağır setin gerçekten antrenman olur, ısınma değil.",
+     "visual": {
+      "type": "title",
+      "text": "İlk set antrenman",
+      "highlight": "antrenman",
+      "icon": "check",
+      "images": [
+       {"provider": "pixabay", "id": "3516208", "url": "https://pixabay.com/get/g703478b77fb5eb85c543a67adf14a7a73df4afb62a49ba5de9e67fa67dd19a5fbb5e667a2b1ce7752b5c81fd3c610cfbd8c0c7a2cc4fa11293e81408a4401cac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-lift-training-bodybuilding-3516208/", "checked": "woman in a barbell back squat inside a rack, side view, feet flat on the floor"}
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.0, "notes": [
+  "General (light cardio) then specific warm-up (bodyweight moves, light sets of the main lift with gradual load increase) matches the Human Kinetics / NSCA-style recommendation; 'en önemli kısım' for the specific warm-up is backed by Ribeiro et al. 2020.",
+  "No injury-prevention promises or durations stated as facts; no numbers to source. Loop line returns to the hook (first heavy set)."
+ ]}
+}
