@@ -62,8 +62,9 @@
   ],
   "gym_angle": "leg extension mı squat mı, rehabilitasyon ve performans",
   "order": 4,
-  "status": "queued",
-  "episode": "L-20261208-acik-kapali-zincir"
+  "status": "done",
+  "episode": "L-20261208-acik-kapali-zincir",
+  "video_id": "8ggBJI4S9T4"
  },
  {
   "id": "T03",

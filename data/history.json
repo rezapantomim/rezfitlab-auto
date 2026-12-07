@@ -166,8 +166,33 @@
    "uploaded_at": "2026-12-06T14:31:25+00:00",
    "seconds": 34.0,
    "music": null,
+   "thumb": null
+  },
+  {
+   "id": "S-20261208-hipthrust-cene",
+   "kind": "short",
+   "topic_id": "G-hipthrust-cene",
+   "title": "Hip thrustta tavana bakma: çene ve kaburga ayarı",
+   "video_id": "N8xtgq3PXiM",
+   "publish_at": "2026-12-08T15:00:00Z",
+   "uploaded_at": "2026-12-07T17:10:30+00:00",
+   "seconds": 33.4,
+   "music": null,
    "thumb": null,
-   "comment_pending": "Sen kaç saniyede bildin? Detaylı anlatım: https://youtu.be/_jdLmdpXYpA"
+   "comment_pending": "Sen hip thrustta nereye bakıyorsun: tavana mı, dizlerine mi?"
+  },
+  {
+   "id": "L-20261208-acik-kapali-zincir",
+   "kind": "long",
+   "topic_id": "T11",
+   "title": "Açık Zincir mi Kapalı Zincir mi? Egzersiz Seçimi (Sınav + Salon)",
+   "video_id": "8ggBJI4S9T4",
+   "publish_at": "2026-12-08T17:00:00Z",
+   "uploaded_at": "2026-12-07T18:03:48+00:00",
+   "seconds": 591.2,
+   "music": null,
+   "thumb": true,
+   "comment_pending": "Küçük test: lat pulldown açık zincir mi, kapalı zincir mi? Cevabını ve nedenini yorumlara yaz!"
   }
  ]
 }
