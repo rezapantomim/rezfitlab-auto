@@ -20,11 +20,18 @@
    "kalça kası",
    "fitness"
   ],
-  "hashtags": ["#hipthrust", "#kalçaantrenmanı", "#shorts"],
+  "hashtags": [
+   "#hipthrust",
+   "#kalçaantrenmanı",
+   "#shorts"
+  ],
   "pinned_comment": "Sen hip thrustta nereye bakıyorsun: tavana mı, dizlerine mi?"
  },
  "sources": [
-  {"title": "Contreras, Cronin & Schoenfeld (2011), Strength and Conditioning Journal — Barbell Hip Thrust (exercise technique column)", "url": "https://www.lookgreatnaked.com/articles/barbell_hip_thrust.pdf"}
+  {
+   "title": "Contreras, Cronin & Schoenfeld (2011), Strength and Conditioning Journal — Barbell Hip Thrust (exercise technique column)",
+   "url": "https://www.lookgreatnaked.com/articles/barbell_hip_thrust.pdf"
+  }
  ],
  "scenes": [
   {
@@ -33,11 +40,14 @@
     {
      "text": "Hip thrustta tavana bakıyorsan, yükün bir kısmını beline kaydırıyor olabilirsin.",
      "visual": {
-      "type": "image",
-      "text": "Tavana bakma",
-      "images": [
-       {"provider": "pixabay", "id": "6894895", "url": "https://pixabay.com/get/g74a1c65e7d8e1a9a1f54e82ac8c505862277d28ace44fffd56daabd9d6f9c665ed2e4e601ed5cd1fe9e6d15532b97555762b9d28e77f5d1d797a8376ae3cb1a3_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-fitness-exercise-health-6894895/", "checked": "woman in a glute bridge on the floor, hips lifted, head resting on the floor, side view, bright room"}
-      ]
+      "type": "diagram",
+      "name": "joint_action",
+      "text": "Hip thrust",
+      "params": {
+       "from": 95,
+       "to": 175,
+       "label": "Kalça ekstansiyonu"
+      }
      },
      "sfx": "impact"
     },
@@ -46,8 +56,14 @@
      "visual": {
       "type": "icons",
       "icons": [
-       {"icon": "up", "label": "Kaburga açılır"},
-       {"icon": "warning", "label": "Bel kavislenir"}
+       {
+        "icon": "up",
+        "label": "Kaburga açılır"
+       },
+       {
+        "icon": "warning",
+        "label": "Bel kavislenir"
+       }
       ]
      }
     },
@@ -56,9 +72,21 @@
      "visual": {
       "type": "exercise_card",
       "text": "Hip thrust",
-      "cues": ["Çene hafif içeri", "Bakış dizlere", "Kaburgalar aşağı"],
+      "cues": [
+       "Çene hafif içeri",
+       "Bakış dizlere",
+       "Kaburgalar aşağı"
+      ],
       "images": [
-       {"provider": "pixabay", "id": "6894895", "url": "https://pixabay.com/get/g74a1c65e7d8e1a9a1f54e82ac8c505862277d28ace44fffd56daabd9d6f9c665ed2e4e601ed5cd1fe9e6d15532b97555762b9d28e77f5d1d797a8376ae3cb1a3_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-fitness-exercise-health-6894895/", "checked": "woman in a glute bridge on the floor, hips lifted, side view, bright room"}
+       {
+        "provider": "pixabay",
+        "id": "5780931",
+        "url": "https://pixabay.com/get/ga611b9c1dd642ec3bd086606a0cb33c4e5c4512cdecda438f742b2e68ca0893c780c032a1c05ff447c139565f5660476ff2518cbae1b977f391e837bd559fb50_1280.jpg",
+        "license": "Pixabay Content License",
+        "credit": "",
+        "page": "https://pixabay.com/photos/yoga-elastic-band-squat-5780931/",
+        "checked": "close-up of a woman's hips and thighs in black leggings, hands on hips, red resistance band above the knees, no face"
+       }
       ]
      },
      "sfx": "pop"
@@ -69,7 +97,15 @@
       "type": "image",
       "text": "Kalçayı sık",
       "images": [
-       {"provider": "pixabay", "id": "5780931", "url": "https://pixabay.com/get/ga611b9c1dd642ec3bd086606a0cb33c4e5c4512cdecda438f742b2e68ca0893c780c032a1c05ff447c139565f5660476ff2518cbae1b977f391e837bd559fb50_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/yoga-elastic-band-squat-5780931/", "checked": "close-up of a woman's hips and thighs in black leggings, hands on hips, red resistance band above the knees, no face"}
+       {
+        "provider": "pixabay",
+        "id": "5780931",
+        "url": "https://pixabay.com/get/ga611b9c1dd642ec3bd086606a0cb33c4e5c4512cdecda438f742b2e68ca0893c780c032a1c05ff447c139565f5660476ff2518cbae1b977f391e837bd559fb50_1280.jpg",
+        "license": "Pixabay Content License",
+        "credit": "",
+        "page": "https://pixabay.com/photos/yoga-elastic-band-squat-5780931/",
+        "checked": "close-up of a woman's hips and thighs in black leggings, hands on hips, red resistance band above the knees, no face"
+       }
       ]
      }
     },
@@ -81,15 +117,28 @@
       "highlight": "Dizlerine",
       "icon": "eye",
       "images": [
-       {"provider": "pixabay", "id": "6894895", "url": "https://pixabay.com/get/g74a1c65e7d8e1a9a1f54e82ac8c505862277d28ace44fffd56daabd9d6f9c665ed2e4e601ed5cd1fe9e6d15532b97555762b9d28e77f5d1d797a8376ae3cb1a3_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-fitness-exercise-health-6894895/", "checked": "woman in a glute bridge on the floor, hips lifted, side view, bright room"}
+       {
+        "provider": "pixabay",
+        "id": "5780931",
+        "url": "https://pixabay.com/get/ga611b9c1dd642ec3bd086606a0cb33c4e5c4512cdecda438f742b2e68ca0893c780c032a1c05ff447c139565f5660476ff2518cbae1b977f391e837bd559fb50_1280.jpg",
+        "license": "Pixabay Content License",
+        "credit": "",
+        "page": "https://pixabay.com/photos/yoga-elastic-band-squat-5780931/",
+        "checked": "close-up of a woman's hips and thighs in black leggings, hands on hips, red resistance band above the knees, no face"
+       }
       ]
      }
     }
    ]
   }
  ],
- "critic": {"passed": true, "score": 7.8, "notes": [
-  "Cues (chin tucked, eyes forward, ribs down, glutes squeezed, no extra lumbar extension at lockout) follow the Contreras/Cronin/Schoenfeld SCJ technique column; head extension -> more lumbar extension phrased as 'olabilir'.",
-  "Back pain -> sağlık uzmanı. Soft: photos show a floor glute bridge rather than a bench hip thrust (closest checked match)."
- ]}
+ "critic": {
+  "passed": true,
+  "score": 7.8,
+  "notes": [
+   "Cues (chin tucked, eyes forward, ribs down, glutes squeezed, no extra lumbar extension at lockout) follow the Contreras/Cronin/Schoenfeld SCJ technique column; head extension -> more lumbar extension phrased as 'olabilir'.",
+   "Back pain -> sağlık uzmanı. Soft: photos show a floor glute bridge rather than a bench hip thrust (closest checked match).",
+   "2026-12-07 fix: glute-bridge photo (6894895) removed; no real hip thrust photo on Pixabay/Wikimedia, so beat 1 is an animated hip-extension diagram and beats 3/5 have no photo."
+  ]
+ }
 }
