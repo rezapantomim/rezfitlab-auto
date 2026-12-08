@@ -190,8 +190,7 @@
    "uploaded_at": "2026-12-07T18:03:48+00:00",
    "seconds": 591.2,
    "music": null,
-   "thumb": true,
-   "comment_pending": "Küçük test: lat pulldown açık zincir mi, kapalı zincir mi? Cevabını ve nedenini yorumlara yaz!"
+   "thumb": true
   },
   {
    "id": "S-20261209-yana-egilme-duzlem",
@@ -205,6 +204,19 @@
    "music": null,
    "thumb": null,
    "comment_pending": "Sen kaç saniyede bildin? Detaylı anlatım: https://youtu.be/_jdLmdpXYpA"
+  },
+  {
+   "id": "S-20261210-plank-kalca",
+   "kind": "short",
+   "topic_id": "G-plank-kalca",
+   "title": "Plankta kalçan düşüyorsa ne yapmalısın?",
+   "video_id": "028NjclHyng",
+   "publish_at": "2026-12-10T15:00:00Z",
+   "uploaded_at": "2026-12-08T23:50:45+00:00",
+   "seconds": 31.1,
+   "music": null,
+   "thumb": null,
+   "comment_pending": "Doğru formda en uzun plank süren kaç saniye? Dürüst ol!"
   }
  ]
 }
