@@ -25,8 +25,7 @@
   GitHub dry runs green: S-20261129 (run 46040889859), L-20261201 (run 46041665218).
 
 ## Decisions
-- Decision 2026-11-28: keep 2 long + 7 Shorts/week until Fri 2026-12-04, then decide on scaling (e.g. 4 long/week or daily long)
-  using the real Claude usage of the first automatic weekly run (Sun 11-29) and viewer feedback. Daily long ≈ 2.5x writing usage.
+- Decision 2026-12-08: stay at 2 long + 7 Shorts/week (owner). Scaling stays open; daily long ≈ 2.5x writing usage.
 - Fully automatic, no human review; writing on the owner's PC (Claude Code), render/upload on GitHub Actions.
 - Turkish, two audiences (gym-goers + instructor-exam candidates), two-layer long videos.
 - Start 2 long (Tue/Sat 20:00 TRT) + 7 Shorts (daily 18:00 TRT); ramp later (see `schedule.ramp_note`). Voice tr-TR-AhmetNeural.
