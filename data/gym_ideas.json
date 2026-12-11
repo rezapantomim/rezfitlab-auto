@@ -44,8 +44,9 @@
  {
   "id": "G-isinma-5dk",
   "idea": "Bacak gününden önce 5 dakikalık ısınma mantığı",
-  "status": "queued",
-  "episode": "S-20261212-isinma-5dk"
+  "status": "done",
+  "episode": "S-20261212-isinma-5dk",
+  "video_id": "XRVS4OFCdeY"
  },
  {
   "id": "G-kardiyo-once-sonra",

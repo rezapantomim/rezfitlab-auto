@@ -77,8 +77,9 @@
   ],
   "gym_angle": "squat ve curl tekniğini eklem açısıyla okumak",
   "order": 5,
-  "status": "queued",
-  "episode": "L-20261212-fleksiyon-ekstansiyon"
+  "status": "done",
+  "episode": "L-20261212-fleksiyon-ekstansiyon",
+  "video_id": "VY4MKVhXUe0"
  },
  {
   "id": "T26",

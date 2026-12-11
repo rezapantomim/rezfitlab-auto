@@ -228,6 +228,32 @@
    "music": null,
    "thumb": null,
    "comment_pending": "Sen kaç saniyede bildin? Detaylı anlatım: https://youtu.be/8ggBJI4S9T4"
+  },
+  {
+   "id": "S-20261212-isinma-5dk",
+   "kind": "short",
+   "topic_id": "G-isinma-5dk",
+   "title": "Bacak gününden önce nasıl ısınmalısın? Kısa ve doğru sıra",
+   "video_id": "XRVS4OFCdeY",
+   "publish_at": "2026-12-12T15:00:00Z",
+   "uploaded_at": "2026-12-11T06:14:09+00:00",
+   "seconds": 34.3,
+   "music": null,
+   "thumb": null,
+   "comment_pending": "Sen bacak gününden önce nasıl ısınıyorsun? Yaz bakalım!"
+  },
+  {
+   "id": "L-20261212-fleksiyon-ekstansiyon",
+   "kind": "long",
+   "topic_id": "T03",
+   "title": "Fleksiyon ve Ekstansiyon: Squatta İnerken Hangi Kas Çalışır?",
+   "video_id": "VY4MKVhXUe0",
+   "publish_at": "2026-12-12T17:00:00Z",
+   "uploaded_at": "2026-12-11T07:02:25+00:00",
+   "seconds": 629.0,
+   "music": null,
+   "thumb": true,
+   "comment_pending": "Küçük test: deadliftte yerden kalkarken kalçada fleksiyon mu olur, ekstansiyon mu? Cevabını ve nedenini yaz!"
   }
  ]
 }
