@@ -253,6 +253,19 @@
    "music": null,
    "thumb": true,
    "comment_pending": "Küçük test: deadliftte yerden kalkarken kalçada fleksiyon mu olur, ekstansiyon mu? Cevabını ve nedenini yaz!"
+  },
+  {
+   "id": "S-20261213-fleksiyon-aci",
+   "kind": "short",
+   "topic_id": "Q002",
+   "title": "Fleksiyon sırasında eklemdeki açıya ne olur?",
+   "video_id": "li69Jh2eiko",
+   "publish_at": "2026-12-13T15:00:00Z",
+   "uploaded_at": "2026-12-12T06:12:35+00:00",
+   "seconds": 33.6,
+   "music": null,
+   "thumb": null,
+   "comment_pending": "Sen kaç saniyede bildin? Detaylı anlatım: https://youtu.be/VY4MKVhXUe0"
   }
  ]
 }
