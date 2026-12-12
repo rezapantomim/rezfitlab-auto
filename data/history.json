@@ -238,8 +238,7 @@
    "uploaded_at": "2026-12-11T06:14:09+00:00",
    "seconds": 34.3,
    "music": null,
-   "thumb": null,
-   "comment_pending": "Sen bacak gününden önce nasıl ısınıyorsun? Yaz bakalım!"
+   "thumb": null
   },
   {
    "id": "L-20261212-fleksiyon-ekstansiyon",
@@ -251,8 +250,7 @@
    "uploaded_at": "2026-12-11T07:02:25+00:00",
    "seconds": 629.0,
    "music": null,
-   "thumb": true,
-   "comment_pending": "Küçük test: deadliftte yerden kalkarken kalçada fleksiyon mu olur, ekstansiyon mu? Cevabını ve nedenini yaz!"
+   "thumb": true
   },
   {
    "id": "S-20261213-fleksiyon-aci",
