@@ -1,0 +1,59 @@
+{
+ "id": "S-20261214-squat-kalkis-diz",
+ "kind": "short",
+ "short_type": "quiz",
+ "topic_id": "Q021",
+ "related_long_topic": "T03",
+ "publish_at": "2026-12-14T15:00:00Z",
+ "playlist": "quiz",
+ "quiz": {
+  "question": "Squattan kalkarken dizde hangi hareket olur?",
+  "options": ["Diz fleksiyonu", "Diz ekstansiyonu", "Diz abdüksiyonu", "Diz rotasyonu"],
+  "answer": 1,
+  "explanation": "Kalkışta diz açısı büyür; bu diz ekstansiyonudur ve onu quadriceps kısalarak yapar.",
+  "countdown_s": 4
+ },
+ "upload": {
+  "title": "Squattan kalkarken dizde hangi hareket olur?",
+  "description": "Anatomi sınav sorusu: squatın kalkış evresinde dizde ne olur? Cevap, çalışan kas ve inişteki tuzak 30 saniyede.\n\nDetaylı anlatım: {LONG_URL}",
+  "tags": ["squat", "diz ekstansiyonu", "diz fleksiyonu", "quadriceps", "konsantrik kasılma", "eklem hareketleri", "anatomi", "fitness eğitmenliği", "fitness sınavı", "fitness quiz"],
+  "hashtags": ["#anatomi", "#fitnesseğitmeni", "#shorts"],
+  "pinned_comment": "Sen kaç saniyede bildin? Detaylı anlatım: {LONG_URL}"
+ },
+ "sources": [
+  {"title": "OpenStax Anatomy and Physiology 2e — 9.6 Types of Body Movements", "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-types-of-body-movements"},
+  {"title": "Escamilla (2001), Med Sci Sports Exerc — Knee biomechanics of the dynamic squat exercise", "url": "https://pubmed.ncbi.nlm.nih.gov/11194098/"}
+ ],
+ "scenes": [
+  {
+   "title": "Soru",
+   "beats": [
+    {"text": "Squattan kalkarken dizde hangi hareket olur? Süren başladı!",
+     "visual": {"type": "keyword", "text": "Dizde ne olur?", "highlight": "Dizde", "icon": "question"},
+     "sfx": "riser"}
+   ]
+  },
+  {
+   "title": "Cevap",
+   "beats": [
+    {"text": "Doğru cevap B: diz ekstansiyonu. Kalkışta diz açısı büyür, yani diz açılır.",
+     "visual": {"type": "diagram", "name": "joint_action", "text": "Diz ekstansiyonu", "params": {"from": 70, "to": 175, "label": "Açı büyür"}},
+     "sfx": "reveal"},
+    {"text": "Bu işi uyluğun önündeki quadriceps yapar; kalkışta kısalarak, yani konsantrik çalışır.",
+     "visual": {"type": "image", "text": "Quadriceps", "images": [
+      {"provider": "pixabay", "id": "7200528", "url": "https://pixabay.com/get/g684ac025331f9c6e00bc12abddb0b2e61244b785652e98236f4dde515752fac8128bc5848be76c55a1c0dad400895b8b9f13a4b96aadc9a4748366b8f3d050ac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-leg-day-exercise-fitness-7200528/", "checked": "woman seated on a leg extension machine, shins under the roller pad, knees extending, bright gym"}]},
+     "sfx": "pop"},
+    {"text": "Tuzak şu: inişte diz fleksiyonu olur, ama yine quadriceps çalışır; bu kez uzayarak frenler.",
+     "visual": {"type": "image", "text": "İnişte de quadriceps", "images": [
+      {"provider": "pixabay", "id": "1282232", "url": "https://pixabay.com/get/g68660d362a2024c5438775701e41cb5bf94c36a37cb94d8c1d4825b814145c18875db0f93c869b51709c157405cc8a8672da5307d5b21a89a5742e55e394ab8a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-person-power-strength-strong-1282232/", "checked": "tattooed man at the bottom of a deep barbell back squat, front view, dark gym"}]}},
+    {"text": "Detaylı anlatım kanalda. Sen kaç saniyede bildin? Yorumlara yaz!",
+     "visual": {"type": "title", "text": "Kaç saniyede?", "highlight": "saniyede", "icon": "timer", "images": [
+      {"provider": "pixabay", "id": "3516208", "url": "https://pixabay.com/get/g703478b77fb5eb85c543a67adf14a7a73df4afb62a49ba5de9e67fa67dd19a5fbb5e667a2b1ce7752b5c81fd3c610cfbd8c0c7a2cc4fa11293e81408a4401cac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-lift-training-bodybuilding-3516208/", "checked": "woman in a barbell back squat inside a rack, side view"}]}}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.0, "notes": [
+  "Exactly one correct option: rising from a squat = knee extension by the quadriceps (concentric); abduction/rotation are not the squat ascent action (OpenStax 9.6, Escamilla 2001).",
+  "Trap (descent = knee flexion but quadriceps still work eccentrically) matches the 2026-12-12 long video. Question original; history has squat plane/closed-chain questions but not this one."
+ ]}
+}

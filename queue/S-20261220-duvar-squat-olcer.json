@@ -1,0 +1,58 @@
+{
+ "id": "S-20261220-duvar-squat-olcer",
+ "kind": "short",
+ "short_type": "quiz",
+ "topic_id": "Q042",
+ "related_long_topic": "T21",
+ "publish_at": "2026-12-20T15:00:00Z",
+ "playlist": "quiz",
+ "quiz": {
+  "question": "Duvar squatı testi en çok neyi ölçer?",
+  "options": ["Azami kuvveti", "Statik dayanıklılığı", "Esnekliği", "Patlayıcı gücü"],
+  "answer": 1,
+  "explanation": "Tutuş süresi, bacakların izometrik bir kuvveti ne kadar sürdürebildiğini gösterir; azami kuvveti doğrudan ölçmez.",
+  "countdown_s": 4
+ },
+ "upload": {
+  "title": "Duvar squatı testi en çok neyi ölçer?",
+  "description": "Fitness testi sorusu: duvar squatı (wall sit) kuvveti mi, dayanıklılığı mı ölçer? Cevap ve doğru form 30 saniyede.\n\nDetaylı anlatım: {LONG_URL}",
+  "tags": ["duvar squatı", "wall sit", "statik squat testi", "statik dayanıklılık", "izometrik egzersiz", "kas dayanıklılığı", "fitness testi", "fitness eğitmenliği", "fitness sınavı", "fitness quiz"],
+  "hashtags": ["#duvarsquatı", "#fitnesseğitmeni", "#shorts"],
+  "pinned_comment": "Sen kaç saniyede bildin? Detaylı anlatım: {LONG_URL}"
+ },
+ "sources": [
+  {"title": "Topend Sports — Wall Squat Test", "url": "https://www.topendsports.com/testing/tests/wall-squat.htm"}
+ ],
+ "scenes": [
+  {
+   "title": "Soru",
+   "beats": [
+    {"text": "Duvar squatı testi en çok neyi ölçer? Süren başladı!",
+     "visual": {"type": "keyword", "text": "Neyi ölçer?", "highlight": "ölçer", "icon": "question"},
+     "sfx": "riser"}
+   ]
+  },
+  {
+   "title": "Cevap",
+   "beats": [
+    {"text": "Doğru cevap B: statik dayanıklılık. Puanın, pozisyonu kaç saniye koruyabildiğindir.",
+     "visual": {"type": "keyword", "text": "Statik dayanıklılık", "highlight": "Statik", "icon": "timer", "images": [
+      {"provider": "pixabay", "id": "4610989", "url": "https://pixabay.com/get/g98f0832cf217ec284a474b4443f3acb0d821acbed95102a4a531266a8c3c6a3622e96dc0b78e245b79c223d065f673289586eabde2e6502cce5c864b8fcd523a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/time-management-schedule-business-4610989/", "checked": "a hand holding up a silver stopwatch against a dark blue background"}]},
+     "sfx": "reveal"},
+    {"text": "Sırt duvarda, dizler yaklaşık 90 derecede. Form bozulduğu anda süre durur.",
+     "visual": {"type": "diagram", "name": "joint_action", "text": "Diz: 90 derece", "params": {"from": 175, "to": 90, "label": "Uyluk yere paralel"}},
+     "sfx": "pop"},
+    {"text": "Tuzak şu: uzun dayanmak, en ağır kaldıran olmak demek değildir. Azami kuvvet başka testlerle ölçülür.",
+     "visual": {"type": "image", "text": "Azami kuvvet ayrı", "images": [
+      {"provider": "pixabay", "id": "1282232", "url": "https://pixabay.com/get/g68660d362a2024c5438775701e41cb5bf94c36a37cb94d8c1d4825b814145c18875db0f93c869b51709c157405cc8a8672da5307d5b21a89a5742e55e394ab8a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-person-power-strength-strong-1282232/", "checked": "tattooed man in a deep heavy barbell back squat, front view, dark gym"}]}},
+    {"text": "Detaylı anlatım kanalda. Sen kaç saniyede bildin? Yorumlara yaz!",
+     "visual": {"type": "title", "text": "Kaç saniyede?", "highlight": "saniyede", "icon": "timer", "images": [
+      {"provider": "pixabay", "id": "7683809", "url": "https://pixabay.com/get/gd7bca56631ccc4259476a9501cd26c886f406ebaff4fb58b1608fa420f73600163d363f8ced541f8a0a44c37de20ec80ed8cda836e00c5ee6757ce862c24ee0d_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/time-chronometer-chronograph-7683809/", "checked": "three analogue stopwatches on a black reflective surface"}]}}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.0, "notes": [
+  "Exactly one correct option: wall squat hold time = static (isometric) muscular endurance of the legs; it does not directly measure max strength, flexibility or power (Topend Sports; AHA item 42 note).",
+  "Publishes the day after the T21 long video, which explains the protocol. Form cues (back on the wall, ~90 deg knees, stop when form breaks) consistent with it."
+ ]}
+}

@@ -1,0 +1,44 @@
+{
+ "id": "S-20261219-kas-agrisi",
+ "kind": "short",
+ "short_type": "gym",
+ "topic_id": "G-kas-agrisi",
+ "publish_at": "2026-12-19T15:00:00Z",
+ "playlist": "gym",
+ "upload": {
+  "title": "Ertesi gün kas ağrısı yoksa antrenman işe yaramadı mı?",
+  "description": "Antrenmandan sonraki gün ağrı hissetmiyorsan boşa mı çalıştın? Gecikmiş kas ağrısının gelişimle ilişkisi ve ilerlemeyi neyle ölçmen gerektiği, 35 saniyede.",
+  "tags": ["kas ağrısı", "gecikmiş kas ağrısı", "DOMS", "antrenman sonrası ağrı", "kas gelişimi", "antrenman takibi", "progresif yüklenme", "RPE", "fitness efsaneleri", "salon ipuçları"],
+  "hashtags": ["#kasağrısı", "#fitness", "#shorts"],
+  "pinned_comment": "Sen ilerlemeni neyle takip ediyorsun: ağrıyla mı, defterle mi?"
+ },
+ "sources": [
+  {"title": "Schoenfeld & Contreras (2013), Strength Cond J — Is postexercise muscle soreness a valid indicator of muscular adaptations?", "url": "https://bretcontreras.com/wp-content/uploads/Is-Postexercise-Muscle-Soreness-a-Valid-Indicator-of-Muscular-Adaptations.pdf"}
+ ],
+ "scenes": [
+  {
+   "title": "Ağrı yoksa boşa mı?",
+   "beats": [
+    {"text": "Ertesi gün ağrı yoksa antrenman boşa mı gitti? Hayır.",
+     "visual": {"type": "image", "text": "Ağrı yok, boşa mı?", "images": [
+      {"provider": "pixabay", "id": "4559333", "url": "https://pixabay.com/get/g60f1e648856361a0156c5c5c9af5d681d791cf97cf320afbc89e2580e612bbf03f9e804d98d71e127e7bacd4391e97c20b713dd5088557e3452fa2322f83d14a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/remove-weight-loss-slim-diet-4559333/", "checked": "legs of a woman in black leggings and blue trainers on outdoor stone stairs, no face"}]},
+     "sfx": "impact"},
+    {"text": "Gecikmiş kas ağrısı en çok yeni bir harekette ya da alışık olmadığın bir yükte çıkar. Aynı programı tekrarladıkça vücudun alışır ve ağrı azalır.",
+     "visual": {"type": "icons", "icons": [{"icon": "plus", "label": "Yeni hareket"}, {"icon": "down", "label": "Alıştıkça azalır"}]}},
+    {"text": "Uzmanlara göre ağrı, gelişimin güvenilir bir göstergesi değil. Uzun bir koşu da bacaklarını ağrıtır, ama kaslarını büyütmez.",
+     "visual": {"type": "keyword", "text": "Ağrı gelişim değil", "highlight": "gelişim", "images": [
+      {"provider": "pixabay", "id": "8592037", "url": "https://pixabay.com/get/g6537300e429b09542d9b5aee0e9daa065056f30fcffc99e3305ecd365febc169c25a5451aa30c897ac9b794c2f2c5010cddcd687e4073d4fa099dddd8081b778_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/asian-woman-gym-fitness-workout-8592037/", "checked": "woman sitting on the edge of a treadmill resting, hand on her head, tired"}]}},
+    {"text": "İlerlemeyi ağrıyla değil, defterle ölç: aynı RPE'de ağırlık ya da tekrar artıyor mu, ona bak. Keskin bir ağrı ya da şişlik varsa bir sağlık uzmanına danış.",
+     "visual": {"type": "icons", "icons": [{"icon": "dumbbell", "label": "Ağırlık"}, {"icon": "chart", "label": "Tekrar"}, {"icon": "pulse", "label": "RPE"}]}},
+    {"text": "Yani ertesi gün ağrı yoksa, antrenman yine de işini yapmış olabilir.",
+     "visual": {"type": "image", "text": "Defter kazanır", "images": [
+      {"provider": "pixabay", "id": "3516208", "url": "https://pixabay.com/get/g703478b77fb5eb85c543a67adf14a7a73df4afb62a49ba5de9e67fa67dd19a5fbb5e667a2b1ce7752b5c81fd3c610cfbd8c0c7a2cc4fa11293e81408a4401cac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-lift-training-bodybuilding-3516208/", "checked": "woman in a barbell back squat inside a rack, side view"}]},
+     "sfx": "pop"}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.0, "notes": [
+  "Schoenfeld & Contreras 2013: DOMS is not a valid indicator of muscular adaptation; endurance events cause soreness without hypertrophy; soreness falls with repeated bouts.",
+  "Fixed in review: progress cue now 'more weight or reps at the same RPE' (was 'RPE rising'). Safety line for sharp pain or swelling -> sağlık uzmanı. Loop line echoes the hook."
+ ]}
+}

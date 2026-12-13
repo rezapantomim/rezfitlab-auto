@@ -51,12 +51,14 @@
  {
   "id": "G-kardiyo-once-sonra",
   "idea": "Kardiyo ağırlıktan önce mi sonra mı?",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20261215-kardiyo-once-sonra"
  },
  {
   "id": "G-bolgesel-yag",
   "idea": "Bölgesel yağ yakımı efsanesi: mekik göbek yağını eritir mi?",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20261217-bolgesel-yag"
  },
  {
   "id": "G-protein-30g",
@@ -68,7 +70,8 @@
  {
   "id": "G-kas-agrisi",
   "idea": "Ertesi gün kas ağrısı olmadıysa antrenman işe yaramadı mı?",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20261219-kas-agrisi"
  },
  {
   "id": "G-dinlenme-set",

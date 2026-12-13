@@ -1,0 +1,44 @@
+{
+ "id": "S-20261217-bolgesel-yag",
+ "kind": "short",
+ "short_type": "gym",
+ "topic_id": "G-bolgesel-yag",
+ "publish_at": "2026-12-17T15:00:00Z",
+ "playlist": "gym",
+ "upload": {
+  "title": "Mekik göbek yağını eritir mi? Bölgesel yağ yakımı efsanesi",
+  "description": "Her gün mekik çekmek göbek yağını eritir mi? Bölgesel yağ yakımı hakkında bir araştırma ne buldu ve karın bölgesi için neye odaklanmalısın, 35 saniyede.",
+  "tags": ["bölgesel yağ yakımı", "göbek yağı", "mekik", "karın kası", "karın egzersizi", "yağ yakımı", "fitness efsaneleri", "kilo verme", "fitness ipuçları", "salon ipuçları"],
+  "hashtags": ["#yağyakımı", "#fitness", "#shorts"],
+  "pinned_comment": "Sen de bölgesel yağ yakımına inanıyor muydun? Yorumlara yaz!"
+ },
+ "sources": [
+  {"title": "Vispute et al. (2011), J Strength Cond Res — The effect of abdominal exercise on abdominal fat", "url": "https://pubmed.ncbi.nlm.nih.gov/21804427/"}
+ ],
+ "scenes": [
+  {
+   "title": "Mekik göbeği eritir mi?",
+   "beats": [
+    {"text": "Her gün yüz mekik çekiyorsun ama göbek yerinden kıpırdamıyor mu?",
+     "visual": {"type": "image", "text": "Yüz mekik?", "images": [
+      {"provider": "pixabay", "id": "2250970", "url": "https://pixabay.com/get/gc77177659a9178bad2c822a49229c31f80cea78ad60dae855661297a79137f967612b11442a63ab8232c3660af19b8896cb1b7f28b147306d73c70225813bb66_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-crunches-sport-training-2250970/", "checked": "woman doing a crunch on a blue mat, hands behind her head, knees bent, dark studio"}]},
+     "sfx": "impact"},
+    {"text": "Bir araştırmada katılımcılar altı hafta boyunca karın egzersizi yaptı. Karın kasları güçlendi, ama karın yağı kontrol grubundan farklı azalmadı.",
+     "visual": {"type": "icons", "icons": [{"icon": "muscle", "label": "Kas güçlendi"}, {"icon": "minus", "label": "Yağ değişmedi"}]}},
+    {"text": "Çünkü pratikte vücut yağı, çalıştırdığın kasın üstünden seçilerek harcanmaz.",
+     "visual": {"type": "image", "text": "Bölgesel yakım yok", "images": [
+      {"provider": "pixabay", "id": "2354", "url": "https://pixabay.com/get/gbdee1b397cc038aa0ac642ba755e143506711db427079ae549d2425d73a39f97dd4f2222ec2ec7f14ddd2149afef6428_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/belly-body-calories-diet-exercise-2354/", "checked": "black-and-white close-up of a woman's waist with a measuring tape around it, no face"}]}},
+    {"text": "Mekiği bırakma, ama göbek için asıl işi şunlar yapar: düzenli antrenman, beslenme ve sabır.",
+     "visual": {"type": "icons", "icons": [{"icon": "dumbbell", "label": "Antrenman"}, {"icon": "food", "label": "Beslenme"}, {"icon": "calendar", "label": "Sabır"}]}},
+    {"text": "Yani sorun mekik değil, ondan beklediğin şey.",
+     "visual": {"type": "keyword", "text": "Mekik değil, beklenti", "highlight": "beklenti", "images": [
+      {"provider": "pixabay", "id": "2250970", "url": "https://pixabay.com/get/gc77177659a9178bad2c822a49229c31f80cea78ad60dae855661297a79137f967612b11442a63ab8232c3660af19b8896cb1b7f28b147306d73c70225813bb66_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-crunches-sport-training-2250970/", "checked": "woman doing a crunch on a blue mat, dark studio"}]},
+     "sfx": "pop"}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 7.8, "notes": [
+  "Vispute et al. 2011: 6 weeks of abdominal exercise improved abdominal muscular endurance but did not reduce abdominal fat vs control. 'Pratikte' hedges against newer small studies.",
+  "No body shaming, no weight-loss speed promise; fix is training + nutrition + patience. Photos: woman doing crunches, B/W waist with measuring tape (no face)."
+ ]}
+}

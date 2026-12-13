@@ -1,0 +1,224 @@
+{
+ "id": "L-20261215-rpe-efor-olcegi",
+ "kind": "long",
+ "topic_id": "T26",
+ "publish_at": "2026-12-15T17:00:00Z",
+ "playlist": "exam",
+ "thumb_text": "RPE 7 Ne Demek?",
+ "thumb_highlight": "7",
+ "thumb_pose": "after-set",
+ "upload": {
+  "title": "RPE Nedir? Algılanan Efor Ölçeği: Borg, 0–10 ve RIR (Sınav + Salon)",
+  "description": "RPE, yani algılanan efor ölçeği, nabız saati olmadan antrenman şiddetini ayarlamanın en pratik yolu; ama sınavda aynı 7 puan bir yerde orta, başka bir yerde yüksek şiddet diye karşına çıkabilir. Bu videoda Borg 6–20 ölçeğini, 0–10 ölçeğini, orta ve yüksek şiddetin sınırlarını ve konuşma testini öğreniyorsun. Sonra RPE'yi kardiyoda tempo ayarı için, ağırlık antrenmanında da yedekte kalan tekrar (RIR) ile nasıl kullanacağını görüyorsun.\n\n{CHAPTERS}\n\nKaynaklar:\nWHO Guidelines on Physical Activity and Sedentary Behaviour (2020) — Glossary: https://www.ncbi.nlm.nih.gov/books/NBK566047/\nCDC — How to Measure Physical Activity Intensity: https://www.cdc.gov/physical-activity-basics/measuring/index.html\nCDC — Perceived Exertion (Borg Rating of Perceived Exertion Scale): https://www.cdc.gov/physicalactivity/basics/measuring/exertion.htm\nGarber et al. (2011), ACSM Position Stand, Med Sci Sports Exerc: https://pubmed.ncbi.nlm.nih.gov/21694556/\nZourdos et al. (2016), J Strength Cond Res — RIR-based RPE scale: https://pubmed.ncbi.nlm.nih.gov/26049792/\n\n#RPE #fitnesseğitmeni #antrenman",
+  "tags": ["RPE", "RPE nedir", "algılanan efor", "algılanan efor ölçeği", "Borg ölçeği", "Borg skalası", "antrenman şiddeti", "orta şiddet", "yüksek şiddet", "konuşma testi", "RIR", "yedek tekrar", "kardiyo", "ağırlık antrenmanı", "fitness eğitmenliği", "fitness eğitmenliği sınavı", "EREPS", "antrenman bilimi", "rate of perceived exertion", "RPE scale"],
+  "hashtags": ["#RPE", "#fitnesseğitmeni", "#antrenman"],
+  "pinned_comment": "Bugünkü antrenmanının son setine 0–10 ölçeğinde kaç puan verirdin ve kaç tekrar yedekte kalmıştı? Yaz bakalım!"
+ },
+ "sources": [
+  {"title": "WHO Guidelines on Physical Activity and Sedentary Behaviour (2020) — Glossary", "url": "https://www.ncbi.nlm.nih.gov/books/NBK566047/"},
+  {"title": "CDC — How to Measure Physical Activity Intensity", "url": "https://www.cdc.gov/physical-activity-basics/measuring/index.html"},
+  {"title": "CDC — Perceived Exertion (Borg Rating of Perceived Exertion Scale)", "url": "https://www.cdc.gov/physicalactivity/basics/measuring/exertion.htm"},
+  {"title": "Garber et al. (2011), ACSM Position Stand — Quantity and quality of exercise, Med Sci Sports Exerc", "url": "https://pubmed.ncbi.nlm.nih.gov/21694556/"},
+  {"title": "Zourdos et al. (2016), J Strength Cond Res — Novel resistance training-specific RPE scale measuring repetitions in reserve", "url": "https://pubmed.ncbi.nlm.nih.gov/26049792/"}
+ ],
+ "scenes": [
+  {
+   "title": "Nabız saatin yoksa ne olacak?",
+   "layer": "hook",
+   "beats": [
+    {"text": "Antrenmanda ne kadar zorlandığını tek bir sayıyla söyleyebilir misin? Çoğu kişi ya nabız saatine bakar ya da hiç düşünmez. Oysa her antrenmanda yanında taşıdığın, tamamen bedava bir ölçüm aracı var.",
+     "visual": {"type": "image", "text": "Ne kadar zor?", "images": [
+      {"provider": "pixabay", "id": "5168474", "url": "https://pixabay.com/get/gb983a78c255019f5b05d34d6b048c80e92ab0ec6ecc2d7256d7b4bec3366d9574e32defc1ec68b9e0e0f3e7dd99f4e4487eafbff4a775231c900b60957b11f8c_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-workout-fitness-healthy-5168474/", "checked": "woman with long dark hair pressing a towel to her mouth, tired after training, gym door behind"}]},
+     "sfx": "impact"},
+    {"text": "Bu aracın adı RPE, yani algılanan efor. Spor bilimi bu ölçeği onlarca yıldır kullanıyor; hem koşu bandında hem de ağırlık antrenmanında. Üstelik öğrenmesi sadece birkaç dakika sürer.",
+     "visual": {"type": "title", "text": "RPE: algılanan efor", "highlight": "RPE", "icon": "pulse", "images": [
+      {"provider": "pixabay", "id": "2604149", "url": "https://pixabay.com/get/ga082ab3fe0588df4346cb6a9972752e9a48b133e90a477537910847a178a1d0d07e549a83e57737a8d26785ef5b59b2deb68b40f43da8c788c2367d0c95d2269_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-exercise-fitness-gym-dumbbells-2604149/", "checked": "shirtless man in a plank on two dumbbells doing a renegade row, one dumbbell lifted, industrial gym, bright light behind"}]}},
+    {"text": "Ama burada sınav adaylarının sık düştüğü bir tuzak var. Aynı 7 puan, bir kaynakta orta şiddet, başka bir kaynakta yüksek şiddet diye geçebiliyor. Peki hangisi doğru?",
+     "visual": {"type": "icons", "icons": [{"icon": "question", "label": "7 orta mı?"}, {"icon": "bolt", "label": "7 yüksek mi?"}]}},
+    {"text": "Cevap, hangi ölçeği kullandığına bağlı. Bu videoda önce sınavda istenen iki ölçeği, sınırlarını ve en sık yapılan hatayı netleştireceğiz. Çünkü bu ayrıntı, sınavda puan kaybettiren en klasik hatalardan biri.",
+     "visual": {"type": "diagram", "name": "rpe_scale", "text": "Hangi ölçek?", "params": {"max": 10, "highlight": [7]}}},
+    {"text": "Sonra salona geçip RPE ile koşu bandında tempoyu, ağırlık antrenmanında da her setin zorluğunu nasıl ayarlayacağını göreceğiz. Hem de nabız saati olmadan.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "8545861", "url": "https://pixabay.com/get/ge517a7e647731d2eace1ed9027e6488b9ff5312c76fca458b0fe7193ea1275e5f16bf53f2e54e80eb9d0e518077e009270dc2dae7104c91cac56316dd072810e_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-treadmill-run-training-gym-8545861/", "checked": "man running on a treadmill in a bright gym with large windows and greenery outside, side view", "caption": "Kardiyo"},
+      {"provider": "pixabay", "id": "3516208", "url": "https://pixabay.com/get/g703478b77fb5eb85c543a67adf14a7a73df4afb62a49ba5de9e67fa67dd19a5fbb5e667a2b1ce7752b5c81fd3c610cfbd8c0c7a2cc4fa11293e81408a4401cac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-lift-training-bodybuilding-3516208/", "checked": "woman in a barbell back squat inside a rack, side view, neutral back", "caption": "Ağırlık"}]},
+     "sfx": "whoosh"}
+   ]
+  },
+  {
+   "title": "RPE nedir? Borg ölçeği",
+   "layer": "exam",
+   "beats": [
+    {"text": "Önce tanım. Algılanan efor, egzersiz sırasında ne kadar zorlandığını kendi hissine göre puanlamandır. Kalp atışın, nefesin ve kaslarındaki yorgunluk; hepsi bu tek puanın içinde toplanır. Yani ölçen alet sensin.",
+     "visual": {"type": "icons", "icons": [{"icon": "heart", "label": "Kalp atışı"}, {"icon": "pulse", "label": "Nefes"}, {"icon": "muscle", "label": "Kas yorgunluğu"}]},
+     "sfx": "pop"},
+    {"text": "Sınavda en çok sorulan ölçek, İsveçli araştırmacı Gunnar Borg'un geliştirdiği ölçektir. Kısaca Borg ölçeği ya da Borg RPE ölçeği diye geçer.",
+     "visual": {"type": "keyword", "text": "Borg ölçeği", "highlight": "Borg", "icon": "chart", "images": [
+      {"provider": "pixabay", "id": "4603921", "url": "https://pixabay.com/get/g43c680fa18615ec48c9205aa3183d895e99dcac257e4ff2b0d817a07a85c35d598dcbdf5f61935f59b4ea7f2d3831a05fc3b84ec6f45565db98cb116699eac6c_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/hour-clock-time-smart-watch-4603921/", "checked": "black sport smartwatch on a man's wrist with a digital time display, open hand, light grey floor"}]}},
+    {"text": "Klasik Borg ölçeği 6'dan başlar, 20'de biter. 6 hiç efor yok demektir, yani dinlenirken oturmak. 20 ise ulaşabileceğin en yüksek efordur.",
+     "visual": {"type": "stat", "value": "6–20", "label": "Borg ölçeği", "images": [
+      {"provider": "pixabay", "id": "5168474", "url": "https://pixabay.com/get/gb983a78c255019f5b05d34d6b048c80e92ab0ec6ecc2d7256d7b4bec3366d9574e32defc1ec68b9e0e0f3e7dd99f4e4487eafbff4a775231c900b60957b11f8c_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-workout-fitness-healthy-5168474/", "checked": "woman pressing a towel to her mouth, visibly tired after training"}]}},
+    {"text": "Aradaki sayıların sözel karşılıkları da var. 9 çok hafif, 13 biraz zor, 17 ise çok zor demektir. Sınav sorusu bazen sayıyla değil, bu kelimelerle gelir.",
+     "visual": {"type": "diagram", "name": "timeline", "text": "Borg sözel ifadeler", "params": {"points": [{"t": "9", "label": "Çok hafif"}, {"t": "13", "label": "Biraz zor"}, {"t": "17", "label": "Çok zor"}]}}},
+    {"text": "Sayılar ilk bakışta garip görünebilir, ama ölçek, efor arttıkça kalp atım hızıyla birlikte yükselecek şekilde tasarlandı. CDC de algılanan efor ile nabız arasında güçlü bir ilişki olduğunu belirtir. Yine de bu ilişki kişiden kişiye değişir.",
+     "visual": {"type": "icons", "icons": [{"icon": "up", "label": "Efor artar"}, {"icon": "heart", "label": "Nabız artar"}]}},
+    {"text": "ACSM'in önerilerine göre bu ölçekte orta şiddet 12 ile 13 arasıdır, yani biraz zor hissi. Yüksek şiddet ise 14 ile 17 arasıdır; zor ile çok zor arası.",
+     "visual": {"type": "split", "left": "Orta: 12–13", "right": "Yüksek: 14–17", "verdict": "none", "images": [
+      {"provider": "pixabay", "id": "3338256", "url": "https://pixabay.com/get/g751325007d2bf861144003bc54ddb7c05252501259e0abc3eee97b85f1a4acf076b90951216441153fce607cb5bf1bfec72737b525bde55e44bf8790d3996a88_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/people-adult-music-portrait-woman-3338256/", "checked": "black-and-white photo of a woman riding a stationary bike in a gym at a steady pace, front three-quarter view"},
+      {"provider": "pixabay", "id": "2604149", "url": "https://pixabay.com/get/ga082ab3fe0588df4346cb6a9972752e9a48b133e90a477537910847a178a1d0d07e549a83e57737a8d26785ef5b59b2deb68b40f43da8c788c2367d0c95d2269_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-exercise-fitness-gym-dumbbells-2604149/", "checked": "shirtless man in a hard dumbbell renegade row from a plank, strained effort"}]},
+     "sfx": "whoosh"},
+    {"text": "Bu sınırları ezberle, çünkü sınav sorusu çoğu zaman tam sınırdan gelir. Örneğin 13 hâlâ orta şiddettir, 14 ise artık yüksek şiddetin başlangıcıdır.",
+     "visual": {"type": "icons", "icons": [{"icon": "check", "label": "13: orta"}, {"icon": "bolt", "label": "14: yüksek"}]}},
+    {"text": "Bir de daha kısa bir versiyon var: 0'dan 10'a giden ölçek. Borg'un kategori oranlı CR10 ölçeği de bu aralıktadır. Salonda en çok bu kullanılır, çünkü akılda tutması çok daha kolaydır.",
+     "visual": {"type": "diagram", "name": "rpe_scale", "text": "0–10 ölçeği", "params": {"max": 10}},
+     "sfx": "pop"}
+   ]
+  },
+  {
+   "title": "0–10 ölçeği ve 7 puan tuzağı",
+   "layer": "exam",
+   "beats": [
+    {"text": "Dünya Sağlık Örgütü ve ABD'nin hastalık kontrol kurumu CDC, 0 ile 10 arasında bir ölçek tarif eder. Bu ölçekte 0 oturmak, 10 ise yapabileceğin en yüksek efordur. İki uç net olduğu için arada kalan sayıları tahmin etmek kolaylaşır.",
+     "visual": {"type": "keyword", "text": "Sıfırdan ona", "highlight": "ona", "images": [
+      {"provider": "pixabay", "id": "4610989", "url": "https://pixabay.com/get/g98f0832cf217ec284a474b4443f3acb0d821acbed95102a4a531266a8c3c6a3622e96dc0b78e245b79c223d065f673289586eabde2e6502cce5c864b8fcd523a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/time-management-schedule-business-4610989/", "checked": "a hand holding up a silver stopwatch against a dark blue background"}]}},
+    {"text": "Bu ölçekte orta şiddet 5 ya da 6'dır. Yüksek şiddet ise 7 ya da 8'de başlar. Dikkat et: bu sayılar senin kişisel kapasitene göre verilir.",
+     "visual": {"type": "diagram", "name": "rpe_scale", "text": "Orta: 5–6", "params": {"max": 10, "highlight": [5, 6]}}},
+    {"text": "Yani aynı tempolu yürüyüş, kondisyonu düşük birine 6 gibi gelirken, düzenli koşan birine 3 gibi gelebilir. Ölçek egzersize göre değil, kişiye göre okunur.",
+     "visual": {"type": "split", "left": "Yeni başlayan", "right": "Düzenli koşan", "verdict": "none", "images": [
+      {"provider": "pixabay", "id": "8592037", "url": "https://pixabay.com/get/g6537300e429b09542d9b5aee0e9daa065056f30fcffc99e3305ecd365febc169c25a5451aa30c897ac9b794c2f2c5010cddcd687e4073d4fa099dddd8081b778_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/asian-woman-gym-fitness-workout-8592037/", "checked": "woman sitting on the edge of a treadmill resting, hand on her head, tired, row of treadmills in a bright gym"},
+      {"provider": "pixabay", "id": "8545861", "url": "https://pixabay.com/get/ge517a7e647731d2eace1ed9027e6488b9ff5312c76fca458b0fe7193ea1275e5f16bf53f2e54e80eb9d0e518077e009270dc2dae7104c91cac56316dd072810e_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-treadmill-run-training-gym-8545861/", "checked": "man running comfortably on a treadmill in a bright gym, side view"}]}},
+    {"text": "Şimdi tuzağa gelelim. Bazı ders notlarında orta şiddet 6 ile 7, yüksek şiddet 7 ile 8 arası diye yazar. O zaman 7 puan iki sınıfa birden girer ve soru belirsizleşir.",
+     "visual": {"type": "icons", "icons": [{"icon": "warning", "label": "7 iki yerde"}, {"icon": "question", "label": "Hangisi?"}]}},
+    {"text": "Bu yüzden sınavda bir RPE değeri gördüğünde ilk sorun şu olsun: hangi ölçek? 6–20 mi, 0–10 mu? Ölçeğin adı ve sınırları yazılmadıysa, tek başına bir sayı yanıltır.",
+     "visual": {"type": "keyword", "text": "Önce ölçeğin adı", "highlight": "ölçeğin", "icon": "target", "images": [
+      {"provider": "pixabay", "id": "5807825", "url": "https://pixabay.com/get/ga705a2f76d4dd58893e514e93eb58c361811e668faa66a1e5ba45ad6c17805ced1f6e62485e41c3bd80c495f3b8ca65a6315f18eab4ae8725f6d8298de747d1b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-exercise-workout-5807825/", "checked": "trainer standing next to a woman doing a dumbbell curl, guiding her arm, white background"}]},
+     "sfx": "impact"},
+    {"text": "Kendi kayıtlarında da aynı kuralı uygula. Antrenman defterine sadece 7 yazma; ölçeğiyle birlikte yaz. Aylar sonra o sayıya baktığında yine doğru okursun.",
+     "visual": {"type": "icons", "icons": [{"icon": "calendar", "label": "Antrenman defteri"}, {"icon": "check", "label": "Ölçeği yaz"}]}},
+    {"text": "Kısa bir özet tablo: 0–10 ölçeğinde orta şiddet 5 ile 6, yüksek 7 ile 8. Borg ölçeğinde orta 12 ile 13, yüksek 14 ile 17. İki tablo aynı şeyi farklı sayılarla anlatır.",
+     "visual": {"type": "list", "text": "Orta şiddet", "items": ["0–10: 5–6", "6–20: 12–13"], "images": [
+      {"provider": "pixabay", "id": "3338256", "url": "https://pixabay.com/get/g751325007d2bf861144003bc54ddb7c05252501259e0abc3eee97b85f1a4acf076b90951216441153fce607cb5bf1bfec72737b525bde55e44bf8790d3996a88_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/people-adult-music-portrait-woman-3338256/", "checked": "black-and-white photo of a woman riding a stationary bike in a gym"}]}},
+    {"text": "Sınavda bir ayrım daha sorulur: göreli şiddet ve mutlak şiddet. RPE ve konuşma testi göreli şiddeti ölçer; yani aynı egzersiz, kişiden kişiye farklı puan alır.",
+     "visual": {"type": "icons", "icons": [{"icon": "person", "label": "Göreli: kişiye göre"}, {"icon": "scale", "label": "Mutlak: aktiviteye göre"}]}},
+    {"text": "Mutlak şiddet ise MET ile ifade edilir ve kim yaparsa yapsın aynı aktivite aynı değeri alır. Dünya Sağlık Örgütü orta şiddeti 3 ile 6 MET arası, yüksek şiddeti 6 MET ve üzeri olarak tanımlar.",
+     "visual": {"type": "split", "left": "Mutlak: MET", "right": "Göreli: RPE", "verdict": "none", "images": [
+      {"provider": "pixabay", "id": "79618", "url": "https://pixabay.com/get/g4b67e387d51783e31330e4706efcc1d6225d90ac78e7792321b38ac9caf383d4162b1c7c71d145a10272d66a6443f30d_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/cycling-men-women-gym-workout-79618/", "checked": "row of people in yellow shirts pedalling stationary bikes side by side in a gym"},
+      {"provider": "pixabay", "id": "1282232", "url": "https://pixabay.com/get/g68660d362a2024c5438775701e41cb5bf94c36a37cb94d8c1d4825b814145c18875db0f93c869b51709c157405cc8a8672da5307d5b21a89a5742e55e394ab8a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-person-power-strength-strong-1282232/", "checked": "tattooed man straining in a deep barbell back squat, front view, dark gym"}]}}
+   ]
+  },
+  {
+   "title": "Konuşma testi ve RPE'nin sınırları",
+   "layer": "exam",
+   "beats": [
+    {"text": "RPE'nin pratik bir kardeşi daha var: konuşma testi. Orta şiddette rahatça konuşabilirsin, ama şarkı söyleyemezsin.",
+     "visual": {"type": "icons", "icons": [{"icon": "check", "label": "Konuşabilir"}, {"icon": "cross", "label": "Şarkı yok"}]}},
+    {"text": "Yüksek şiddette ise nefes almak için durmadan birkaç kelimeden fazlasını söyleyemezsin. Bu, CDC'nin de önerdiği, hiçbir alet gerektirmeyen basit bir kontrol yöntemidir.",
+     "visual": {"type": "image", "text": "Konuşma testi", "images": [
+      {"provider": "pixabay", "id": "8545861", "url": "https://pixabay.com/get/ge517a7e647731d2eace1ed9027e6488b9ff5312c76fca458b0fe7193ea1275e5f16bf53f2e54e80eb9d0e518077e009270dc2dae7104c91cac56316dd072810e_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-treadmill-run-training-gym-8545861/", "checked": "man running on a treadmill in a bright gym with large windows, side view"}]}},
+    {"text": "Peki nabız ölçmek varken neden algılanan efora ihtiyaç var? Çünkü nabız her zaman tek başına güvenilir bir gösterge değildir. Sıcak hava, uykusuzluk ya da stres, aynı tempoda nabzını değiştirebilir.",
+     "visual": {"type": "icons", "icons": [{"icon": "flame", "label": "Sıcak hava"}, {"icon": "sleep", "label": "Uykusuzluk"}, {"icon": "brain", "label": "Stres"}]}},
+    {"text": "Bazı ilaçlar da nabzı etkileyebilir. Böyle bir durumdaysan, nabız hedeflerini ve egzersiz şiddetini nasıl ayarlayacağını mutlaka doktoruna ya da bir sağlık uzmanına danış.",
+     "visual": {"type": "image", "text": "Nabız yanıltabilir", "images": [
+      {"provider": "pixabay", "id": "1842062", "url": "https://pixabay.com/get/g75a0e95953da7763c122d0f2235420dcbab5db37063e53125cdc7985bf53b95d6faf1f3a14e7df3436f211fef4b5d88300f1adfd0cddb9ebec583f84beae6e64_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/heart-rate-time-monitor-exercise-1842062/", "checked": "close-up of a round smartwatch face with a red heart icon and a heart-rate number, black strap, dark background"}]},
+     "sfx": "pop"},
+    {"text": "RPE'nin zayıf yanı da var: öznel bir ölçümdür. Yeni başlayanlar efor hissini olduğundan farklı tahmin edebilir. Ama düzenli kullandıkça bu his keskinleşir ve kendi bedenini okumayı öğrenirsin.",
+     "visual": {"type": "icons", "icons": [{"icon": "eye", "label": "Öznel ölçüm"}, {"icon": "target", "label": "Pratikle keskinleşir"}]}},
+    {"text": "Bu yüzden en iyi yöntem ikisini birlikte kullanmak. Nabız saatin varsa ona bak, ama her seferinde kendine de sor: şu an gerçekten ne kadar zorlanıyorum?",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "1842062", "url": "https://pixabay.com/get/g75a0e95953da7763c122d0f2235420dcbab5db37063e53125cdc7985bf53b95d6faf1f3a14e7df3436f211fef4b5d88300f1adfd0cddb9ebec583f84beae6e64_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/heart-rate-time-monitor-exercise-1842062/", "checked": "smartwatch face with a red heart icon and heart-rate number", "caption": "Nabız"},
+      {"provider": "pixabay", "id": "5168474", "url": "https://pixabay.com/get/gb983a78c255019f5b05d34d6b048c80e92ab0ec6ecc2d7256d7b4bec3366d9574e32defc1ec68b9e0e0f3e7dd99f4e4487eafbff4a775231c900b60957b11f8c_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-workout-fitness-healthy-5168474/", "checked": "woman pressing a towel to her mouth, tired after training", "caption": "His"}]}},
+    {"text": "Kısacası nabız, vücudunun ne yaptığını ölçer; RPE ise bunun sana nasıl hissettirdiğini söyler. İkisi birbirinin yerine değil, yan yana kullanılır.",
+     "visual": {"type": "icons", "icons": [{"icon": "heart", "label": "Nabız: ölçüm"}, {"icon": "brain", "label": "RPE: his"}]}}
+   ]
+  },
+  {
+   "title": "Salonda: kardiyoda RPE",
+   "layer": "gym",
+   "beats": [
+    {"text": "Şimdi salona geçelim. Birinci uygulama: koşu bandında ya da bisiklette tempoyu RPE ile ayarla. Isınmaya 0–10 ölçeğinde 3 civarında, rahat bir tempoyla başla.",
+     "visual": {"type": "image", "text": "Isınma: 3 civarı", "images": [
+      {"provider": "pixabay", "id": "79618", "url": "https://pixabay.com/get/g4b67e387d51783e31330e4706efcc1d6225d90ac78e7792321b38ac9caf383d4162b1c7c71d145a10272d66a6443f30d_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/cycling-men-women-gym-workout-79618/", "checked": "row of people in yellow shirts pedalling stationary bikes in a gym, side view, relaxed effort"}]},
+     "sfx": "whoosh"},
+    {"text": "Orta şiddetli kardiyo yapacaksan 5 ile 6 arasında kal. Konuşabildiğin, ama şarkı söyleyemediğin tempo tam olarak budur. Dünya Sağlık Örgütü'nün yetişkinlere önerdiği haftada 150 ile 300 dakikalık orta şiddetli aktivite de bu hisse karşılık gelir.",
+     "visual": {"type": "icons", "icons": [{"icon": "run", "label": "Orta: 5–6"}, {"icon": "check", "label": "Konuşabilirsin"}]}},
+    {"text": "Yüksek şiddetli aralıklar için hedef 7 ile 8 arasıdır. Bu aralıklar kısa tutulur; aralarında 3 ile 4 seviyesine düşüp toparlanırsın.",
+     "visual": {"type": "image", "text": "Aralık: 7–8", "images": [
+      {"provider": "pixabay", "id": "3338256", "url": "https://pixabay.com/get/g751325007d2bf861144003bc54ddb7c05252501259e0abc3eee97b85f1a4acf076b90951216441153fce607cb5bf1bfec72737b525bde55e44bf8790d3996a88_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/people-adult-music-portrait-woman-3338256/", "checked": "black-and-white photo of a woman riding a stationary bike in a gym"}]}},
+    {"text": "Bu sınırlar genel kılavuzlardır, kişisel bir reçete değildir. Kalp, tansiyon ya da başka bir sağlık sorunun varsa, yüksek şiddetli aralıklara başlamadan önce bir sağlık uzmanına danış.",
+     "visual": {"type": "icons", "icons": [{"icon": "shield", "label": "Önce danış"}, {"icon": "heart", "label": "Kalp sağlığı"}]}},
+    {"text": "İkinci uygulama: gelişimini RPE ile izle. Aynı tempoda koştuğun bir antrenman haftalar içinde 6'dan 4'e iniyorsa, kondisyonun gelişiyor demektir. Bu, antrenmanın işe yaradığının en net işaretlerinden biridir.",
+     "visual": {"type": "diagram", "name": "timeline", "text": "Aynı tempo, düşen RPE", "params": {"points": [{"t": "1. hafta", "label": "RPE 6"}, {"t": "4. hafta", "label": "RPE 5"}, {"t": "8. hafta", "label": "RPE 4"}]}}},
+    {"text": "Bu, nabız saatin olmasa bile gelişimini görmenin en basit yolu. Her antrenmandan sonra deftere tek satır yaz: süre, tempo ve RPE. Hepsi bu kadar.",
+     "visual": {"type": "keyword", "text": "Süre, tempo, RPE", "highlight": "RPE", "images": [
+      {"provider": "pixabay", "id": "4610989", "url": "https://pixabay.com/get/g98f0832cf217ec284a474b4443f3acb0d821acbed95102a4a531266a8c3c6a3622e96dc0b78e245b79c223d065f673289586eabde2e6502cce5c864b8fcd523a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/time-management-schedule-business-4610989/", "checked": "a hand holding up a silver stopwatch against a dark blue background"}]}},
+    {"text": "Bu ölçek her yerde çalışır: yüzmede, grup dersinde ya da evde ip atlarken. Ne saat gerekir ne de uygulama; sadece kendine dürüst bir cevap.",
+     "visual": {"type": "icons", "icons": [{"icon": "water", "label": "Yüzme"}, {"icon": "person", "label": "Grup dersi"}, {"icon": "check", "label": "Alet gerekmez"}]}}
+   ]
+  },
+  {
+   "title": "Salonda: ağırlıkta RPE ve RIR",
+   "layer": "gym",
+   "beats": [
+    {"text": "Üçüncü uygulama ağırlık antrenmanında. Burada RPE'yi biraz farklı okuruz. Kendine şunu sor: bu setin sonunda kaç tekrar daha yapabilirdim?",
+     "visual": {"type": "image", "text": "Kaç tekrar kaldı?", "images": [
+      {"provider": "pixabay", "id": "3516208", "url": "https://pixabay.com/get/g703478b77fb5eb85c543a67adf14a7a73df4afb62a49ba5de9e67fa67dd19a5fbb5e667a2b1ce7752b5c81fd3c610cfbd8c0c7a2cc4fa11293e81408a4401cac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-lift-training-bodybuilding-3516208/", "checked": "woman in a barbell back squat inside a rack, side view, mid-set"}]},
+     "sfx": "impact"},
+    {"text": "Buna RIR denir, yani yedekte kalan tekrar. Zourdos ve arkadaşlarının 2016'da yayımladığı ölçekte RPE 10, yedekte hiç tekrar kalmaması demektir.",
+     "visual": {"type": "keyword", "text": "RIR: yedek tekrar", "highlight": "RIR", "images": [
+      {"provider": "pixabay", "id": "375482", "url": "https://pixabay.com/get/g57ae434ef5b0b15f20e92f8c63be79311247f36ee9bc37736e29ed18b3d75c55a8a83179bb7f63da00caa45b55cbf25d3a869b6530456143c5cf1e72b8ed04fa_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/barbell-crossfit-lifting-gym-375482/", "checked": "feet in red shoes standing right behind a loaded barbell on the gym floor, deadlift setup"}]}},
+    {"text": "RPE 9, bir tekrar daha yapabilirdin demektir. RPE 8 ise iki tekrar daha yapabilirdin. Yani her puan, yedekteki bir tekrara karşılık gelir.",
+     "visual": {"type": "diagram", "name": "bar", "text": "RPE ve yedek tekrar", "params": {"items": [{"label": "RPE 10", "value": 0}, {"label": "RPE 9", "value": 1}, {"label": "RPE 8", "value": 2}], "unit": " tekrar"}}},
+    {"text": "Peki neden her seti tükenişe kadar götürmüyoruz? Çünkü her seti sonuna kadar zorlamak daha fazla yorgunluk biriktirir ve son tekrarlarda form bozulmaya başlayabilir. Yedekte bir iki tekrar, kaliteli tekrarları korur.",
+     "visual": {"type": "icons", "icons": [{"icon": "warning", "label": "Tükeniş: yorgunluk"}, {"icon": "check", "label": "Yedek: kalite"}]}},
+    {"text": "Bu sayede program, ağır kaldır gibi belirsiz bir dil yerine net bir dil konuşur. Örneğin üç set sekiz tekrar, RPE 8 dendiğinde, her setin sonunda iki tekrar yedekte bırakırsın.",
+     "visual": {"type": "exercise_card", "text": "Üç set, RPE 8", "cues": ["2 tekrar yedekte", "Form bozulmadan"], "icon": "dumbbell", "images": [
+      {"provider": "pixabay", "id": "1839086", "url": "https://pixabay.com/get/gb690adc18cb107d855245db0492373048c71f9103b767145e9384eae5e5af69bf935549ecf88260fa8717f450b7c1758a3ee9646a890f2d09065be721344a5ee_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/barbell-bodybuilding-effort-1839086/", "checked": "man in a barbell squat with the bar held at shoulder level, front view, dark gym"}]}},
+    {"text": "İşin güzel tarafı şu: uykusuz ya da yorgun olduğun bir günde aynı RPE için ağırlığı biraz azaltırsın. İyi bir günde ise biraz artırırsın. Program sana göre esner.",
+     "visual": {"type": "icons", "icons": [{"icon": "sleep", "label": "Yorgunsan azalt"}, {"icon": "bolt", "label": "İyiysen artır"}]}},
+    {"text": "Tahminini kontrol etmek için arada bir, makine gibi güvenli bir harekette seti son yapabildiğin temiz tekrara kadar götür ve sonucu tahmininle karşılaştır. Bunu her antrenmanda değil, arada bir yapman yeterli.",
+     "visual": {"type": "image", "text": "Tahminini kontrol et", "images": [
+      {"provider": "pixabay", "id": "1850925", "url": "https://pixabay.com/get/g3887d3f2f78b2283599862f80e58561d2c5e968bb59b9367b08f94969a70b02a7a3440c267e59b510fb02cb5d5d2bd3b897325f6b4b1641e181cfbac1fbc3556_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/adult-gym-athlete-dark-energy-1850925/", "checked": "woman on a leg press machine pushing the platform with her feet, dark gym"}]}},
+    {"text": "Çalışmalarda deneyimli sporcuların, özellikle tükenişe yakın setlerde daha isabetli tahmin yaptığı görüldü. Yani bu beceri de tıpkı teknik gibi pratikle gelişir.",
+     "visual": {"type": "icons", "icons": [{"icon": "target", "label": "İsabetli tahmin"}, {"icon": "up", "label": "Pratikle gelişir"}]}},
+    {"text": "Son bir uyarı: RPE yüksek diye formdan taviz verme. Sırtın nötr, hareketin kontrollü olsun. Hareket sırasında ağrı hissedersen dur ve bir sağlık uzmanına danış.",
+     "visual": {"type": "keyword", "text": "Önce form", "highlight": "form", "icon": "shield", "images": [
+      {"provider": "pixabay", "id": "2264825", "url": "https://pixabay.com/get/g267e18bb52a436ee31b5af7a5da9e71086e4685262179c7e51602b1a5a3945e79ac1cc0efa1ad99f68fb10e5580fd5ef1569f727dc9166dc454d4fa6d8233002_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-woman-push-ups-wellness-2264825/", "checked": "man and woman doing push-ups side by side facing the camera, straight bodies, dark studio"}]},
+     "sfx": "pop"}
+   ]
+  },
+  {
+   "title": "Sınavda hatırla / Salonda uygula",
+   "layer": "summary",
+   "beats": [
+    {"text": "Toparlayalım. Sınavda hatırla: RPE algılanan efordur. Borg ölçeğinde orta şiddet 12 ile 13, yüksek 14 ile 17 arasıdır. 0–10 ölçeğinde ise orta 5 ile 6, yüksek 7 ile 8'dir.",
+     "visual": {"type": "list", "text": "Sınavda hatırla", "items": ["Borg: 12–13 orta", "0–10: 5–6 orta", "Önce ölçeğin adı"], "images": [
+      {"provider": "pixabay", "id": "1282232", "url": "https://pixabay.com/get/g68660d362a2024c5438775701e41cb5bf94c36a37cb94d8c1d4825b814145c18875db0f93c869b51709c157405cc8a8672da5307d5b21a89a5742e55e394ab8a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-person-power-strength-strong-1282232/", "checked": "tattooed man in a deep barbell back squat, front view, dark gym"}]},
+     "sfx": "reveal"},
+    {"text": "En sık tuzak da tek başına bir sayı. Ölçeğin adı ve sınırları belli değilse, 7 puanın orta mı yüksek mi olduğu söylenemez.",
+     "visual": {"type": "icons", "icons": [{"icon": "warning", "label": "Tek sayı tuzağı"}, {"icon": "question", "label": "Hangi ölçek?"}]}},
+    {"text": "Salonda uygula: kardiyoda tempoyu 0–10 ölçeğiyle ayarla, gelişimini RPE ile izle, ağırlıkta da her setin sonunda yedekte kalan tekrarı düşün. Ve her zaman, önce form.",
+     "visual": {"type": "list", "text": "Salonda uygula", "items": ["Kardiyo: 5–6", "RPE ile izle", "Ağırlıkta RIR"], "images": [
+      {"provider": "pixabay", "id": "2604149", "url": "https://pixabay.com/get/ga082ab3fe0588df4346cb6a9972752e9a48b133e90a477537910847a178a1d0d07e549a83e57737a8d26785ef5b59b2deb68b40f43da8c788c2367d0c95d2269_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-exercise-fitness-gym-dumbbells-2604149/", "checked": "shirtless man in a plank on dumbbells doing a renegade row, industrial gym"}]}}
+   ]
+  },
+  {
+   "title": "Senin cevabın?",
+   "layer": "cta",
+   "beats": [
+    {"text": "Şimdi senin sıran: bugünkü antrenmanının son setine 0–10 ölçeğinde kaç puan verirdin ve kaç tekrar yedekte kalmıştı? Cevabını yorumlara yaz. En dürüst cevabı verenler kazanır.",
+     "visual": {"type": "title", "text": "Son setin kaç?", "highlight": "kaç", "icon": "question", "images": [
+      {"provider": "pixabay", "id": "1839086", "url": "https://pixabay.com/get/gb690adc18cb107d855245db0492373048c71f9103b767145e9384eae5e5af69bf935549ecf88260fa8717f450b7c1758a3ee9646a890f2d09065be721344a5ee_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/barbell-bodybuilding-effort-1839086/", "checked": "man in a barbell squat with the bar held at shoulder level, front view, dark gym"}]}},
+    {"text": "Fitness eğitmenliği sınavına hazırlanıyorsan oynatma listesindeki hedef nabız ve Karvonen videosuna da bak; RPE ile birlikte okununca iki konu da yerine oturur. Bir sonraki videoda görüşürüz.",
+     "visual": {"type": "image", "text": "Sınav listesi", "images": [
+      {"provider": "pixabay", "id": "5807825", "url": "https://pixabay.com/get/ga705a2f76d4dd58893e514e93eb58c361811e668faa66a1e5ba45ad6c17805ced1f6e62485e41c3bd80c495f3b8ca65a6315f18eab4ae8725f6d8298de747d1b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-exercise-workout-5807825/", "checked": "trainer standing next to a woman doing a dumbbell curl, guiding her arm, white background"}]}}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.2, "notes": [
+  "Facts re-verified: WHO 2020 glossary + CDC = 0-10 relative scale, moderate 5-6, vigorous 7-8; moderate 3-<6 MET, vigorous >=6 MET; 150-300 min/week moderate. ACSM (Garber 2011) Borg 6-20: moderate 12-13, vigorous 14-17. Borg anchors 9/13/17 = very light / somewhat hard / very hard. CDC Borg page: RPE correlates with heart rate. Talk test wording matches CDC.",
+  "Zourdos 2016 RIR-based RPE: RPE 10 = 0 RIR, 9 = 1, 8 = 2; experienced lifters more accurate near failure - stated without numbers.",
+  "Exam trap from AHA items 68/69 (7 in two classes) explained as 'name the scale and its limits'; AHA wording not copied.",
+  "Safety: medication affecting HR, heart/blood pressure conditions before HIIT, pain -> sağlık uzmanı; intensity bands framed as general guidelines, not prescriptions; 'Üç set, RPE 8' is a labelled example.",
+  "No stock clips (Pexels unavailable last runs); photos only, each looked at on the contact sheet; no visible brand logos chosen (TechnoGym/Rogue candidates rejected). Photo 79618 (people cycling) is a loose fit for 'mutlak şiddet' - acceptable.",
+  "Title/hook new vs history; thumb pose after-set differs from the previous long (dumbbell-curl). Cluster: intensity, previous long was anatomy."
+ ]}
+}

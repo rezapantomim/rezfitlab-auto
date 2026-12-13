@@ -280,7 +280,8 @@
   ],
   "source_note": "Soru kökünün bir bölümü bozuk.",
   "long_topic": "T03",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20261214-squat-kalkis-diz"
  },
  {
   "id": "Q022",
@@ -293,7 +294,8 @@
   ],
   "source_note": "A seçeneği bükülmeyi söylerken anahtarda ilgisiz «çekim» kelimesi yazıyor.",
   "long_topic": "T03",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20261216-squat-inis-kalca"
  },
  {
   "id": "Q023",
@@ -364,7 +366,8 @@
   ],
   "source_note": "Soru kökü bozuk. Tek eklem hareketi yaygın bir örnektir.",
   "long_topic": "T11",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20261218-leg-extension-zincir"
  },
  {
   "id": "Q028",
@@ -559,7 +562,8 @@
   ],
   "source_note": "Anahtarda kuvvet ve dayanıklılık birlikte geçiyor. Tutuş süresi azami kuvveti doğrudan ölçmez.",
   "long_topic": "T21",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20261220-duvar-squat-olcer"
  },
  {
   "id": "Q043",

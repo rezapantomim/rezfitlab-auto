@@ -90,7 +90,8 @@
   ],
   "gym_angle": "nabız saati olmadan şiddeti ayarlamak",
   "order": 6,
-  "status": "todo"
+  "status": "queued",
+  "episode": "L-20261215-rpe-efor-olcegi"
  },
  {
   "id": "T21",
@@ -106,7 +107,8 @@
   ],
   "gym_angle": "bacak dayanıklılığını evde ölçmek",
   "order": 7,
-  "status": "todo"
+  "status": "queued",
+  "episode": "L-20261219-duvar-squat-testi"
  },
  {
   "id": "T27",

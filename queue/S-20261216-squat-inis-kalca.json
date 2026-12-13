@@ -1,0 +1,59 @@
+{
+ "id": "S-20261216-squat-inis-kalca",
+ "kind": "short",
+ "short_type": "quiz",
+ "topic_id": "Q022",
+ "related_long_topic": "T03",
+ "publish_at": "2026-12-16T15:00:00Z",
+ "playlist": "quiz",
+ "quiz": {
+  "question": "Squatta aşağı inerken kalçada hangi hareket olur?",
+  "options": ["Kalça fleksiyonu", "Kalça ekstansiyonu", "Kalça abdüksiyonu", "Hiperekstansiyon"],
+  "answer": 0,
+  "explanation": "Gövde öne eğilip uyluğa yaklaştıkça kalça açısı küçülür; bu kalça fleksiyonudur.",
+  "countdown_s": 4
+ },
+ "upload": {
+  "title": "Squatta aşağı inerken kalçada hangi hareket olur?",
+  "description": "Anatomi sınav sorusu: squatın inişinde kalça eklemi ne yapar? Cevap ve bacağını kaldırmadan nasıl fleksiyon olduğu 30 saniyede.\n\nDetaylı anlatım: {LONG_URL}",
+  "tags": ["squat", "kalça fleksiyonu", "kalça ekstansiyonu", "eklem hareketleri", "squat tekniği", "gluteus maximus", "anatomi", "fitness eğitmenliği", "fitness sınavı", "fitness quiz"],
+  "hashtags": ["#anatomi", "#fitnesseğitmeni", "#shorts"],
+  "pinned_comment": "Sen kaç saniyede bildin? Detaylı anlatım: {LONG_URL}"
+ },
+ "sources": [
+  {"title": "OpenStax Anatomy and Physiology 2e — 9.6 Types of Body Movements", "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-types-of-body-movements"},
+  {"title": "Schoenfeld (2010), J Strength Cond Res — Squatting kinematics and kinetics", "url": "https://pubmed.ncbi.nlm.nih.gov/20182386/"}
+ ],
+ "scenes": [
+  {
+   "title": "Soru",
+   "beats": [
+    {"text": "Squatta aşağı inerken kalçada hangi hareket olur? Süren başladı!",
+     "visual": {"type": "keyword", "text": "Kalçada ne olur?", "highlight": "Kalçada", "icon": "question"},
+     "sfx": "riser"}
+   ]
+  },
+  {
+   "title": "Cevap",
+   "beats": [
+    {"text": "Doğru cevap A: kalça fleksiyonu. İnişte kalça açısı küçülür.",
+     "visual": {"type": "diagram", "name": "joint_action", "text": "Kalça fleksiyonu", "params": {"from": 175, "to": 80, "label": "Açı küçülür"}},
+     "sfx": "reveal"},
+    {"text": "Bacağını kaldırmana gerek yok: gövden öne eğilip uyluğuna yaklaştığı anda kalça bükülür.",
+     "visual": {"type": "image", "text": "Gövde uyluğa yaklaşır", "images": [
+      {"provider": "pixabay", "id": "1845753", "url": "https://pixabay.com/get/g29911aecd5dbf8dbc361624219e7e90721769639a3f08cd14fc224e24bb9b97b334376427098a07e85c2051d35c795502e1520da1e368751882fa7cba5789973_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/exercise-fitness-man-model-1845753/", "checked": "man in a bodyweight squat, side view, torso leaning forward over the thighs, hips and knees bent, white background"}]},
+     "sfx": "pop"},
+    {"text": "Kalkışta ise tersi olur: kalça ekstansiyonu. Bu işi büyük ölçüde büyük kalça kası yapar.",
+     "visual": {"type": "image", "text": "Kalkış: ekstansiyon", "images": [
+      {"provider": "pixabay", "id": "3516208", "url": "https://pixabay.com/get/g703478b77fb5eb85c543a67adf14a7a73df4afb62a49ba5de9e67fa67dd19a5fbb5e667a2b1ce7752b5c81fd3c610cfbd8c0c7a2cc4fa11293e81408a4401cac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-lift-training-bodybuilding-3516208/", "checked": "woman in a barbell back squat inside a rack, side view, hips bent"}]}},
+    {"text": "Detaylı anlatım kanalda. Sen kaç saniyede bildin? Yorumlara yaz!",
+     "visual": {"type": "title", "text": "Kaç saniyede?", "highlight": "saniyede", "icon": "timer", "images": [
+      {"provider": "pixabay", "id": "4559339", "url": "https://pixabay.com/get/g67c4373b3deb5a19338290e2e095acb8557e75a4137ec2598e4dee2768326d16d78d043db7486a3c209211c26a1da7567369fb1630c52290ecb3a1f58246193f_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/remove-weight-loss-slim-diet-4559339/", "checked": "woman in a bodyweight squat on grass in a park, side view, face cropped out"}]}}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.0, "notes": [
+  "Exactly one correct option: on the squat descent the hip angle decreases = hip flexion (trunk approaches the thigh); ascent = hip extension mainly by gluteus maximus (Schoenfeld 2010).",
+  "Photo 1845753 shows a side-view squat with the trunk leaning over the thighs - fits the sentence. Not a repeat of the 12-13 flexion-angle quiz (different joint/phase)."
+ ]}
+}

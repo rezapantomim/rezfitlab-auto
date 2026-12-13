@@ -1,0 +1,58 @@
+{
+ "id": "S-20261218-leg-extension-zincir",
+ "kind": "short",
+ "short_type": "quiz",
+ "topic_id": "Q027",
+ "related_long_topic": "T11",
+ "publish_at": "2026-12-18T15:00:00Z",
+ "playlist": "quiz",
+ "quiz": {
+  "question": "Leg extension neden açık zincir bir harekettir?",
+  "options": ["Ayak serbestçe hareket eder", "Ağırlık makinededir", "Oturarak yapılır", "Çok eklemli bir harekettir"],
+  "answer": 0,
+  "explanation": "Açık zincirde uzvun ucu, yani ayak, sabit bir yüzeye basmaz ve serbestçe hareket eder.",
+  "countdown_s": 4
+ },
+ "upload": {
+  "title": "Leg extension neden açık zincir bir harekettir?",
+  "description": "Sınav sorusu: açık zincir ve kapalı zincir egzersizi nasıl ayırt edilir? Leg extension ve squat örneğiyle cevap 30 saniyede.\n\nDetaylı anlatım: {LONG_URL}",
+  "tags": ["açık zincir", "kapalı zincir", "leg extension", "açık kinetik zincir", "squat", "quadriceps", "egzersiz seçimi", "fitness eğitmenliği", "fitness sınavı", "fitness quiz"],
+  "hashtags": ["#fitnesseğitmeni", "#bacakgünü", "#shorts"],
+  "pinned_comment": "Sen kaç saniyede bildin? Detaylı anlatım: {LONG_URL}"
+ },
+ "sources": [
+  {"title": "Escamilla et al. (1998), Med Sci Sports Exerc — Biomechanics of the knee during closed kinetic chain and open kinetic chain exercises", "url": "https://pubmed.ncbi.nlm.nih.gov/9565938/"}
+ ],
+ "scenes": [
+  {
+   "title": "Soru",
+   "beats": [
+    {"text": "Leg extension neden açık zincir bir harekettir? Süren başladı!",
+     "visual": {"type": "keyword", "text": "Neden açık zincir?", "highlight": "açık", "icon": "question"},
+     "sfx": "riser"}
+   ]
+  },
+  {
+   "title": "Cevap",
+   "beats": [
+    {"text": "Doğru cevap A: ayak serbestçe hareket eder. Açık zincirde uzvun ucu sabit bir yüzeye basmaz.",
+     "visual": {"type": "diagram", "name": "kinetic_chain", "params": {"mode": "both"}},
+     "sfx": "reveal"},
+    {"text": "Leg extensionda ayak havadadır ve sadece diz eklemi hareket eder.",
+     "visual": {"type": "image", "text": "Ayak havada", "images": [
+      {"provider": "pixabay", "id": "7200528", "url": "https://pixabay.com/get/g684ac025331f9c6e00bc12abddb0b2e61244b785652e98236f4dde515752fac8128bc5848be76c55a1c0dad400895b8b9f13a4b96aadc9a4748366b8f3d050ac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-leg-day-exercise-fitness-7200528/", "checked": "woman seated on a leg extension machine, shins under the roller pad, feet in the air, bright gym"}]},
+     "sfx": "pop"},
+    {"text": "Squatta ise ayak yerde sabittir; bu yüzden squat kapalı zincirdir. Makine ya da oturmak ölçüt değil.",
+     "visual": {"type": "image", "text": "Squat: kapalı zincir", "images": [
+      {"provider": "pixabay", "id": "3516208", "url": "https://pixabay.com/get/g703478b77fb5eb85c543a67adf14a7a73df4afb62a49ba5de9e67fa67dd19a5fbb5e667a2b1ce7752b5c81fd3c610cfbd8c0c7a2cc4fa11293e81408a4401cac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-lift-training-bodybuilding-3516208/", "checked": "woman in a barbell back squat inside a rack, side view, feet flat on the floor"}]}},
+    {"text": "Detaylı anlatım kanalda. Sen kaç saniyede bildin? Yorumlara yaz!",
+     "visual": {"type": "title", "text": "Kaç saniyede?", "highlight": "saniyede", "icon": "timer", "images": [
+      {"provider": "pixabay", "id": "4559339", "url": "https://pixabay.com/get/g67c4373b3deb5a19338290e2e095acb8557e75a4137ec2598e4dee2768326d16d78d043db7486a3c209211c26a1da7567369fb1630c52290ecb3a1f58246193f_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/remove-weight-loss-slim-diet-4559339/", "checked": "woman in a bodyweight squat on grass in a park, side view, feet flat, face cropped out"}]}}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 7.9, "notes": [
+  "Exactly one correct option: open chain = distal segment (foot) free; machine use, sitting and 'multi-joint' are wrong (leg extension is single-joint; leg press is a seated machine but closed chain). Matches the 12-08 open/closed long and Escamilla 1998.",
+  "Distinct from the 12-11 closed-chain quiz (which joints move in a squat)."
+ ]}
+}

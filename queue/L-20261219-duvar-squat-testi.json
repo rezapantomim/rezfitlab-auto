@@ -1,0 +1,214 @@
+{
+ "id": "L-20261219-duvar-squat-testi",
+ "kind": "long",
+ "topic_id": "T21",
+ "publish_at": "2026-12-19T17:00:00Z",
+ "playlist": "exam",
+ "thumb_text": "Duvarda Kaç Saniye?",
+ "thumb_highlight": "Saniye",
+ "thumb_pose": "arms-folded",
+ "upload": {
+  "title": "Duvar Squatı Testi: Doğru Protokol, Süre Ölçümü ve Sık Hatalar",
+  "description": "Duvar squatı testi (wall sit), bacak dayanıklılığını evde, alet olmadan ölçmenin en basit yolu; ama küçük bir açı ya da ayak farkı sonucu tamamen değiştirebilir. Bu videoda statik squat testinin neyi ölçtüğünü ve neyi ölçmediğini, adım adım protokolü, 90 derece diz açısını, tek deneme kuralını ve sınavda en sık çıkan tuzakları öğreniyorsun. Sonra testi evde nasıl tekrarlanabilir yapacağını ve sonucunu antrenmanda nasıl kullanacağını görüyorsun.\n\n{CHAPTERS}\n\nKaynaklar:\nTopend Sports — Wall Squat Test: https://www.topendsports.com/testing/tests/wall-squat.htm\nBrianMac Sports Coach — Wall Squat Test: https://www.brianmac.co.uk/wallsquat.htm\nWarneke et al. (2021) — The influence of maximal strength and knee angle on the reliability of peak force in the isometric squat: https://pmc.ncbi.nlm.nih.gov/articles/PMC8539608/\n\n#duvarsquatı #fitnesseğitmeni #bacakantrenmanı",
+  "tags": ["duvar squatı", "duvar squatı testi", "wall sit", "wall sit testi", "statik squat", "statik squat testi", "izometrik egzersiz", "bacak dayanıklılığı", "kas dayanıklılığı", "fitness testi", "evde bacak antrenmanı", "squat", "quadriceps", "fitness eğitmenliği", "fitness eğitmenliği sınavı", "EREPS", "antrenman bilimi", "wall squat test"],
+  "hashtags": ["#duvarsquatı", "#fitnesseğitmeni", "#bacakantrenmanı"],
+  "pinned_comment": "Duvar squatında en son kaç saniye dayandın ve o gün dizlerin 90 derecede miydi? Sonucunu yaz, bir ay sonra tekrar ölçelim!"
+ },
+ "sources": [
+  {"title": "Topend Sports — Wall Squat Test", "url": "https://www.topendsports.com/testing/tests/wall-squat.htm"},
+  {"title": "BrianMac Sports Coach — Wall Squat Test", "url": "https://www.brianmac.co.uk/wallsquat.htm"},
+  {"title": "The influence of maximal strength and knee angle on the reliability of peak force in the isometric squat (2021)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8539608/"}
+ ],
+ "scenes": [
+  {
+   "title": "Bir duvar, bir kronometre",
+   "layer": "hook",
+   "beats": [
+    {"text": "Bacaklarının ne kadar dayanıklı olduğunu ölçmek için ne makine ne de bar gerekir. Bir duvar ve bir kronometre yeter. Ama çoğu kişi bu testi yaparken sonucunu kendi elleriyle bozar.",
+     "visual": {"type": "image", "text": "Duvar ve kronometre", "images": [
+      {"provider": "pixabay", "id": "4610989", "url": "https://pixabay.com/get/g98f0832cf217ec284a474b4443f3acb0d821acbed95102a4a531266a8c3c6a3622e96dc0b78e245b79c223d065f673289586eabde2e6502cce5c864b8fcd523a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/time-management-schedule-business-4610989/", "checked": "a hand holding up a silver stopwatch against a dark blue background"}]},
+     "sfx": "impact"},
+    {"text": "Bugün bir ay önceki sonucundan on saniye fazla dayandın diyelim. Gerçekten güçlendin mi, yoksa ayaklarını duvardan biraz daha uzağa mı koydun? Çoğu zaman bunu bilemezsin. Ölçüm aracı ne kadar basitse, kuralları o kadar önemlidir.",
+     "visual": {"type": "icons", "icons": [{"icon": "up", "label": "Gerçek gelişme?"}, {"icon": "question", "label": "Yoksa açı mı?"}]}},
+    {"text": "Bu testin adı statik squat testi, salonlarda bilinen adıyla duvar squatı ya da wall sit. Fitness eğitmenliği sınavlarında da protokolünün ayrıntıları sık sorulur.",
+     "visual": {"type": "title", "text": "Statik squat testi", "highlight": "Statik", "icon": "squat", "images": [
+      {"provider": "pixabay", "id": "1845753", "url": "https://pixabay.com/get/g29911aecd5dbf8dbc361624219e7e90721769639a3f08cd14fc224e24bb9b97b334376427098a07e85c2051d35c795502e1520da1e368751882fa7cba5789973_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/exercise-fitness-man-model-1845753/", "checked": "man in a bodyweight squat, side view, arms straight forward, hips and knees bent, white background (free-standing squat, no wall)"}]}},
+    {"text": "Bu videoda önce testin neyi ölçtüğünü, neyi ölçmediğini ve sınavın istediği adımları göreceğiz: diz açısı, duvarla temas, ayak yerleşimi ve tek deneme kuralı.",
+     "visual": {"type": "diagram", "name": "joint_action", "text": "Hedef: 90 derece", "params": {"from": 170, "to": 90, "label": "Diz açısı"}}},
+    {"text": "Sonra bu testi evde nasıl tekrarlanabilir yapacağını ve sonucunu antrenmanında nasıl kullanacağını konuşacağız. Böylece bir ay sonraki ölçümün gerçekten bir şey söyleyecek. Önce sınav, sonra salon.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "4746601", "url": "https://pixabay.com/get/gd1c7339595dc12868635b63befc5ba1c3960783399df54a963ab592dd0d242b526d5bb6265f61135609fc2762c3e2ca989f97856e04e0157f2f980adc4eed671_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/smartphone-camera-photo-video-4746601/", "checked": "smartphone mounted on a small tripod, screen facing the camera, autumn leaves on the ground in a forest", "caption": "Yandan çek"},
+      {"provider": "pixabay", "id": "7683809", "url": "https://pixabay.com/get/gd7bca56631ccc4259476a9501cd26c886f406ebaff4fb58b1608fa420f73600163d363f8ced541f8a0a44c37de20ec80ed8cda836e00c5ee6757ce862c24ee0d_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/time-chronometer-chronograph-7683809/", "checked": "three analogue stopwatches on a black reflective surface", "caption": "Süreyi kaydet"}]},
+     "sfx": "whoosh"}
+   ]
+  },
+  {
+   "title": "Test neyi ölçer, neyi ölçmez?",
+   "layer": "exam",
+   "beats": [
+    {"text": "Önce tanım. Statik squat testinde sırtını duvara dayayıp dizlerin bükülü şekilde, sandalyede oturur gibi beklersin. Puanın, bu pozisyonu doğru formda kaç saniye koruyabildiğindir.",
+     "visual": {"type": "icons", "icons": [{"icon": "person", "label": "Sırt duvarda"}, {"icon": "squat", "label": "Dizler bükülü"}, {"icon": "timer", "label": "Saniye"}]},
+     "sfx": "pop"},
+    {"text": "Burada eklemler hareket etmez. Kaslar kuvvet üretir, ama uzunlukları değişmez. Buna izometrik kasılma denir. Yani bu test, izometrik ya da diğer adıyla statik bir dayanıklılık testidir.",
+     "visual": {"type": "keyword", "text": "İzometrik kasılma", "highlight": "İzometrik", "icon": "timer", "images": [
+      {"provider": "pixabay", "id": "396862", "url": "https://pixabay.com/get/g7a6d40a6554f6bc1bd64f85c286c195faed485d6985ecab361fce6bfd5ce8330317132cae572687923c0a17943c4c0054f2a00436b12b7d26b51d1dbefe5e367_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/stop-watch-watch-white-quick-dial-396862/", "checked": "close-up of a white stopwatch dial with black numbers, red 60 at the top"}]}},
+    {"text": "İzometrik kasılmayı plank testinden de hatırlıyorsun: orada da gövde hareket etmez, kaslar pozisyonu korumak için çalışır. Duvar squatı aynı fikri bacaklara uygular.",
+     "visual": {"type": "icons", "icons": [{"icon": "timer", "label": "Plank: gövde"}, {"icon": "squat", "label": "Duvar squatı: bacak"}]}},
+    {"text": "Pozisyonu taşıyan ana kaslar uyluğun önündeki quadriceps, kalça kasları ve arka bacak kaslarıdır. Uzun bekleyişte yanmayı en çok uyluğun önünde hissedersin.",
+     "visual": {"type": "diagram", "name": "body_map", "text": "Çalışan kaslar", "params": {"regions": ["quads", "glutes"], "labels": ["Quadriceps", "Kalça kasları", "Arka bacak"]}}},
+    {"text": "Bu kaslar günlük hayatta da benzer bir iş yapar. Yere çömelip bir süre beklemek ya da uzun bir merdiveni inmek, uyluk kaslarından aynı türden bir dayanıklılık ister.",
+     "visual": {"type": "icons", "icons": [{"icon": "squat", "label": "Çömelme"}, {"icon": "down", "label": "Merdiven inmek"}]}},
+    {"text": "Şimdi en önemli sınav ayrıntısı: bu test azami kuvveti doğrudan ölçmez. Ne kadar ağır kaldırabildiğini değil, bir yükü ne kadar uzun süre taşıyabildiğini gösterir.",
+     "visual": {"type": "split", "left": "Azami kuvvet", "right": "Statik dayanıklılık", "verdict": "right", "images": [
+      {"provider": "pixabay", "id": "1282232", "url": "https://pixabay.com/get/g68660d362a2024c5438775701e41cb5bf94c36a37cb94d8c1d4825b814145c18875db0f93c869b51709c157405cc8a8672da5307d5b21a89a5742e55e394ab8a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-person-power-strength-strong-1282232/", "checked": "tattooed man in a deep heavy barbell back squat, front view, dark gym"},
+      {"provider": "pixabay", "id": "4610989", "url": "https://pixabay.com/get/g98f0832cf217ec284a474b4443f3acb0d821acbed95102a4a531266a8c3c6a3622e96dc0b78e245b79c223d065f673289586eabde2e6502cce5c864b8fcd523a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/time-management-schedule-business-4610989/", "checked": "a hand holding up a silver stopwatch against a dark blue background"}]},
+     "sfx": "whoosh"},
+    {"text": "Sınav anahtarlarında bu test bazen kuvvet ve dayanıklılık diye birlikte geçer. Doğru okuması şu: kuvvette dayanıklılık, yani kasın bir kuvveti zaman içinde sürdürebilmesi.",
+     "visual": {"type": "icons", "icons": [{"icon": "muscle", "label": "Kuvvet"}, {"icon": "plus", "label": "Süre"}, {"icon": "check", "label": "Kuvvette dayanıklılık"}]}},
+    {"text": "Azami kuvveti ölçmek istersen başka testler gerekir. Örneğin araştırmalarda izometrik squat sırasında, kuvvet platformuyla en yüksek itme kuvveti ölçülür. Bu ölçümün güvenilirliği 90 derece diz açısında da yüksek bulunmuştur.",
+     "visual": {"type": "image", "text": "Azami kuvvet ayrı", "images": [
+      {"provider": "pixabay", "id": "3516208", "url": "https://pixabay.com/get/g703478b77fb5eb85c543a67adf14a7a73df4afb62a49ba5de9e67fa67dd19a5fbb5e667a2b1ce7752b5c81fd3c610cfbd8c0c7a2cc4fa11293e81408a4401cac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-lift-training-bodybuilding-3516208/", "checked": "woman in a barbell back squat inside a rack, side view"}]}},
+    {"text": "İkinci tuzak: puan türü. Bu testin sonucu saniyedir, tekrar sayısı değil. Squat tekrarı sayan bir test başka bir şeyi ölçer; ikisini aynı tabloda karşılaştıramazsın.",
+     "visual": {"type": "icons", "icons": [{"icon": "check", "label": "Puan: saniye"}, {"icon": "cross", "label": "Tekrar sayısı değil"}]}},
+    {"text": "Ve süre, ancak form doğruysa geçerlidir. Pozisyon bozulduğu anda geçen saniyeler sayılmaz. Yani bu testte puan, doğru formdan süre kaydına giden bir zincirdir.",
+     "visual": {"type": "diagram", "name": "timeline", "text": "Formdan süreye", "params": {"points": [{"t": "1", "label": "Doğru pozisyon"}, {"t": "2", "label": "Kronometre başlar"}, {"t": "3", "label": "Form bozulur: dur"}]}}}
+   ]
+  },
+  {
+   "title": "Protokol adım adım",
+   "layer": "exam",
+   "beats": [
+    {"text": "Şimdi protokole geçelim. Testten önce birkaç dakika hafif bir ısınma yap: yürüyüş, birkaç vücut ağırlığı squatı ve bacak hareketleri yeterlidir.",
+     "visual": {"type": "image", "text": "Önce ısınma", "images": [
+      {"provider": "pixabay", "id": "4559339", "url": "https://pixabay.com/get/g67c4373b3deb5a19338290e2e095acb8557e75a4137ec2598e4dee2768326d16d78d043db7486a3c209211c26a1da7567369fb1630c52290ecb3a1f58246193f_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/remove-weight-loss-slim-diet-4559339/", "checked": "woman in a bodyweight squat on grass in a park, side view, arms forward, face cropped out"}]},
+     "sfx": "whoosh"},
+    {"text": "Pürüzsüz bir duvarın önünde, ayakların omuz genişliğinde açık dur. Sırtını duvara yasla. Sırtın ve kalçan test boyunca duvarla temas halinde kalmalı.",
+     "visual": {"type": "icons", "icons": [{"icon": "person", "label": "Sırt duvarda"}, {"icon": "check", "label": "Kalça duvarda"}]}},
+    {"text": "Sonra sırtını duvardan ayırmadan yavaşça aşağı kay. Hedef, diz ve kalça açısının yaklaşık 90 derece olması; yani uyluklarının yere paralel gelmesi.",
+     "visual": {"type": "diagram", "name": "joint_action", "text": "Diz: 90 derece", "params": {"from": 175, "to": 90, "label": "Uyluk yere paralel"}},
+     "sfx": "pop"},
+    {"text": "Dizlerin ayak bileklerinin tam üstünde olmalı. Dizler öne kayıyorsa ayaklarını duvardan biraz uzaklaştır; dizler bileklerin gerisinde kalıyorsa ayaklarını biraz yaklaştır.",
+     "visual": {"type": "icons", "icons": [{"icon": "down", "label": "Diz bileğin üstünde"}, {"icon": "rotate", "label": "Ayak mesafesini ayarla"}]}},
+    {"text": "Ayak tabanların yere tam bassın. Kollarını göğsünde çapraz tutabilir ya da yanlarına bırakabilirsin. Ama ellerinle uyluklarına bastırıp kendine destek olma; bu, sonucu şişirir.",
+     "visual": {"type": "exercise_card", "text": "Duvar squatı", "cues": ["Taban yerde", "Kollar serbest", "Elle itme yok"], "icon": "squat", "images": [
+      {"provider": "pixabay", "id": "1845753", "url": "https://pixabay.com/get/g29911aecd5dbf8dbc361624219e7e90721769639a3f08cd14fc224e24bb9b97b334376427098a07e85c2051d35c795502e1520da1e368751882fa7cba5789973_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/exercise-fitness-man-model-1845753/", "checked": "man in a bodyweight squat, side view, hips and knees bent, feet flat, white background (free-standing squat, used beside the cue card)"}]}},
+    {"text": "Zemin ve ayakkabı da önemlidir. Kaymayan bir zemin seç ve her testte aynı ayakkabıyı giy. Çorapla parke üzerinde ayakların kayabilir ve test erken biter.",
+     "visual": {"type": "image", "text": "Kaymayan zemin", "images": [
+      {"provider": "pixabay", "id": "4559333", "url": "https://pixabay.com/get/g60f1e648856361a0156c5c5c9af5d681d791cf97cf320afbc89e2580e612bbf03f9e804d98d71e127e7bacd4391e97c20b713dd5088557e3452fa2322f83d14a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/remove-weight-loss-slim-diet-4559333/", "checked": "legs of a woman in black leggings and blue trainers on outdoor stone stairs, close-up of the shoes, no face"}]}},
+    {"text": "Baş ve bakış da protokolün parçası. Başın nötr kalsın, yani ensen duvarla aynı hatta olsun ve karşıya bak. Başını yana çevirmek ya da öne eğmek pozisyonu değiştirir.",
+     "visual": {"type": "icons", "icons": [{"icon": "eye", "label": "Karşıya bak"}, {"icon": "cross", "label": "Baş eğme yok"}]}},
+    {"text": "Kronometre, doğru pozisyona ulaştığın anda başlar. Pozisyonu artık koruyamadığın anda durur: kalçan yukarı kayarsa, sırtın duvardan ayrılırsa ya da ellerinle destek alırsan.",
+     "visual": {"type": "image", "text": "Pozisyon bozulunca dur", "images": [
+      {"provider": "pixabay", "id": "396862", "url": "https://pixabay.com/get/g7a6d40a6554f6bc1bd64f85c286c195faed485d6985ecab361fce6bfd5ce8330317132cae572687923c0a17943c4c0054f2a00436b12b7d26b51d1dbefe5e367_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/stop-watch-watch-white-quick-dial-396862/", "checked": "close-up of a white stopwatch dial with black numbers"}]}},
+    {"text": "Süreyi tam saniye olarak kaydet. Bir yardımcın varsa kronometreyi o tutsun ve formunu izlesin. Tek başınaysan, kronometresi açık telefonunu görebileceğin bir yere koy.",
+     "visual": {"type": "image", "text": "Yardımcı izlesin", "images": [
+      {"provider": "pixabay", "id": "5807825", "url": "https://pixabay.com/get/ga705a2f76d4dd58893e514e93eb58c361811e668faa66a1e5ba45ad6c17805ced1f6e62485e41c3bd80c495f3b8ca65a6315f18eab4ae8725f6d8298de747d1b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-exercise-workout-5807825/", "checked": "trainer standing next to a woman exercising, watching and guiding her form, white background"}]}},
+    {"text": "Ve sınav protokolündeki kural net: tek deneme kaydedilir. İlk geçerli denemenin süresi puandır; ikinci bir deneme yapılıp daha iyi olanı seçilmez. Sınavda bu ayrıntı sık sorulur.",
+     "visual": {"type": "icons", "icons": [{"icon": "check", "label": "Tek deneme"}, {"icon": "cross", "label": "İkinci deneme yok"}]}},
+    {"text": "Neden mi? Çünkü ilk denemenin yorgunluğu ikinciyi kısaltır. Bazen de tersine, kişi pozisyonu öğrenip ikinci denemede daha iyi yapar. Her iki durumda da sonuç, ölçmek istediğin şeyden uzaklaşır.",
+     "visual": {"type": "split", "left": "Yorgunluk", "right": "Alışma etkisi", "verdict": "none", "images": [
+      {"provider": "pixabay", "id": "5168474", "url": "https://pixabay.com/get/gb983a78c255019f5b05d34d6b048c80e92ab0ec6ecc2d7256d7b4bec3366d9574e32defc1ec68b9e0e0f3e7dd99f4e4487eafbff4a775231c900b60957b11f8c_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-workout-fitness-healthy-5168474/", "checked": "woman pressing a towel to her mouth, visibly tired after training"},
+      {"provider": "pixabay", "id": "5807825", "url": "https://pixabay.com/get/ga705a2f76d4dd58893e514e93eb58c361811e668faa66a1e5ba45ad6c17805ced1f6e62485e41c3bd80c495f3b8ca65a6315f18eab4ae8725f6d8298de747d1b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-exercise-workout-5807825/", "checked": "trainer standing next to a woman doing a dumbbell curl, guiding her arm, white background"}]}}
+   ]
+  },
+  {
+   "title": "Sonucu karşılaştırılabilir yapmak",
+   "layer": "exam",
+   "beats": [
+    {"text": "Bir testin değeri, aynı koşullarda tekrarlanabilmesine bağlıdır. Kural basit: her şey aynı kalsın, sadece sen değiş. Duvar squatında sonucu en çok değiştiren üç şey var: diz açısı, ayak yerleşimi ve duvarla temas.",
+     "visual": {"type": "icons", "icons": [{"icon": "rotate", "label": "Diz açısı"}, {"icon": "target", "label": "Ayak yerleşimi"}, {"icon": "person", "label": "Duvarla temas"}]}},
+    {"text": "Diz açısını gözle tahmin etmek zordur. En kolay yol, telefonu bir sehpaya ya da tripoda koyup kendini tam yandan çekmek. Videoyu durdurup açıyı yandan kontrol edersin.",
+     "visual": {"type": "image", "text": "Tam yandan çek", "images": [
+      {"provider": "pixabay", "id": "4746601", "url": "https://pixabay.com/get/gd1c7339595dc12868635b63befc5ba1c3960783399df54a963ab592dd0d242b526d5bb6265f61135609fc2762c3e2ca989f97856e04e0157f2f980adc4eed671_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/smartphone-camera-photo-video-4746601/", "checked": "smartphone mounted on a small tripod in a forest, ready to record"}]},
+     "sfx": "pop"},
+    {"text": "Açı neden bu kadar önemli? Çünkü daha yüksekte, örneğin 120 derecede beklemek çok daha kolaydır. Daha derinde beklemek ise zorlaşır. Açı değişirse süreleri karşılaştırmak anlamsızlaşır.",
+     "visual": {"type": "diagram", "name": "joint_action", "text": "Açı değişirse", "params": {"from": 90, "to": 120, "label": "Daha kolay, karşılaştırılamaz"}}},
+    {"text": "Ayak yerleşimini de kayda geçir. Önden bakınca ayak açıklığını, yandan bakınca topukların duvara uzaklığını ölç. Bir mezura ile bu mesafeyi not etmek yeterli.",
+     "visual": {"type": "icons", "icons": [{"icon": "eye", "label": "Önden: açıklık"}, {"icon": "target", "label": "Yandan: mesafe"}]}},
+    {"text": "Bir sonraki ölçüm için yerde topuklarının olduğu noktayı bir bantla işaretle ya da mesafeyi deftere yaz. Böylece her testte ayakların tam aynı yere gelir.",
+     "visual": {"type": "image", "text": "Yeri işaretle", "images": [
+      {"provider": "pixabay", "id": "4559333", "url": "https://pixabay.com/get/g60f1e648856361a0156c5c5c9af5d681d791cf97cf320afbc89e2580e612bbf03f9e804d98d71e127e7bacd4391e97c20b713dd5088557e3452fa2322f83d14a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/remove-weight-loss-slim-diet-4559333/", "checked": "legs of a woman in black leggings and blue trainers on outdoor stone stairs, close-up of the feet, no face"}]}},
+    {"text": "Test sırasında duvarla temas değişirse bunu da yaz. Kalça duvardan ayrıldıysa, test o saniyede biter. Eksik ya da geçersiz bir uygulamayı silme; geçersiz diye ve nedeniyle birlikte kaydet.",
+     "visual": {"type": "icons", "icons": [{"icon": "warning", "label": "Temas koptu"}, {"icon": "calendar", "label": "Nedeni kaydet"}]}},
+    {"text": "Kayıt formun şöyle olsun: tarih, süre, diz açısı, ayak mesafesi ve not. Bu beş bilgi, iki ölçüm arasındaki farkın gerçek mi yoksa koşul farkı mı olduğunu gösterir.",
+     "visual": {"type": "list", "text": "Kayıt formu", "items": ["Tarih ve süre", "Açı ve mesafe", "Notlar"], "images": [
+      {"provider": "pixabay", "id": "7683809", "url": "https://pixabay.com/get/gd7bca56631ccc4259476a9501cd26c886f406ebaff4fb58b1608fa420f73600163d363f8ced541f8a0a44c37de20ec80ed8cda836e00c5ee6757ce862c24ee0d_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/time-chronometer-chronograph-7683809/", "checked": "three analogue stopwatches on a black reflective surface"}]}},
+    {"text": "Unutma: bir test sonucu tek başına iyi ya da kötü değildir. Asıl anlamı, aynı kişinin aynı koşullardaki önceki sonucuyla karşılaştırıldığında ortaya çıkar. Başkasıyla değil, kendinle yarış.",
+     "visual": {"type": "keyword", "text": "Kendinle karşılaştır", "highlight": "Kendinle", "icon": "chart", "images": [
+      {"provider": "pixabay", "id": "8592037", "url": "https://pixabay.com/get/g6537300e429b09542d9b5aee0e9daa065056f30fcffc99e3305ecd365febc169c25a5451aa30c897ac9b794c2f2c5010cddcd687e4073d4fa099dddd8081b778_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/asian-woman-gym-fitness-workout-8592037/", "checked": "woman sitting on the edge of a treadmill resting after a workout, bright gym"}]}}
+   ]
+  },
+  {
+   "title": "Salonda: testi kendin için kullan",
+   "layer": "gym",
+   "beats": [
+    {"text": "Şimdi salona, ya da evine geçelim. Birinci uygulama: bu testi gelişimini izlemek için kullan. Birkaç haftada bir, aynı saatte ve benzer bir yorgunluk durumunda tekrarla.",
+     "visual": {"type": "icons", "icons": [{"icon": "calendar", "label": "Birkaç haftada bir"}, {"icon": "clock", "label": "Aynı saat"}]},
+     "sfx": "whoosh"},
+    {"text": "Ağır bir bacak antrenmanının ertesi günü test yapma. Yorgun bacaklar daha kısa süre verir ve sen bunu gerileme sanırsın. Dinlenmiş bir günde ölç.",
+     "visual": {"type": "image", "text": "Dinlenmiş ölç", "images": [
+      {"provider": "pixabay", "id": "8592037", "url": "https://pixabay.com/get/g6537300e429b09542d9b5aee0e9daa065056f30fcffc99e3305ecd365febc169c25a5451aa30c897ac9b794c2f2c5010cddcd687e4073d4fa099dddd8081b778_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/asian-woman-gym-fitness-workout-8592037/", "checked": "woman sitting on the edge of a treadmill resting, hand on her head, tired"}]}},
+    {"text": "Testi bitirdiğinde efor hissini de not et. Son saniyelerde 0–10 ölçeğinde kaç puandı? Algılanan efor videosunu izlediysen, bu puanın neden değerli olduğunu biliyorsun.",
+     "visual": {"type": "diagram", "name": "rpe_scale", "text": "Son saniyeler", "params": {"max": 10, "highlight": [9, 10]}}},
+    {"text": "Aynı süre daha düşük bir efor puanıyla geliyorsa, bu da gelişmedir. Yani sadece saniyeye değil, o saniyelerin sana ne kadar zor geldiğine de bak.",
+     "visual": {"type": "icons", "icons": [{"icon": "timer", "label": "Aynı süre"}, {"icon": "down", "label": "Daha düşük efor"}]}},
+    {"text": "İkinci uygulama: duvar squatını bir antrenman hareketi olarak da kullanabilirsin. Örneğin bacak gününün sonunda, kısa süreli birkaç tutuşla quadriceps dayanıklılığını çalıştırırsın.",
+     "visual": {"type": "image", "text": "Antrenman hareketi", "images": [
+      {"provider": "pixabay", "id": "7200528", "url": "https://pixabay.com/get/g684ac025331f9c6e00bc12abddb0b2e61244b785652e98236f4dde515752fac8128bc5848be76c55a1c0dad400895b8b9f13a4b96aadc9a4748366b8f3d050ac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-leg-day-exercise-fitness-7200528/", "checked": "woman seated on a leg extension machine, shins under the roller pad, bright gym (leg day context)"}]}},
+    {"text": "Zorluğu açıyla ayarla. Yeni başlıyorsan daha yüksekte, mesela dizler 90 dereceden daha açıkken başla. Güçlendikçe açıyı yavaş yavaş 90 dereceye indir. Testte ise her zaman aynı açıyı kullan.",
+     "visual": {"type": "icons", "icons": [{"icon": "up", "label": "Başlangıç: yüksek"}, {"icon": "down", "label": "Sonra: 90 derece"}]}},
+    {"text": "Bu bilgiyi squatına da taşı. Duvar squatında öğrendiğin diz bileğin üstünde, taban yerde, sırt nötr hissi, normal squatın dip pozisyonunu kontrol etmene de yardım eder.",
+     "visual": {"type": "image", "text": "Squata taşı", "images": [
+      {"provider": "pixabay", "id": "3516208", "url": "https://pixabay.com/get/g703478b77fb5eb85c543a67adf14a7a73df4afb62a49ba5de9e67fa67dd19a5fbb5e667a2b1ce7752b5c81fd3c610cfbd8c0c7a2cc4fa11293e81408a4401cac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-lift-training-bodybuilding-3516208/", "checked": "woman in a barbell back squat inside a rack, side view, feet flat, neutral back"}]}},
+    {"text": "Duvar squatı tek başına bir bacak programı değildir. Kuvvet için squat ve leg press gibi hareketlere, dayanıklılık için de bu tür tutuşlara programında yer ver.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "1850925", "url": "https://pixabay.com/get/g3887d3f2f78b2283599862f80e58561d2c5e968bb59b9367b08f94969a70b02a7a3440c267e59b510fb02cb5d5d2bd3b897325f6b4b1641e181cfbac1fbc3556_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/adult-gym-athlete-dark-energy-1850925/", "checked": "woman on a leg press machine pushing the platform with her feet, dark gym", "caption": "Kuvvet"},
+      {"provider": "pixabay", "id": "4610989", "url": "https://pixabay.com/get/g98f0832cf217ec284a474b4443f3acb0d821acbed95102a4a531266a8c3c6a3622e96dc0b78e245b79c223d065f673289586eabde2e6502cce5c864b8fcd523a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/time-management-schedule-business-4610989/", "checked": "a hand holding up a silver stopwatch against a dark blue background", "caption": "Dayanıklılık"}]}},
+    {"text": "Güvenlik kısmı kısa ama önemli. Tutuş sırasında nefesini tutma; düzenli nefes al ver. İzometrik egzersiz tansiyonu kısa süreliğine yükseltebilir. Tansiyon ya da kalp sorunun varsa önce bir sağlık uzmanına danış.",
+     "visual": {"type": "icons", "icons": [{"icon": "pulse", "label": "Nefesini tutma"}, {"icon": "heart", "label": "Tansiyon: danış"}]}},
+    {"text": "Dizinde ya da bacağında ağrı varsa bu testi yapma. Test sırasında ağrı başlarsa hemen bırak ve bir sağlık uzmanına danış. Yanma hissi normaldir, ağrı değildir.",
+     "visual": {"type": "keyword", "text": "Yanma tamam, ağrı değil", "highlight": "ağrı", "icon": "shield", "images": [
+      {"provider": "pixabay", "id": "4559339", "url": "https://pixabay.com/get/g67c4373b3deb5a19338290e2e095acb8557e75a4137ec2598e4dee2768326d16d78d043db7486a3c209211c26a1da7567369fb1630c52290ecb3a1f58246193f_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/remove-weight-loss-slim-diet-4559339/", "checked": "woman in a bodyweight squat on grass in a park, side view, face cropped out"}]},
+     "sfx": "pop"},
+    {"text": "Kısacası duvar squatı basit ama disiplin isteyen bir test. Kuralları her seferinde aynı uygularsan, elindeki en ucuz ve en dürüst ilerleme ölçüsü olur.",
+     "visual": {"type": "icons", "icons": [{"icon": "check", "label": "Aynı kurallar"}, {"icon": "target", "label": "Dürüst ölçüm"}]}}
+   ]
+  },
+  {
+   "title": "Sınavda hatırla / Salonda uygula",
+   "layer": "summary",
+   "beats": [
+    {"text": "Toparlayalım. Sınavda hatırla: statik squat testi izometrik bir dayanıklılık testidir, azami kuvveti doğrudan ölçmez. Puan saniyedir, tekrar sayısı değil. Diz ve kalça yaklaşık 90 derece, tek deneme kaydedilir.",
+     "visual": {"type": "list", "text": "Sınavda hatırla", "items": ["İzometrik dayanıklılık", "Puan: saniye", "Tek deneme"], "images": [
+      {"provider": "pixabay", "id": "1282232", "url": "https://pixabay.com/get/g68660d362a2024c5438775701e41cb5bf94c36a37cb94d8c1d4825b814145c18875db0f93c869b51709c157405cc8a8672da5307d5b21a89a5742e55e394ab8a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-person-power-strength-strong-1282232/", "checked": "tattooed man in a deep barbell back squat, front view, dark gym"}]},
+     "sfx": "reveal"},
+    {"text": "Protokolün kilit noktaları: sırt ve kalça duvarda, diz bileğin üstünde, baş nötr ve bakış karşıda. Form bozulduğu anda süre durur.",
+     "visual": {"type": "icons", "icons": [{"icon": "person", "label": "Sırt ve kalça"}, {"icon": "eye", "label": "Bakış karşıda"}, {"icon": "timer", "label": "Form bozulursa dur"}]}},
+    {"text": "Salonda uygula: yandan çekerek açını kontrol et, ayak yerini işaretle, dinlenmiş bir günde ölç ve sonucu efor puanıyla birlikte kaydet. Nefesini tutma, ağrıda dur.",
+     "visual": {"type": "list", "text": "Salonda uygula", "items": ["Yandan çek", "Ayak yerini işaretle", "Dinlenmiş ölç"], "images": [
+      {"provider": "pixabay", "id": "1845753", "url": "https://pixabay.com/get/g29911aecd5dbf8dbc361624219e7e90721769639a3f08cd14fc224e24bb9b97b334376427098a07e85c2051d35c795502e1520da1e368751882fa7cba5789973_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/exercise-fitness-man-model-1845753/", "checked": "man in a bodyweight squat, side view, white background"}]}}
+   ]
+  },
+  {
+   "title": "Senin sonucun?",
+   "layer": "cta",
+   "beats": [
+    {"text": "Şimdi senin sıran: bugün bu protokolle bir kez ölç ve süreni yorumlara yaz. Dizlerin gerçekten 90 derecede miydi? Bir ay sonra aynı koşullarla tekrar ölçüp farkı görelim.",
+     "visual": {"type": "title", "text": "Kaç saniye?", "highlight": "saniye", "icon": "timer", "images": [
+      {"provider": "pixabay", "id": "7683809", "url": "https://pixabay.com/get/gd7bca56631ccc4259476a9501cd26c886f406ebaff4fb58b1608fa420f73600163d363f8ced541f8a0a44c37de20ec80ed8cda836e00c5ee6757ce862c24ee0d_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/time-chronometer-chronograph-7683809/", "checked": "three analogue stopwatches on a black reflective surface"}]}},
+    {"text": "Bir de düşünme sorusu: sence duvar squatında uzun süre dayanan biri, squatta da mutlaka daha ağır kaldırır mı? Kuvvet ile dayanıklılık arasındaki farkı düşünerek cevap ver.",
+     "visual": {"type": "icons", "icons": [{"icon": "question", "label": "Uzun süre"}, {"icon": "lift", "label": "Ağır kaldırır mı?"}]}},
+    {"text": "Fitness eğitmenliği sınavına hazırlanıyorsan oynatma listesindeki plank testi videosuna da bak; iki test aynı mantıkla çalışır. Bir sonraki videoda görüşürüz.",
+     "visual": {"type": "image", "text": "Sınav listesi", "images": [
+      {"provider": "pixabay", "id": "5807825", "url": "https://pixabay.com/get/ga705a2f76d4dd58893e514e93eb58c361811e668faa66a1e5ba45ad6c17805ced1f6e62485e41c3bd80c495f3b8ca65a6315f18eab4ae8725f6d8298de747d1b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-exercise-workout-5807825/", "checked": "trainer standing next to a woman doing a dumbbell curl, guiding her arm, white background"}]}}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 7.8, "notes": [
+  "Protocol matches Topend Sports wall squat test: back flat on the wall, knees and hips ~90 deg, thighs parallel, knees over ankles, feet distance adjustable, timing from correct position until it can no longer be held; contraindications (knee pain, leg injury) included. Measures lower-body strength endurance, not max strength (AHA item 42 note).",
+  "Isometric squat peak-force reliability at 90 deg (ICC ~0.92) from the 2021 PMC study - stated without numbers. Single-attempt rule, contact recording, foot marking, head/gaze and side-view angle check come from the exam protocol items (49, 50, 53, 55, 59, 98), attributed to 'sınav protokolü'; AHA wording not copied.",
+  "Safety: no breath holding, isometric BP rise -> heart/blood pressure conditions consult a professional; knee/leg pain -> do not test, stop if pain starts. Burn vs pain distinction conservative.",
+  "Weak point: Pixabay has no wall-sit photo; joint_action / body_map / timeline diagrams carry the position, squat photos are used only as general squat/leg context and their checked notes say so. Acceptable but less visual than ideal.",
+  "No norm table given (none in reliable sources) - comparisons are against the viewer's own previous result. Title/hook new; thumb pose arms-folded differs from the previous long (after-set)."
+ ]}
+}

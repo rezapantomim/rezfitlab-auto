@@ -1,0 +1,46 @@
+{
+ "id": "S-20261215-kardiyo-once-sonra",
+ "kind": "short",
+ "short_type": "gym",
+ "topic_id": "G-kardiyo-once-sonra",
+ "publish_at": "2026-12-15T15:00:00Z",
+ "playlist": "gym",
+ "upload": {
+  "title": "Kardiyo ağırlıktan önce mi sonra mı? Hedefine göre doğru sıra",
+  "description": "Kardiyoyu ağırlık antrenmanından önce mi yapmalısın, sonra mı? Araştırmalar ne diyor ve hedefine göre sırayı nasıl seçersin, 35 saniyede.",
+  "tags": ["kardiyo", "kardiyo önce mi sonra mı", "ağırlık antrenmanı", "antrenman sırası", "kuvvet antrenmanı", "squat", "koşu bandı", "yağ yakımı", "fitness ipuçları", "salon ipuçları"],
+  "hashtags": ["#kardiyo", "#fitness", "#shorts"],
+  "pinned_comment": "Sen antrenmana hangisiyle başlıyorsun: kardiyo mu, ağırlık mı?"
+ },
+ "sources": [
+  {"title": "Eddens, van Someren & Howatson (2018), Sports Med — The role of intra-session exercise sequence in the interference effect", "url": "https://pubmed.ncbi.nlm.nih.gov/28917030/"}
+ ],
+ "scenes": [
+  {
+   "title": "Kardiyo önce mi?",
+   "beats": [
+    {"text": "Kardiyoyu ağırlıktan önce yapmak kuvvetini çalıyor olabilir.",
+     "visual": {"type": "image", "text": "Önce mi, sonra mı?", "images": [
+      {"provider": "pixabay", "id": "8545861", "url": "https://pixabay.com/get/ge517a7e647731d2eace1ed9027e6488b9ff5312c76fca458b0fe7193ea1275e5f16bf53f2e54e80eb9d0e518077e009270dc2dae7104c91cac56316dd072810e_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-treadmill-run-training-gym-8545861/", "checked": "man running on a treadmill in a bright gym with large windows, side view"}]},
+     "sfx": "impact"},
+    {"text": "Düşün: antrenmana yarım saat sert koşuyla başlıyorsun, sonra squatta ağırlık bir türlü artmıyor.",
+     "visual": {"type": "icons", "icons": [{"icon": "run", "label": "Sert koşu"}, {"icon": "down", "label": "Squat takılıyor"}]}},
+    {"text": "Bir meta-analizde ağırlığı önce yapanlar, alt vücut kuvvetinde biraz daha fazla gelişti. Kas büyümesinde ve aerobik kapasitede ise fark görülmedi.",
+     "visual": {"type": "split", "left": "Önce ağırlık", "right": "Önce kardiyo", "verdict": "left", "images": [
+      {"provider": "pixabay", "id": "3516208", "url": "https://pixabay.com/get/g703478b77fb5eb85c543a67adf14a7a73df4afb62a49ba5de9e67fa67dd19a5fbb5e667a2b1ce7752b5c81fd3c610cfbd8c0c7a2cc4fa11293e81408a4401cac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-lift-training-bodybuilding-3516208/", "checked": "woman in a barbell back squat inside a rack, side view"},
+      {"provider": "pixabay", "id": "79618", "url": "https://pixabay.com/get/g4b67e387d51783e31330e4706efcc1d6225d90ac78e7792321b38ac9caf383d4162b1c7c71d145a10272d66a6443f30d_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/cycling-men-women-gym-workout-79618/", "checked": "row of people pedalling stationary bikes in a gym, side view"}]},
+     "sfx": "whoosh"},
+    {"text": "Kural basit: ana hedefin hangisiyse onu önce yap. Isınma için birkaç dakika hafif kardiyo ise her iki durumda da uygundur.",
+     "visual": {"type": "keyword", "text": "Hedefin önce", "highlight": "Hedefin", "icon": "target", "images": [
+      {"provider": "pixabay", "id": "1282232", "url": "https://pixabay.com/get/g68660d362a2024c5438775701e41cb5bf94c36a37cb94d8c1d4825b814145c18875db0f93c869b51709c157405cc8a8672da5307d5b21a89a5742e55e394ab8a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-person-power-strength-strong-1282232/", "checked": "tattooed man in a deep barbell back squat, front view, dark gym"}]}},
+    {"text": "Peki sen bugün hangisiyle başlıyorsun: kardiyo mu, ağırlık mı?",
+     "visual": {"type": "title", "text": "Hangisi önce?", "highlight": "önce", "icon": "question", "images": [
+      {"provider": "pixabay", "id": "3338256", "url": "https://pixabay.com/get/g751325007d2bf861144003bc54ddb7c05252501259e0abc3eee97b85f1a4acf076b90951216441153fce607cb5bf1bfec72737b525bde55e44bf8790d3996a88_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/people-adult-music-portrait-woman-3338256/", "checked": "black-and-white photo of a woman riding a stationary bike in a gym"}]}}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 7.9, "notes": [
+  "Re-verified Eddens et al. 2018 meta-analysis: resistance-before-endurance gave a small extra gain in lower-body dynamic strength; no effect on hypertrophy, static strength, VO2max or body fat. Stated without numbers.",
+  "Cue 'do your main goal first, light cardio is fine as a warm-up' is conservative. Hook is a claim with 'olabilir'; scenario is hypothetical ('Düşün'), not a fake client story. Loop line returns to the question."
+ ]}
+}
