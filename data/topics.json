@@ -90,8 +90,9 @@
   ],
   "gym_angle": "nabız saati olmadan şiddeti ayarlamak",
   "order": 6,
-  "status": "queued",
-  "episode": "L-20261215-rpe-efor-olcegi"
+  "status": "done",
+  "episode": "L-20261215-rpe-efor-olcegi",
+  "video_id": "mW1uFhWtL3s"
  },
  {
   "id": "T21",

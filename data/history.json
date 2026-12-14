@@ -276,6 +276,32 @@
    "music": null,
    "thumb": null,
    "comment_pending": "Sen kaç saniyede bildin? Detaylı anlatım: https://youtu.be/VY4MKVhXUe0"
+  },
+  {
+   "id": "S-20261215-kardiyo-once-sonra",
+   "kind": "short",
+   "topic_id": "G-kardiyo-once-sonra",
+   "title": "Kardiyo ağırlıktan önce mi sonra mı? Hedefine göre doğru sıra",
+   "video_id": "l4PZEuo3FvM",
+   "publish_at": "2026-12-15T15:00:00Z",
+   "uploaded_at": "2026-12-14T04:03:56+00:00",
+   "seconds": 31.2,
+   "music": null,
+   "thumb": null,
+   "comment_pending": "Sen antrenmana hangisiyle başlıyorsun: kardiyo mu, ağırlık mı?"
+  },
+  {
+   "id": "L-20261215-rpe-efor-olcegi",
+   "kind": "long",
+   "topic_id": "T26",
+   "title": "RPE Nedir? Algılanan Efor Ölçeği: Borg, 0–10 ve RIR (Sınav + Salon)",
+   "video_id": "mW1uFhWtL3s",
+   "publish_at": "2026-12-15T17:00:00Z",
+   "uploaded_at": "2026-12-14T04:50:18+00:00",
+   "seconds": 606.8,
+   "music": null,
+   "thumb": true,
+   "comment_pending": "Bugünkü antrenmanının son setine 0–10 ölçeğinde kaç puan verirdin ve kaç tekrar yedekte kalmıştı? Yaz bakalım!"
   }
  ]
 }
