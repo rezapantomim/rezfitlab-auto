@@ -301,6 +301,19 @@
    "music": null,
    "thumb": true,
    "comment_pending": "Bugünkü antrenmanının son setine 0–10 ölçeğinde kaç puan verirdin ve kaç tekrar yedekte kalmıştı? Yaz bakalım!"
+  },
+  {
+   "id": "S-20261216-squat-inis-kalca",
+   "kind": "short",
+   "topic_id": "Q022",
+   "title": "Squatta aşağı inerken kalçada hangi hareket olur?",
+   "video_id": "XA29oVOTcmk",
+   "publish_at": "2026-12-16T15:00:00Z",
+   "uploaded_at": "2026-12-15T10:23:25+00:00",
+   "seconds": 33.0,
+   "music": null,
+   "thumb": null,
+   "comment_pending": "Sen kaç saniyede bildin? Detaylı anlatım: https://youtu.be/VY4MKVhXUe0"
   }
  ]
 }
