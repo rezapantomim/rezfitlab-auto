@@ -286,8 +286,7 @@
    "uploaded_at": "2026-12-14T04:03:56+00:00",
    "seconds": 31.2,
    "music": null,
-   "thumb": null,
-   "comment_pending": "Sen antrenmana hangisiyle başlıyorsun: kardiyo mu, ağırlık mı?"
+   "thumb": null
   },
   {
    "id": "L-20261215-rpe-efor-olcegi",
@@ -299,8 +298,7 @@
    "uploaded_at": "2026-12-14T04:50:18+00:00",
    "seconds": 606.8,
    "music": null,
-   "thumb": true,
-   "comment_pending": "Bugünkü antrenmanının son setine 0–10 ölçeğinde kaç puan verirdin ve kaç tekrar yedekte kalmıştı? Yaz bakalım!"
+   "thumb": true
   },
   {
    "id": "S-20261216-squat-inis-kalca",
@@ -314,6 +312,19 @@
    "music": null,
    "thumb": null,
    "comment_pending": "Sen kaç saniyede bildin? Detaylı anlatım: https://youtu.be/VY4MKVhXUe0"
+  },
+  {
+   "id": "S-20261217-bolgesel-yag",
+   "kind": "short",
+   "topic_id": "G-bolgesel-yag",
+   "title": "Mekik göbek yağını eritir mi? Bölgesel yağ yakımı efsanesi",
+   "video_id": "tadbKRA01ag",
+   "publish_at": "2026-12-17T15:00:00Z",
+   "uploaded_at": "2026-12-16T01:18:45+00:00",
+   "seconds": 26.9,
+   "music": null,
+   "thumb": null,
+   "comment_pending": "Sen de bölgesel yağ yakımına inanıyor muydun? Yorumlara yaz!"
   }
  ]
 }
