@@ -108,8 +108,9 @@
   ],
   "gym_angle": "bacak dayanıklılığını evde ölçmek",
   "order": 7,
-  "status": "queued",
-  "episode": "L-20261219-duvar-squat-testi"
+  "status": "done",
+  "episode": "L-20261219-duvar-squat-testi",
+  "video_id": "saBP8AXFpfs"
  },
  {
   "id": "T27",

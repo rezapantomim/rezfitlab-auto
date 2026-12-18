@@ -336,6 +336,32 @@
    "music": null,
    "thumb": null,
    "comment_pending": "Sen kaç saniyede bildin? Detaylı anlatım: https://youtu.be/8ggBJI4S9T4"
+  },
+  {
+   "id": "S-20261219-kas-agrisi",
+   "kind": "short",
+   "topic_id": "G-kas-agrisi",
+   "title": "Ertesi gün kas ağrısı yoksa antrenman işe yaramadı mı?",
+   "video_id": "pozwGRsKdxM",
+   "publish_at": "2026-12-19T15:00:00Z",
+   "uploaded_at": "2026-12-18T11:27:01+00:00",
+   "seconds": 37.1,
+   "music": null,
+   "thumb": null,
+   "comment_pending": "Sen ilerlemeni neyle takip ediyorsun: ağrıyla mı, defterle mi?"
+  },
+  {
+   "id": "L-20261219-duvar-squat-testi",
+   "kind": "long",
+   "topic_id": "T21",
+   "title": "Duvar Squatı Testi: Doğru Protokol, Süre Ölçümü ve Sık Hatalar",
+   "video_id": "saBP8AXFpfs",
+   "publish_at": "2026-12-19T17:00:00Z",
+   "uploaded_at": "2026-12-18T12:23:47+00:00",
+   "seconds": 612.5,
+   "music": null,
+   "thumb": true,
+   "comment_pending": "Duvar squatında en son kaç saniye dayandın ve o gün dizlerin 90 derecede miydi? Sonucunu yaz, bir ay sonra tekrar ölçelim!"
   }
  ]
 }

@@ -72,8 +72,9 @@
  {
   "id": "G-kas-agrisi",
   "idea": "Ertesi gün kas ağrısı olmadıysa antrenman işe yaramadı mı?",
-  "status": "queued",
-  "episode": "S-20261219-kas-agrisi"
+  "status": "done",
+  "episode": "S-20261219-kas-agrisi",
+  "video_id": "pozwGRsKdxM"
  },
  {
   "id": "G-dinlenme-set",
