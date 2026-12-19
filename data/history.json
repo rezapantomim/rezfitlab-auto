@@ -346,8 +346,7 @@
    "uploaded_at": "2026-12-18T11:27:01+00:00",
    "seconds": 37.1,
    "music": null,
-   "thumb": null,
-   "comment_pending": "Sen ilerlemeni neyle takip ediyorsun: ağrıyla mı, defterle mi?"
+   "thumb": null
   },
   {
    "id": "L-20261219-duvar-squat-testi",
@@ -359,8 +358,7 @@
    "uploaded_at": "2026-12-18T12:23:47+00:00",
    "seconds": 612.5,
    "music": null,
-   "thumb": true,
-   "comment_pending": "Duvar squatında en son kaç saniye dayandın ve o gün dizlerin 90 derecede miydi? Sonucunu yaz, bir ay sonra tekrar ölçelim!"
+   "thumb": true
   },
   {
    "id": "S-20261220-duvar-squat-olcer",
