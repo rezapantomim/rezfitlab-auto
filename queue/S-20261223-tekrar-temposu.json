@@ -1,0 +1,44 @@
+{
+ "id": "S-20261223-tekrar-temposu",
+ "kind": "short",
+ "short_type": "gym",
+ "topic_id": "G-tempo",
+ "publish_at": "2026-12-23T15:00:00Z",
+ "playlist": "gym",
+ "upload": {
+  "title": "Tekrarları çok yavaş yapmak kası daha çok büyütür mü?",
+  "description": "Süper yavaş tekrarlar kas gelişimi için daha mı iyi? Sekiz çalışmayı inceleyen bir analize göre yarım saniye ile sekiz saniye arasındaki tekrar süreleri benzer kas gelişimi sağladı. Tempoda asıl neye dikkat etmen gerektiği, 30 saniyede.",
+  "tags": ["tekrar temposu", "tempo", "yavaş tekrar", "kas gelişimi", "hipertrofi", "biceps curl", "kontrollü tekrar", "kuvvet antrenmanı", "antrenman ipuçları", "salon ipuçları"],
+  "hashtags": ["#tempo", "#fitness", "#shorts"],
+  "pinned_comment": "Sen tekrarlarını kaç saniyede yapıyorsun? İnişi sayıyor musun?"
+ },
+ "sources": [
+  {"title": "Schoenfeld, Ogborn & Krieger (2015), Sports Med — Effect of repetition duration during resistance training on muscle hypertrophy: a systematic review and meta-analysis", "url": "https://pubmed.ncbi.nlm.nih.gov/25601394/"}
+ ],
+ "scenes": [
+  {
+   "title": "Tekrar temposu",
+   "beats": [
+    {"text": "Tekrarları çok yavaş yapmak kası daha çok büyütür mü? Kısa cevap: hayır.",
+     "visual": {"type": "image", "text": "Yavaş daha mı iyi?", "images": [
+      {"provider": "pixabay", "id": "2793007", "url": "https://pixabay.com/get/g7bb6eeaa2f661bcde10da771be2a5b781b76a59bd30af147c8a789f22d74fdcd452cc4d7db360aadf74ecea5fce3d904a899b54d20913b023d98f2071e7c8de4_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-sport-fitness-biceps-arms-2793007/", "checked": "man in a white t-shirt doing a standing dumbbell curl in a gym, side view, elbow at his side"}]},
+     "sfx": "impact"},
+    {"text": "Sekiz çalışmayı inceleyen bir analizde, yarım saniyeden sekiz saniyeye kadar süren tekrarlar benzer kas gelişimi sağladı.",
+     "visual": {"type": "icons", "icons": [{"icon": "timer", "label": "0,5-8 saniye"}, {"icon": "check", "label": "Benzer gelişim"}]}},
+    {"text": "Tekrar başına on saniyeyi aşan çok yavaş tempolar ise, sınırlı veriye göre daha az etkili görünüyor.",
+     "visual": {"type": "image", "text": "Çok yavaş: dezavantaj", "images": [
+      {"provider": "pixabay", "id": "8246973", "url": "https://pixabay.com/get/g8d62bc15030cae647d46e0e19e4096788201151fdd6e163db95a098c160fa0950c4d3fdc4dd8a762ca7b2fe47906c2728bca34dee0b50eea0a69860ea2687223_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/weight-dumbbell-strength-arm-force-8246973/", "checked": "close-up of a man's arm doing a dumbbell biceps curl, navy t-shirt, dumbbell rack blurred behind, no face"}]}},
+    {"text": "Kural şu: indirişi kontrollü yap, kaldırışı güçlü ama düzgün yap, seti hedeflediğin zorluğa yakın bitir.",
+     "visual": {"type": "icons", "icons": [{"icon": "down", "label": "Kontrollü indir"}, {"icon": "up", "label": "Güçlü kaldır"}, {"icon": "target", "label": "Zorluğa yakın bitir"}]}},
+    {"text": "Kası saniyeler değil, kontrol ve efor büyütür.",
+     "visual": {"type": "image", "text": "Kontrol ve efor", "images": [
+      {"provider": "pixabay", "id": "2260736", "url": "https://pixabay.com/get/g66431e8b1facdb9d867f54aa47d11e99affc87c42dd4caa2660885692adcf22a4475509dbb6485e31324ffddd49c65548634fb5e64aa431dabe59c02755ba8cc_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-personal-trainer-fitness-2260736/", "checked": "top view: woman lying on a bench pressing two dumbbells while a trainer in a blue t-shirt spots her wrists, dark background"}]},
+     "sfx": "pop"}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 7.9, "notes": [
+  "Schoenfeld 2015 meta-analysis (8 studies): repetition durations 0.5-8 s gave similar hypertrophy when sets went to failure; very slow (>10 s) durations appear inferior but evidence is limited - hedged in narration ('sınırlı veriye göre').",
+  "Actionable cue is standard and safe (controlled lowering, strong but clean lifting, finish near target effort)."
+ ]}
+}

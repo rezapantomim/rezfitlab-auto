@@ -1,0 +1,53 @@
+{
+ "id": "S-20261224-plank-kronometre",
+ "kind": "short",
+ "short_type": "quiz",
+ "topic_id": "Q048",
+ "related_long_topic": "T22",
+ "publish_at": "2026-12-24T15:00:00Z",
+ "playlist": "quiz",
+ "upload": {
+  "title": "Plank testinde kronometreye hangi süre yazılır?",
+  "description": "Plank testinde kronometre ne zaman başlar, ne zaman durur? Toplam süre mi, doğru formdaki süre mi kaydedilir? Cevap bu Short'ta. Testin tüm protokolü uzun videoda: {LONG_URL}",
+  "tags": ["plank testi", "plank", "plank süresi", "plank formu", "core", "fitness testi", "fitness quiz", "fitness eğitmenliği", "fitness eğitmenliği sınavı", "EREPS"],
+  "hashtags": ["#plank", "#fitnessquiz", "#shorts"],
+  "pinned_comment": "Plank yaparken süreyi form bozulduğunda mı durduruyorsun, yoksa yere düşünce mi?"
+ },
+ "sources": [
+  {"title": "Topend Sports — Plank Test (protocol)", "url": "https://www.topendsports.com/testing/tests/plank.htm"}
+ ],
+ "quiz": {
+  "question": "Plank testinde kronometreye hangi süre yazılır?",
+  "options": ["Isınma dahil toplam süre", "Doğru formda tutulan süre", "İlk yorgunluk hissine kadar", "Dinlenmeler dahil süre"],
+  "answer": 1,
+  "explanation": "Kronometre doğru pozisyon alınınca başlar ve form bozulduğu an durur; kaydedilen, doğru formdaki süredir.",
+  "countdown_s": 4
+ },
+ "scenes": [
+  {
+   "title": "Plank kronometresi quiz",
+   "beats": [
+    {"text": "Plank testinde kronometreye hangi süre yazılır?",
+     "visual": {"type": "image", "text": "Hangi süre?", "images": [
+      {"provider": "pixabay", "id": "2557453", "url": "https://pixabay.com/get/g3fc56cd52142b98bed2ba1a25b5b45ea30047b29ae5d53c99b8cfec53edf21699d9b23cfc519e4ccf2bae698a16fa204346bae9dc0350360cc22dcf07bc03373_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/people-woman-yoga-mat-meditation-2557453/", "checked": "woman in a high plank on a pink mat, straight body line, side view, white background"}]}},
+    {"text": "Dört seçenek, dört saniye.",
+     "visual": {"type": "icons", "icons": [{"icon": "timer", "label": "Dört saniye"}]},
+     "sfx": "tick"},
+    {"text": "Doğru cevap B: doğru formda tutulan süre. Kronometre, dirsekler omuzların altında ve gövde düz bir çizgideyken, yani pozisyon doğru alındığında başlar.",
+     "visual": {"type": "image", "text": "Doğru formda süre", "images": [
+      {"provider": "pixabay", "id": "1291997", "url": "https://pixabay.com/get/g0a90f4bfe4b6f90c3933b8b2912afe05f7412642957e78ceeec985c04f6ba09d4c6b532e432703c2829b70e6ecd6a91067b3dd8fd920773e38e899b8d62cdc1f_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/fitness-training-gym-gray-fitness-1291997/", "checked": "black-and-white photo: a trainer kneels next to a man holding a forearm plank, dumbbells on the floor, white background"}]},
+     "sfx": "reveal"},
+    {"text": "Kalça düştüğünde ya da yükseldiğinde, yani form bozulduğu anda durur. Ondan sonraki saniyeler sayılmaz.",
+     "visual": {"type": "icons", "icons": [{"icon": "check", "label": "Düz çizgi"}, {"icon": "cross", "label": "Form bozuldu, dur"}]}},
+    {"text": "Detaylı anlatım kanalda, plank testi videosunda.",
+     "visual": {"type": "image", "text": "Detaylı anlatım kanalda", "images": [
+      {"provider": "pixabay", "id": "2793016", "url": "https://pixabay.com/get/gc6ff6ad427b7bb8e196d96bd164b73a5922ffbc4b6fca3425871b7e93f2aba0606d2b1603d113bd57dfe9d0209c07b640e1c4f3ae737855e495bc95bb27e53b5_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/plank-abs-sport-fitness-2793016/", "checked": "bald man in a forearm plank on a stone wall outdoors, side view, straight line from head to heels, cloudy sky"}]},
+     "sfx": "pop"}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 7.9, "notes": [
+  "Exactly one correct option: the plank test is timed from correct position until form can no longer be held; total time with warm-up, rests or a subjective 'first fatigue' point are not the score.",
+  "Question written fresh; complements this week's Q043 Short (what the time shows) with a different angle (what time is recorded)."
+ ]}
+}

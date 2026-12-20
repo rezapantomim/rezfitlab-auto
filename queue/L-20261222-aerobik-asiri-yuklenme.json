@@ -1,0 +1,222 @@
+{
+ "id": "L-20261222-aerobik-asiri-yuklenme",
+ "kind": "long",
+ "topic_id": "T27",
+ "publish_at": "2026-12-22T17:00:00Z",
+ "playlist": "exam",
+ "thumb_text": "Kardiyo Neden Durdu?",
+ "thumb_highlight": "Durdu",
+ "thumb_pose": "portrait-gym",
+ "upload": {
+  "title": "Aşırı Yüklenme İlkesi: Kardiyoda İlerleme Nasıl Planlanır? (FITT-VP)",
+  "description": "Aşırı yüklenme ilkesi, kardiyoda haftalardır aynı yerde saymanın en sık sebebini açıklar: vücudun verdiğin işe alıştı. Bu videoda sınavın istediği tanımı, ilerleme ve özgüllük ilkelerini, FITT-VP bileşenlerini ve ACSM'nin üç ilerleme evresini öğreniyorsun. Sonra yürüyüş ve bant örneğiyle süreyi, sıklığı ve şiddeti güvenle nasıl artıracağını ve yanıtını nasıl izleyeceğini görüyorsun. Popüler yüzde on kuralının araştırmada ne sonuç verdiğini de konuşuyoruz.\n\n{CHAPTERS}\n\nKaynaklar:\nACSM — Physical Activity Guidelines / Guidelines for Exercise Testing and Prescription: https://www.acsm.org/education-resources/trending-topics-resources/physical-activity-guidelines\nGarber et al. (2011), ACSM Position Stand — Quantity and quality of exercise: https://pubmed.ncbi.nlm.nih.gov/21694556/\nBuist et al. (2008) — No effect of a graded training program on the number of running-related injuries in novice runners: https://research.rug.nl/en/publications/no-effect-of-a-graded-training-program-on-the-number-of-running-r/\n\n#kardiyo #fitnesseğitmeni #antrenmanbilimi",
+  "tags": ["aşırı yüklenme ilkesi", "aşırı yüklenme", "progresif yüklenme", "kardiyo", "kardiyo programı", "aerobik antrenman", "FITT", "FITT-VP", "ilerleme ilkesi", "özgüllük ilkesi", "yürüyüş programı", "koşu bandı", "yüzde 10 kuralı", "ACSM", "fitness eğitmenliği", "fitness eğitmenliği sınavı", "antrenman bilimi", "EREPS", "progressive overload", "cardio progression"],
+  "hashtags": ["#kardiyo", "#fitnesseğitmeni", "#antrenmanbilimi"],
+  "pinned_comment": "Kardiyonda en son hangi düğmeyi çevirdin: süreyi mi, sıklığı mı, şiddeti mi? Bir de ne kadar zamandır aynı programdasın, yaz bakalım!"
+ },
+ "sources": [
+  {"title": "Garber et al. (2011), ACSM Position Stand — Quantity and quality of exercise for developing and maintaining fitness", "url": "https://pubmed.ncbi.nlm.nih.gov/21694556/"},
+  {"title": "ACSM — Physical Activity Guidelines (FITT, progression)", "url": "https://www.acsm.org/education-resources/trending-topics-resources/physical-activity-guidelines"},
+  {"title": "Buist et al. (2008), Am J Sports Med — No effect of a graded training program on running-related injuries in novice runners", "url": "https://research.rug.nl/en/publications/no-effect-of-a-graded-training-program-on-the-number-of-running-r/"},
+  {"title": "ACSM exercise progression stages (initial, improvement, maintenance) — study summary", "url": "https://open-exam-prep.com/study-guides/acsm-ep/progression-nutrition/exercise-progression"}
+ ],
+ "scenes": [
+  {
+   "title": "Aynı bant, aynı hız, aynı sonuç",
+   "layer": "hook",
+   "beats": [
+    {"text": "Üç aydır haftada birkaç gün aynı bantta, aynı hızda, otuz dakika yürüyorsun. İlk haftalar nefes nefese kalıyordun, şimdi telefonla konuşarak yürüyebiliyorsun. Peki neden artık hiçbir şey değişmiyor?",
+     "visual": {"type": "image", "text": "Aynı bant, aynı hız", "images": [
+      {"provider": "pixabay", "id": "8545861", "url": "https://pixabay.com/get/gc2fbce74468af1e681e15b973d88939309f906c424ae011ad8c13163b1f815162a857c77e57c9cf6c0b150f47740797b966649cbfcbfc276d74c6f81a5a46102_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-treadmill-run-training-gym-8545861/", "checked": "man running on a treadmill in a bright gym, side view, a row of treadmills in front of big windows"}]},
+     "sfx": "impact"},
+    {"text": "Cevap tek bir kelimede saklı: uyum. Vücudun ona verdiğin işe alıştı. O otuz dakika artık onun için yeni bir uyaran değil, sıradan bir gün.",
+     "visual": {"type": "icons", "icons": [{"icon": "rotate", "label": "Vücut alıştı"}, {"icon": "minus", "label": "Uyaran yok"}]}},
+    {"text": "Aslında bu iyi bir haber. Demek ki vücudun ilk yüklemeye cevap vermiş ve güçlenmiş. Sorun şu: aynı yükte kalırsan, ona yeniden cevap vermesi için bir sebep bırakmıyorsun.",
+     "visual": {"type": "image", "text": "İyi haber aslında", "images": [
+      {"provider": "pixabay", "id": "4782722", "url": "https://pixabay.com/get/g78b5420c45146f40ba20aa2c95da919de1fc39b8b970956fd5c026145e3c0e21d77b92e9b90fd8cc442081aa2e93c84c362f9d276d9020d02bc49606aebd12b9_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/running-woman-race-athlete-sport-4782722/", "checked": "legs of a runner in leggings and white trainers running on an asphalt park path, low angle from behind"}]}},
+    {"text": "Bu durumu çözen ilkenin adı aşırı yüklenme ilkesi. Adı biraz korkutucu, ama fikri çok basit: vücudundan, alışık olduğundan biraz daha fazlasını istemek.",
+     "visual": {"type": "title", "text": "Aşırı yüklenme ilkesi", "highlight": "yüklenme", "icon": "up", "images": [
+      {"provider": "pixabay", "id": "1509003", "url": "https://pixabay.com/get/g02b8c16d2d3665eb91edebd55da28b8267742fb5e598aef565f1fcd5ddb76492b8816a65c4712d686890be94f00473d738e5ebf42a941ec10ef7f3b0a253fa52_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/jogging-fitness-exercise-training-1509003/", "checked": "two women jogging away from the camera on a park path between green grass, seen from behind"}]}},
+    {"text": "Bu videoda önce sınavın istediği tanımı, FITT bileşenlerini ve ilerlemenin kurallarını göreceğiz. Sonra kardiyonda yükü adım adım, güvenle nasıl artıracağını ve vücudunun yanıtını nasıl izleyeceğini konuşacağız.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "1842062", "url": "https://pixabay.com/get/ga644288b28fdb7206c48a6bba67b7c928388de366e3dba5e0426dbcb7f1ac7bc80c51f5f1ec1d3ca9d11b17aa373883c2e19c1d05aff93cee0df8d9988e4c5d3_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/heart-rate-time-monitor-exercise-1842062/", "checked": "round smartwatch on a black strap, screen shows a red heart icon and the number 61, dark background", "caption": "Nabzı izle"},
+      {"provider": "pixabay", "id": "1851096", "url": "https://pixabay.com/get/g8dd0f3ae74e24e34e37ccf68fa904661656617cf84b4f4cca5d5b9ec250033c778043db569e1c398d6d500ff1fcf9d5556cca0064d8543ba9dccb421d741871b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/fountain-pen-note-notebook-page-1851096/", "checked": "open spiral notebook with blank lined page and a fountain pen on a dark wooden table", "caption": "Planı yaz"}]},
+     "sfx": "whoosh"}
+   ]
+  },
+  {
+   "title": "Aşırı yüklenme ne demek?",
+   "layer": "exam",
+   "beats": [
+    {"text": "Önce tanım. Aşırı yüklenme, vücuda alışık olduğundan daha büyük bir yük verilmesidir. Vücut bu yeni talebe kendini güçlendirerek yanıt verir. Bu yanıtın adı uyumdur.",
+     "visual": {"type": "icons", "icons": [{"icon": "up", "label": "Daha fazla yük"}, {"icon": "heart", "label": "Uyum"}]},
+     "sfx": "pop"},
+    {"text": "Aerobik antrenmanda uyum ne demek? Düzenli çalışmayla kalbin her atımda daha fazla kan pompalar, kaslarındaki küçük damarlar ve enerji üreten mitokondriler çoğalır. Sonuçta aynı işi daha az zorlanarak yaparsın.",
+     "visual": {"type": "image", "text": "Kalp daha verimli", "images": [
+      {"provider": "pixabay", "id": "3581502", "url": "https://pixabay.com/get/ge5b03dcc2c661fba513d87da6b27539df5d70759e53bbbfb99d581506394fd42f576fa0e759d0eb92431b4ddbcb0f1c972b36e56836f87c8ad3c99c40dfdaea6_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/black-and-white-human-chest-man-3581502/", "checked": "black-and-white close-up of a man's chest and shoulders in a tank top, sweat running down, face out of frame"}]}},
+    {"text": "Buradaki aşırı kelimesi seni yanıltmasın. Kastedilen, kendini tüketmek değil. Yük, alıştığın seviyenin sadece biraz üstünde olmalı. Çok azsa uyum durur, çok fazlaysa toparlanamazsın.",
+     "visual": {"type": "image", "text": "Aşırı, tükenmek değil", "images": [
+      {"provider": "pixabay", "id": "7445555", "url": "https://pixabay.com/get/gd555095e1192bf2d20f91fb3194d1faba1aa343957cae4ed5fea0fbbcc20ad63b252b62ac2e9d1dbc53e7e0677372365b753041150be72ca868d69b60dbdb991_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/ab-workout-core-workout-fitness-7445555/", "checked": "woman in black workout clothes lying on her back on a gym floor, exhausted, hands on her chest"}]}},
+    {"text": "Sınavlarda bu ilke genellikle iki kardeşiyle birlikte sorulur. Birincisi ilerleme ilkesi: yükü zaman içinde kademeli olarak artırmak. İkincisi özgüllük ilkesi: vücut, neyi çalıştırırsan ona uyum sağlar.",
+     "visual": {"type": "icons", "icons": [{"icon": "chart", "label": "İlerleme"}, {"icon": "target", "label": "Özgüllük"}]}},
+    {"text": "Yani koşu dayanıklılığını artırmak istiyorsan, yükü koşuda ya da koşuya benzeyen bir harekette vermelisin. Bisiklet de kalbini çalıştırır, ama kazanım koşuya birebir aktarılmaz.",
+     "visual": {"type": "split", "left": "Bisiklet", "right": "Koşu", "verdict": "right", "images": [
+      {"provider": "pixabay", "id": "3338256", "url": "https://pixabay.com/get/gb475ddcb82ed2fc880aadb7f716893e4ffd44f4741a5691be0b02f58d7e1802e5aa23fa01b4d402df975657cf174b1b188193f3c2de36e2d3950e01294af5cb7_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/people-adult-music-portrait-woman-3338256/", "checked": "black-and-white photo of a woman pedalling a stationary bike in a gym, hands on the handlebars"},
+      {"provider": "pixabay", "id": "4782722", "url": "https://pixabay.com/get/g78b5420c45146f40ba20aa2c95da919de1fc39b8b970956fd5c026145e3c0e21d77b92e9b90fd8cc442081aa2e93c84c362f9d276d9020d02bc49606aebd12b9_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/running-woman-race-athlete-sport-4782722/", "checked": "legs of a runner in leggings and white trainers running on an asphalt park path, low angle from behind"}]}},
+    {"text": "Bir de tersini bil. Antrenmanı bırakırsan kazanımlar zamanla geri gider. Buna geri dönüşüm ilkesi, diğer adıyla reversibilite denir. Yani aşırı yükleme bir kez yapılıp bırakılan bir şey değildir.",
+     "visual": {"type": "keyword", "text": "Geri dönüşüm ilkesi", "highlight": "Geri", "icon": "down", "images": [
+      {"provider": "pixabay", "id": "8592037", "url": "https://pixabay.com/get/g0c85f50c24bea653d71389f769249e6aab73a6455763a35dcc193914bd0ce2c2e7edae8a1c6fb9bfe61819f2058f02a0c18843e58e35205f2d1b39b4068656d9_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/asian-woman-gym-fitness-workout-8592037/", "checked": "woman sitting on the edge of a treadmill resting, hand on her head, row of treadmills behind her"}]}}
+   ]
+  },
+  {
+   "title": "FITT-VP: yükün ayar düğmeleri",
+   "layer": "exam",
+   "beats": [
+    {"text": "Peki aerobik antrenmanda yükü nasıl artırırsın? Sınavın cevabı FITT kısaltmasıdır. Bunu dört harf, dört ayar düğmesi gibi düşün.",
+     "visual": {"type": "title", "text": "FITT ilkesi", "highlight": "FITT", "icon": "target", "images": [
+      {"provider": "pixabay", "id": "5022285", "url": "https://pixabay.com/get/gc1b3983d8351ffc862cfd2c1f06d5a0d3f283d2c64f1f81bc44e4fc311a8142bcaf471ef989252b3bee69ad19556f6a8caaa116723c938f7162bfc9bd2001fc1_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-fitness-exercise-workout-fit-5022285/", "checked": "bright empty cardio room with stationary bikes, a rowing machine and a bench in front of large windows"}]}},
+    {"text": "F, frekans: haftada kaç gün çalıştığın. I, şiddet: ne kadar zorlandığın. İlk T, süre: bir seansın kaç dakika sürdüğü. Son T de tür: yürüyüş mü, bisiklet mi, yüzme mi.",
+     "visual": {"type": "icons", "icons": [{"icon": "calendar", "label": "Frekans"}, {"icon": "pulse", "label": "Şiddet"}, {"icon": "clock", "label": "Süre"}, {"icon": "run", "label": "Tür"}]}},
+    {"text": "Amerikan Spor Hekimliği Koleji, yani ACSM, bu listeye iki harf daha ekler: hacim ve ilerleme. Hacim, sıklık, şiddet ve sürenin birlikte oluşturduğu toplam iştir. Kısaltma bu yüzden FITT-VP olarak geçer.",
+     "visual": {"type": "keyword", "text": "FITT-VP", "highlight": "VP", "icon": "plus", "images": [
+      {"provider": "pixabay", "id": "1851096", "url": "https://pixabay.com/get/g8dd0f3ae74e24e34e37ccf68fa904661656617cf84b4f4cca5d5b9ec250033c778043db569e1c398d6d500ff1fcf9d5556cca0064d8543ba9dccb421d741871b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/fountain-pen-note-notebook-page-1851096/", "checked": "open spiral notebook with blank lined page and a fountain pen on a dark wooden table"}]}},
+    {"text": "Hacmi bir örnekle düşün. Haftada üç gün otuz dakika, haftada doksan dakika eder. Haftada beş gün otuz dakika ise yüz elli dakikadır; bu, yetişkinler için önerilen haftalık orta şiddetli aktivitenin alt sınırıdır.",
+     "visual": {"type": "diagram", "name": "bar", "text": "Haftalık dakika", "params": {"unit": "dk", "items": [{"label": "3 gün × 30", "value": 90}, {"label": "5 gün × 30", "value": 150}]}}},
+    {"text": "Aşırı yükleme, bu düğmelerden en az birini biraz çevirmektir. Haftaya bir gün eklersin, ya da seansı uzatırsın, ya da tempoyu artırırsın. Hepsini aynı anda çevirmek ise en sık yapılan hatadır.",
+     "visual": {"type": "icons", "icons": [{"icon": "plus", "label": "Gün ekle"}, {"icon": "clock", "label": "Süreyi uzat"}, {"icon": "up", "label": "Tempoyu artır"}]}},
+    {"text": "Şiddeti ölçmek için sınavda üç araç sorulur: kalp atım hızı, algılanan efor yani RPE ve konuşma testi. Konuşma testinde orta şiddette konuşabilirsin, ama şarkı söyleyemezsin.",
+     "visual": {"type": "image", "text": "Nabız, RPE, konuşma", "images": [
+      {"provider": "pixabay", "id": "1842062", "url": "https://pixabay.com/get/ga644288b28fdb7206c48a6bba67b7c928388de366e3dba5e0426dbcb7f1ac7bc80c51f5f1ec1d3ca9d11b17aa373883c2e19c1d05aff93cee0df8d9988e4c5d3_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/heart-rate-time-monitor-exercise-1842062/", "checked": "round smartwatch on a black strap, screen shows a red heart icon and the number 61, dark background"}]}},
+    {"text": "ACSM'nin genel rehberine göre orta şiddet, kalp atım hızı rezervinin yaklaşık yüzde 40 ile 59'u arasıdır. Yüksek şiddet ise yüzde 60 ile 89 arasıdır.",
+     "visual": {"type": "diagram", "name": "hr_zones", "text": "HRR'ye göre şiddet", "params": {"zones": [{"label": "Hafif", "from": 30, "to": 40}, {"label": "Orta", "from": 40, "to": 60}, {"label": "Yüksek", "from": 60, "to": 90}]}}},
+    {"text": "Bu aralıkların hesabını kanaldaki nabız bölgeleri videosunda adım adım anlattık. Burada bilmen gereken şu: şiddet, yükü artırmanın en güçlü ama aynı zamanda en riskli düğmesidir.",
+     "visual": {"type": "icons", "icons": [{"icon": "bolt", "label": "En güçlü"}, {"icon": "warning", "label": "En riskli"}]}}
+   ]
+  },
+  {
+   "title": "İlerlemenin üç evresi",
+   "layer": "exam",
+   "beats": [
+    {"text": "ACSM, aerobik bir programda ilerlemeyi üç evreye ayırır. Bu ayrım, sınavda tablo sorusu olarak sık karşına çıkar.",
+     "visual": {"type": "diagram", "name": "timeline", "text": "İlerlemenin üç evresi", "params": {"points": [{"t": "Başlangıç", "label": "ilk haftalar"}, {"t": "Gelişim", "label": "altı aya kadar"}, {"t": "Sürdürme", "label": "sonrası"}]}},
+     "sfx": "reveal"},
+    {"text": "Birinci evre başlangıç evresidir, kabaca ilk dört ile altı hafta. Amaç vücudu alıştırmaktır. Şiddet düşük ya da orta tutulur, önce süre ve sıklık yavaşça artırılır. Hiç egzersiz yapmayan biri için bu, on dakikalık yürüyüşlerle başlamak bile olabilir.",
+     "visual": {"type": "image", "text": "Başlangıç: alış", "images": [
+      {"provider": "pixabay", "id": "1868652", "url": "https://pixabay.com/get/gb651c4f5774fb78d8e40471c99f5227dc3d0cef7b9df7b2072c1d64c587184583c633d9dadf4e8295857746dbec3c4c991d93c5d32583a58e5fb3e01a8815513_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/walking-fitness-girl-dawn-fall-1868652/", "checked": "woman in a red top walking away on a tree-lined country road at sunrise, seen from behind"}]}},
+    {"text": "İkinci evre gelişim evresidir. Dördüncü ile altıncı hafta arasında başlar ve yaklaşık altıncı aya kadar sürer. İlerlemenin en hızlı olduğu dönemdir; süre, sıklık ve şiddet daha düzenli artırılır.",
+     "visual": {"type": "icons", "icons": [{"icon": "chart", "label": "Gelişim evresi"}, {"icon": "up", "label": "Hızlı ilerleme"}]}},
+    {"text": "Üçüncü evre sürdürme evresidir, yaklaşık altı aydan sonrası. Hedefine ulaştıysan amaç artık kazandığını korumaktır. Yük sürekli artmaz, düzenli olarak tekrarlanır.",
+     "visual": {"type": "image", "text": "Sürdürme: koru", "images": [
+      {"provider": "pixabay", "id": "4670347", "url": "https://pixabay.com/get/g864dbd3a3754c39c7fb6da6ac0f61f87755b373c9c073ec857080d62b533b6f2bb7b8b208148d168f23d7573c2c47fcff0c5013d45f42c0117f915914d032bc2_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/senior-walk-pension-park-4670347/", "checked": "two older men nordic walking with poles along a harbour promenade, side view"}]}},
+    {"text": "Sınav tuzağı şu: soru, yeni başlayan biri için önce şiddeti artırmayı önerebilir. Doğru cevap neredeyse her zaman önce süreyi ve sıklığı artırmak, şiddeti en sona bırakmaktır.",
+     "visual": {"type": "icons", "icons": [{"icon": "clock", "label": "Önce süre"}, {"icon": "calendar", "label": "Sonra sıklık"}, {"icon": "pulse", "label": "En son şiddet"}]},
+     "sfx": "tick"},
+    {"text": "Peki ne kadar artırmalı? ACSM'nin genel mesajı net: artışlar küçük ve kademeli olmalı, kişinin verdiği yanıta göre ayarlanmalı. Tek bir sihirli sayı yok.",
+     "visual": {"type": "image", "text": "Küçük ve kademeli", "images": [
+      {"provider": "pixabay", "id": "660670", "url": "https://pixabay.com/get/g04bc7d81b5cb32689690001abb64d600934099caee2bd9de1ff60693f5af81098a65e45507b0dd7049f3226c556727c017671b73f886635c8b0240c2d2d09fa1_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/calendar-date-time-month-week-660670/", "checked": "close-up of a white wall calendar page with large black day numbers"}]}},
+    {"text": "Salonlarda bunun popüler bir versiyonu dolaşır: yüzde on kuralı. Haftalık toplam süreyi ya da mesafeyi her hafta en fazla yüzde on artır. Kulağa çok bilimsel geliyor, değil mi?",
+     "visual": {"type": "stat", "value": "%10", "label": "Kuralı", "images": [
+      {"provider": "pixabay", "id": "2583159", "url": "https://pixabay.com/get/g16679edbb4d62a53381f9836dadbe19268a7cc8f93a447fe2f25043dcb8833b5851047870db7d8f5a0649e6fa1a828473aaf10ddc0dc1d62f515a332afdaafa3_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/people-woman-jogging-run-exercise-2583159/", "checked": "woman jogging in a park at sunset, backlit silhouette with sun flare"}]}},
+    {"text": "Hollanda'da beş yüzden fazla yeni koşucuyla yapılan bir çalışmada, yüzde on kuralına göre hazırlanan on üç haftalık program, standart sekiz haftalık programdan daha az sakatlık getirmedi. İki grupta da oran yaklaşık yüzde yirmiydi.",
+     "visual": {"type": "diagram", "name": "bar", "text": "Sakatlık oranı", "params": {"unit": "%", "items": [{"label": "Yüzde 10 kuralı", "value": 20.8}, {"label": "Standart program", "value": 20.3}]}}},
+    {"text": "Yani yüzde on kötü bir başlangıç noktası değil, ama kanıtlanmış bir sınır da değil. Asıl önemli olan, vücudunun verdiği yanıtı izleyerek ilerlemek.",
+     "visual": {"type": "icons", "icons": [{"icon": "check", "label": "Başlangıç noktası"}, {"icon": "eye", "label": "Yanıtı izle"}]}},
+    {"text": "Çünkü sakatlık riskini tek bir sayı belirlemez. Uyku, zemin, ayakkabı, eski sakatlıklar ve kişinin toparlanma hızı da işin içindedir.",
+     "visual": {"type": "image", "text": "Tek sayı yetmez", "images": [
+      {"provider": "pixabay", "id": "2343558", "url": "https://pixabay.com/get/gc7c482ac21ee1e737ab46d5019a96b29cb9cd19b42fe34aeba1f4c346e4613682585a43438058eaaf4fb23e5e40b91036a2d8f45c9638580215e0cb0933adf4d_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/jogging-run-sport-jog-sporty-race-2343558/", "checked": "muscular legs of a runner in black shorts running on an empty asphalt road toward the camera, dramatic sky"}]}}
+   ]
+  },
+  {
+   "title": "Kardiyoda ilerleme planı",
+   "layer": "gym",
+   "beats": [
+    {"text": "Şimdi salona geçelim. Diyelim ki haftada üç gün, yirmi dakika tempolu yürüyorsun ve artık zorlanmıyorsun. Bir sonraki adım ne olmalı?",
+     "visual": {"type": "image", "text": "3 gün, 20 dakika", "images": [
+      {"provider": "pixabay", "id": "5030857", "url": "https://pixabay.com/get/g931ed1d5a7aa12a03f3471bc9a90ec5cc24c0bb17c1475b61d0efcbdff647734e36ac62a08050e3a1108b6121a3ce607a53aea27d3c2456e23b8587704b16b49_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/workout-gym-treadmill-fitness-5030857/", "checked": "empty bright gym with two treadmills and an exercise bike in front of large windows, punching bag on the left"}]},
+     "sfx": "whoosh"},
+    {"text": "Birinci adım: süreyi uzat. Seansı birkaç dakika artır, mesela yirmiden yirmi beş dakikaya. Bir iki hafta bu yeni süreye alış, sonra yeniden artır.",
+     "visual": {"type": "icons", "icons": [{"icon": "clock", "label": "20 → 25 dakika"}, {"icon": "calendar", "label": "Bir iki hafta"}]}},
+    {"text": "İkinci adım: sıklığı artır. Haftada üç günden dört güne çık. Ama dinlenme günlerini tamamen kaybetme; toparlanma da antrenmanın bir parçası.",
+     "visual": {"type": "image", "text": "Üç günden dörde", "images": [
+      {"provider": "pixabay", "id": "660670", "url": "https://pixabay.com/get/g04bc7d81b5cb32689690001abb64d600934099caee2bd9de1ff60693f5af81098a65e45507b0dd7049f3226c556727c017671b73f886635c8b0240c2d2d09fa1_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/calendar-date-time-month-week-660670/", "checked": "close-up of a white wall calendar page with large black day numbers"}]}},
+    {"text": "Üçüncü adım, ancak süre ve sıklık oturduktan sonra gelir: şiddet. Bantta eğimi biraz yükselt ya da tempoyu hafifçe artır. Her seferinde tek bir değişken. Aynı hafta hem süreyi hem eğimi artırırsan, yorulduğunda hangisinin fazla geldiğini bilemezsin.",
+     "visual": {"type": "image", "text": "Eğim ya da tempo", "images": [
+      {"provider": "pixabay", "id": "8545861", "url": "https://pixabay.com/get/gc2fbce74468af1e681e15b973d88939309f906c424ae011ad8c13163b1f815162a857c77e57c9cf6c0b150f47740797b966649cbfcbfc276d74c6f81a5a46102_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-treadmill-run-training-gym-8545861/", "checked": "man running on a treadmill in a bright gym, side view, a row of treadmills in front of big windows"}]}},
+    {"text": "Şiddeti artırmanın kontrollü bir yolu da aralıklı çalışmaktır. Mesela dört dakika normal tempo, bir dakika daha hızlı tempo. Bu döngüyü seans boyunca birkaç kez tekrarlarsın.",
+     "visual": {"type": "diagram", "name": "timeline", "text": "Aralıklı yürüyüş", "params": {"points": [{"t": "4 dakika", "label": "normal tempo"}, {"t": "1 dakika", "label": "hızlı tempo"}, {"t": "Tekrar", "label": "döngü"}]}}},
+    {"text": "Türü değiştirmek de yükü değiştirir. Yürüyüşten hafif koşuya ya da düz zeminden yokuşa geçmek, vücut için yeni bir uyarandır. Yeni bir türe geçtiğinde süreyi kısa tutarak başla.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "2635038", "url": "https://pixabay.com/get/g788d6a7c6b3440018d4778130c61356a47ffb7536f356b1ee76f363a358f5b40de0e2480295aa0a60bb643d336491fba6d5fa30bc6e460a226d74a9f391fbae8_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/legs-shoes-walking-walk-path-2635038/", "checked": "legs in jeans and red trainers walking on a paved promenade at golden sunset", "caption": "Yürüyüş"},
+      {"provider": "pixabay", "id": "2343558", "url": "https://pixabay.com/get/gc7c482ac21ee1e737ab46d5019a96b29cb9cd19b42fe34aeba1f4c346e4613682585a43438058eaaf4fb23e5e40b91036a2d8f45c9638580215e0cb0933adf4d_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/jogging-run-sport-jog-sporty-race-2343558/", "checked": "muscular legs of a runner in black shorts running on an empty asphalt road toward the camera, dramatic sky", "caption": "Hafif koşu"}]}},
+    {"text": "Eklemlerinde şikâyet varsa bisiklet ya da yüzme gibi darbesiz türler iyi bir seçenektir. Ağrın, kalp ya da tansiyon sorunun varsa, programını değiştirmeden önce bir sağlık uzmanına danış.",
+     "visual": {"type": "split", "left": "Bisiklet", "right": "Yüzme", "verdict": "both", "images": [
+      {"provider": "pixabay", "id": "6486193", "url": "https://pixabay.com/get/g331770c867157a7905a259a8e2aa1d546145df8791adb66fcf5fda4c5353ab763ef37a51dac3b33d4f22ffdfbdaefb72598d009c104492d69b09c0adf134b632_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/exercise-bicycle-workout-gym-6486193/", "checked": "man with green hair sitting on an air bike in a bright industrial gym, side view, no logos readable"},
+      {"provider": "pixabay", "id": "462874", "url": "https://pixabay.com/get/g328cf1fd523b82b903efb296ba33086f17b247d504adde37c001d64a0abfe0614bdb7058b64ce0d21a8d300412ce24fa8f3b7e70d1325d2c5390121f12b07a4f_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-swimmer-pool-swimming-pool-462874/", "checked": "bald man with swimming goggles swimming toward the camera in a bright blue pool"}]}},
+    {"text": "Bir püf noktası daha: her şeyi not al. Süreyi, mesafeyi, ortalama nabzını ve hissettiğin eforu yaz. Ölçmediğin bir şeyi planlı olarak artıramazsın.",
+     "visual": {"type": "image", "text": "Her şeyi yaz", "images": [
+      {"provider": "pixabay", "id": "1851096", "url": "https://pixabay.com/get/g8dd0f3ae74e24e34e37ccf68fa904661656617cf84b4f4cca5d5b9ec250033c778043db569e1c398d6d500ff1fcf9d5556cca0064d8543ba9dccb421d741871b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/fountain-pen-note-notebook-page-1851096/", "checked": "open spiral notebook with blank lined page and a fountain pen on a dark wooden table"}]}},
+    {"text": "Somut bir örnek verelim. İlk iki hafta üç gün yirmi beş dakika. Sonraki iki hafta dört gün yirmi beş dakika. Sonra dört gün otuz dakika. En son da her seansa birkaç hızlı dakika eklersin. Bu bir reçete değil, mantığı gösteren bir örnek.",
+     "visual": {"type": "diagram", "name": "timeline", "text": "Örnek sekiz hafta", "params": {"points": [{"t": "1-2. hafta", "label": "3 gün, 25 dk"}, {"t": "3-4. hafta", "label": "4 gün, 25 dk"}, {"t": "5-6. hafta", "label": "4 gün, 30 dk"}, {"t": "7-8. hafta", "label": "hızlı dakikalar"}]}}}
+   ]
+  },
+  {
+   "title": "Yanıtı ve toparlanmayı izle",
+   "layer": "gym",
+   "beats": [
+    {"text": "Yükü artırdın. Peki doğru mu yaptın? Bunu anlamak için vücudunun sinyallerini okuman gerekir. İşte salonda kullanabileceğin üç basit gösterge.",
+     "visual": {"type": "icons", "icons": [{"icon": "heart", "label": "Nabız"}, {"icon": "pulse", "label": "Efor"}, {"icon": "sleep", "label": "Toparlanma"}]}},
+    {"text": "Birincisi: aynı iş, daha düşük nabız. Haftalar içinde aynı hızda yürürken nabzın düşüyorsa, kalbin bu yüke uyum sağlıyor demektir. Bu da bir sonraki adımın zamanının geldiğini gösterir.",
+     "visual": {"type": "image", "text": "Aynı iş, düşük nabız", "images": [
+      {"provider": "pixabay", "id": "4603921", "url": "https://pixabay.com/get/gb62fa094babe30402884f31931b97862f04b9bc49765fc153eac9fb316564365d227efe512bbb76e8e1da2128f87c965f4b75586f2951c4c9ef0d8eb8fac7bf0_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/hour-clock-time-smart-watch-4603921/", "checked": "black sports smartwatch on a man's wrist showing 09:43 and small activity data, grey background"}]}},
+    {"text": "İkincisi: algılanan efor. Aynı seans eskiden sıfırdan ona bir ölçekte yedi gibi geliyordu, şimdi beş gibi geliyorsa ilerliyorsun.",
+     "visual": {"type": "diagram", "name": "rpe_scale", "text": "Aynı seans, düşük efor", "params": {}}},
+    {"text": "Konuşma testini de kullan. Tempoyu artırdığında hâlâ kısa cümlelerle konuşabiliyorsan orta şiddettesin. Ağzından sadece tek tük kelime çıkıyorsa, yüksek şiddete geçmişsin demektir.",
+     "visual": {"type": "image", "text": "Konuşabiliyor musun?", "images": [
+      {"provider": "pixabay", "id": "4670347", "url": "https://pixabay.com/get/g864dbd3a3754c39c7fb6da6ac0f61f87755b373c9c073ec857080d62b533b6f2bb7b8b208148d168f23d7573c2c47fcff0c5013d45f42c0117f915914d032bc2_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/senior-walk-pension-park-4670347/", "checked": "two older men nordic walking with poles along a harbour promenade, side view"}]}},
+    {"text": "Üçüncüsü: toparlanma. Ertesi gün aşırı yorgunsan, uykun bozulduysa ya da performansın birkaç seanstır düşüyorsa, yük fazla gelmiş olabilir.",
+     "visual": {"type": "image", "text": "Yorgunluk sinyali", "images": [
+      {"provider": "pixabay", "id": "7445555", "url": "https://pixabay.com/get/gd555095e1192bf2d20f91fb3194d1faba1aa343957cae4ed5fea0fbbcc20ad63b252b62ac2e9d1dbc53e7e0677372365b753041150be72ca868d69b60dbdb991_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/ab-workout-core-workout-fitness-7445555/", "checked": "woman in black workout clothes lying on her back on a gym floor, exhausted, hands on her chest"}]}},
+    {"text": "Bu durumda yükü bir önceki seviyeye indir ve bir iki hafta orada kal. Geri adım atmak başarısızlık değil, akıllı programlamanın bir parçasıdır.",
+     "visual": {"type": "icons", "icons": [{"icon": "down", "label": "Bir adım geri"}, {"icon": "check", "label": "Sonra yeniden"}]}},
+    {"text": "Unutma, uyum antrenman sırasında değil, dinlenirken gerçekleşir. İyi uyku ve yeterli sıvı, ilerleme planının görünmeyen parçalarıdır.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "10208209", "url": "https://pixabay.com/get/gd8ad97fc2476463ed568df00fbd7c7a5e5cae39df3f66dd4656daa4b0c4f4560659f42bcedb2cf71e349ab6244067e1d8d245f1241c85303c053e701bd5a802f_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/sportswoman-sports-stadium-woman-10208209/", "checked": "smiling woman in a blue tank top drinking from a water bottle outdoors, trees blurred behind", "caption": "Sıvı"},
+      {"provider": "pixabay", "id": "8592037", "url": "https://pixabay.com/get/g0c85f50c24bea653d71389f769249e6aab73a6455763a35dcc193914bd0ce2c2e7edae8a1c6fb9bfe61819f2058f02a0c18843e58e35205f2d1b39b4068656d9_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/asian-woman-gym-fitness-workout-8592037/", "checked": "woman sitting on the edge of a treadmill resting, hand on her head, row of treadmills behind her", "caption": "Dinlenme"}]}}
+   ]
+  },
+  {
+   "title": "Sınavda hatırla / Salonda uygula",
+   "layer": "summary",
+   "beats": [
+    {"text": "Toparlayalım. Sınavda hatırla: aşırı yüklenme, alışık olunandan fazla yük vermektir ve FITT-VP bileşenleriyle uygulanır. İlerleme kademeli olmalıdır ve ACSM üç evre tanımlar: başlangıç, gelişim ve sürdürme.",
+     "visual": {"type": "image", "text": "Sınavda hatırla", "images": [
+      {"provider": "pixabay", "id": "1509003", "url": "https://pixabay.com/get/g02b8c16d2d3665eb91edebd55da28b8267742fb5e598aef565f1fcd5ddb76492b8816a65c4712d686890be94f00473d738e5ebf42a941ec10ef7f3b0a253fa52_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/jogging-fitness-exercise-training-1509003/", "checked": "two women jogging away from the camera on a park path between green grass, seen from behind"}]},
+     "sfx": "reveal"},
+    {"text": "Tuzak cevabı da unutma: yeni başlayan birinde önce süre ve sıklık artar, şiddet en sona kalır. Yüzde on kuralı ise yararlı bir başlangıç, ama kanıtlanmış bir sınır değil.",
+     "visual": {"type": "icons", "icons": [{"icon": "clock", "label": "Önce süre"}, {"icon": "warning", "label": "%10 sınır değil"}]}},
+    {"text": "Salonda uygula: her seferinde tek bir düğmeyi çevir, nabzını ve eforunu not et, yorgunluk birikirse bir adım geri at. Sürdürme evresine geldiğinde de bırakma; kazandığını korumak için düzenli devam et.",
+     "visual": {"type": "image", "text": "Salonda uygula", "images": [
+      {"provider": "pixabay", "id": "4603921", "url": "https://pixabay.com/get/gb62fa094babe30402884f31931b97862f04b9bc49765fc153eac9fb316564365d227efe512bbb76e8e1da2128f87c965f4b75586f2951c4c9ef0d8eb8fac7bf0_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/hour-clock-time-smart-watch-4603921/", "checked": "black sports smartwatch on a man's wrist showing 09:43 and small activity data, grey background"}]}}
+   ]
+  },
+  {
+   "title": "Sıra sende",
+   "layer": "cta",
+   "beats": [
+    {"text": "Şimdi sen söyle: kardiyonda en son hangi düğmeyi çevirdin, süreyi mi, sıklığı mı, şiddeti mi? Yorumlara yaz.",
+     "visual": {"type": "image", "text": "Hangi düğme?", "images": [
+      {"provider": "pixabay", "id": "2583159", "url": "https://pixabay.com/get/g16679edbb4d62a53381f9836dadbe19268a7cc8f93a447fe2f25043dcb8833b5851047870db7d8f5a0649e6fa1a828473aaf10ddc0dc1d62f515a332afdaafa3_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/people-woman-jogging-run-exercise-2583159/", "checked": "woman jogging in a park at sunset, backlit silhouette with sun flare"}]},
+     "sfx": "pop"},
+    {"text": "Sınava hazırlanıyorsan, fitness eğitmenliği oynatma listemizdeki diğer videolara da göz at. Bir sonraki videoda tek bir seansta vücudunda neler olduğunu ve kalıcı uyumun neden haftalar sürdüğünü konuşacağız.",
+     "visual": {"type": "image", "text": "Oynatma listesi", "images": [
+      {"provider": "pixabay", "id": "2635038", "url": "https://pixabay.com/get/g788d6a7c6b3440018d4778130c61356a47ffb7536f356b1ee76f363a358f5b40de0e2480295aa0a60bb643d336491fba6d5fa30bc6e460a226d74a9f391fbae8_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/legs-shoes-walking-walk-path-2635038/", "checked": "legs in jeans and red trainers walking on a paved promenade at golden sunset"}]}}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.3, "notes": [
+  "Facts re-checked: ACSM intensity bands 40-59 % HRR moderate / 60-89 % vigorous (Garber 2011); 150 min/week moderate activity as the adult minimum; ACSM progression stages initial (~1-6 wk), improvement (~4-6 wk to ~6 mo), maintenance (>6 mo); Buist 2008 GRONORUN: 532 novice runners, 13-wk 10 %-rule programme vs 8-wk standard, injuries 20.8 % vs 20.3 %.",
+  "Fixed in review: no unsourced weekly percentage attributed to ACSM (now 'small and gradual, adjusted to the response'); the 8-week plan is explicitly labelled an example, not a prescription; health line for pain, heart or blood-pressure problems -> sağlık uzmanı.",
+  "Two layers clear: definition + overload/progression/specificity/reversibility + FITT-VP + three stages + exam trap (duration before intensity); gym layer gives one-variable-at-a-time progression, interval walking, monitoring by HR, RPE, talk test and recovery.",
+  "Visuals: no text-only beats, photos of walking/treadmill/bike/swim fit their sentences, diagrams for HRR bands, stages, injury bar and sample plan."
+ ]}
+}

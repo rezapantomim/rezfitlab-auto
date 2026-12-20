@@ -1,0 +1,53 @@
+{
+ "id": "S-20261226-akut-yanit-quiz",
+ "kind": "short",
+ "short_type": "quiz",
+ "topic_id": "Q040",
+ "related_long_topic": "T19",
+ "publish_at": "2026-12-26T15:00:00Z",
+ "playlist": "quiz",
+ "upload": {
+  "title": "Tek bir koşu seansında hangisi akut bir yanıttır?",
+  "description": "Akut yanıt mı, kronik uyum mu? Fitness eğitmenliği sınavında en sık karıştırılan ayrımlardan biri. Cevap ve açıklaması bu Short'ta. Tek seanstan haftalara kadar tüm hikâye uzun videoda: {LONG_URL}",
+  "tags": ["akut yanıt", "kronik uyum", "egzersiz fizyolojisi", "nabız", "dinlenme nabzı", "VO2max", "fitness quiz", "fitness eğitmenliği", "fitness eğitmenliği sınavı", "EREPS"],
+  "hashtags": ["#fitnessquiz", "#fitnesseğitmeni", "#shorts"],
+  "pinned_comment": "Süre bitmeden doğru cevabı bulabildin mi? Bir tane de sen akut yanıt örneği yaz!"
+ },
+ "sources": [
+  {"title": "StatPearls (NCBI Bookshelf) — Cardiovascular responses and adaptations to aerobic exercise", "url": "https://www.ncbi.nlm.nih.gov/books/NBK572066/"}
+ ],
+ "quiz": {
+  "question": "Tek bir koşu seansında hangisi akut bir yanıttır?",
+  "options": ["Dinlenme nabzının düşmesi", "Koşarken nabzın yükselmesi", "VO2max'ın artması", "Kalbin büyümesi"],
+  "answer": 1,
+  "explanation": "Akut yanıt tek seansa bağlı ve geçicidir; koşarken nabzın yükselmesi budur. Diğerleri haftalar içinde oluşan kronik uyumlardır.",
+  "countdown_s": 4
+ },
+ "scenes": [
+  {
+   "title": "Akut yanıt quiz",
+   "beats": [
+    {"text": "Tek bir koşu seansında hangisi akut bir yanıttır?",
+     "visual": {"type": "image", "text": "Akut olan hangisi?", "images": [
+      {"provider": "pixabay", "id": "8545861", "url": "https://pixabay.com/get/gc2fbce74468af1e681e15b973d88939309f906c424ae011ad8c13163b1f815162a857c77e57c9cf6c0b150f47740797b966649cbfcbfc276d74c6f81a5a46102_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-treadmill-run-training-gym-8545861/", "checked": "man running on a treadmill in a bright gym, side view, a row of treadmills in front of big windows"}]}},
+    {"text": "Seçenekleri oku, süren başladı.",
+     "visual": {"type": "icons", "icons": [{"icon": "timer", "label": "Süre başladı"}]},
+     "sfx": "tick"},
+    {"text": "Doğru cevap B: koşarken nabzın yükselmesi. Akut yanıt tek seansa bağlı ve geçicidir; seans bitince nabız geri döner.",
+     "visual": {"type": "image", "text": "Anlık ve geçici", "images": [
+      {"provider": "pixabay", "id": "1842062", "url": "https://pixabay.com/get/ga644288b28fdb7206c48a6bba67b7c928388de366e3dba5e0426dbcb7f1ac7bc80c51f5f1ec1d3ca9d11b17aa373883c2e19c1d05aff93cee0df8d9988e4c5d3_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/heart-rate-time-monitor-exercise-1842062/", "checked": "round smartwatch on a black strap, screen shows a red heart icon and the number 61, dark background"}]},
+     "sfx": "reveal"},
+    {"text": "Dinlenme nabzının düşmesi, VO2max'ın artması ve kalbin büyümesi ise haftalar içinde oluşan kronik uyumlardır.",
+     "visual": {"type": "icons", "icons": [{"icon": "calendar", "label": "Haftalar"}, {"icon": "heart", "label": "Kronik uyum"}]}},
+    {"text": "Detaylı anlatım kanalda, akut yanıt ve kronik uyum videosunda.",
+     "visual": {"type": "image", "text": "Detaylı anlatım kanalda", "images": [
+      {"provider": "pixabay", "id": "660670", "url": "https://pixabay.com/get/g04bc7d81b5cb32689690001abb64d600934099caee2bd9de1ff60693f5af81098a65e45507b0dd7049f3226c556727c017671b73f886635c8b0240c2d2d09fa1_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/calendar-date-time-month-week-660670/", "checked": "close-up of a white wall calendar page with large black day numbers"}]},
+     "sfx": "pop"}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.2, "notes": [
+  "Exactly one correct option: HR rise during the run is an acute, transient response; lower resting HR, higher VO2max and cardiac enlargement (left-ventricular) are chronic adaptations (StatPearls).",
+  "Question written fresh from the concept, not from the corrupted AHA wording; points to the T19 long video published the same evening."
+ ]}
+}

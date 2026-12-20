@@ -1,0 +1,44 @@
+{
+ "id": "S-20261225-tukenis-set",
+ "kind": "short",
+ "short_type": "gym",
+ "topic_id": "G-failure",
+ "publish_at": "2026-12-25T15:00:00Z",
+ "playlist": "gym",
+ "upload": {
+  "title": "Her seti tükenişe kadar götürmek şart mı?",
+  "description": "Kas gelişimi için her seti tükenişe kadar götürmen gerekir mi? On beş çalışmayı birleştiren bir analiz, tükeniş ile tükeniş öncesi bitirilen setler arasında kuvvet ve kas gelişiminde anlamlı fark bulmadı. Setleri nerede bitirmen gerektiği, 30 saniyede.",
+  "tags": ["tükeniş", "tükenişe kadar set", "failure", "RIR", "kas gelişimi", "hipertrofi", "kuvvet antrenmanı", "bench press", "antrenman ipuçları", "salon ipuçları"],
+  "hashtags": ["#tükeniş", "#fitness", "#shorts"],
+  "pinned_comment": "Sen setlerini tükenişe kadar mı götürüyorsun, yoksa birkaç tekrar kala mı bırakıyorsun?"
+ },
+ "sources": [
+  {"title": "Grgic et al. (2022), J Sport Health Sci — Effects of resistance training performed to repetition failure or non-failure on muscular strength and hypertrophy: a systematic review and meta-analysis", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9068575/"}
+ ],
+ "scenes": [
+  {
+   "title": "Tükeniş şart mı?",
+   "beats": [
+    {"text": "Her seti tükenişe kadar götürmezsen kas gelişmez mi? Araştırmalar başka bir şey söylüyor.",
+     "visual": {"type": "image", "text": "Her set tükeniş mi?", "images": [
+      {"provider": "pixabay", "id": "9180669", "url": "https://pixabay.com/get/g9d0c78e6ae4ab4446903ab5c5fbba9c690c71e71da83c869ca3d2032257485fa669eba85ce301f60d70a99b1469dffae1b729e18e81e0377568dd007feedff03_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/fitness-exercise-men-work-out-gym-9180669/", "checked": "man doing a barbell bench press while a second man stands behind the bench spotting the bar, bright gym"}]},
+     "sfx": "impact"},
+    {"text": "On beş çalışmayı birleştiren bir analizde, tükenişe kadar giden ve gitmeyen antrenmanlar arasında kuvvet ve kas gelişiminde anlamlı bir fark bulunmadı.",
+     "visual": {"type": "icons", "icons": [{"icon": "dumbbell", "label": "Tükenişe kadar"}, {"icon": "target", "label": "Biraz önce dur"}]}},
+    {"text": "Üstelik tükeniş toparlanmayı zorlaştırır, ağır squat ya da bench'te de risk taşır.",
+     "visual": {"type": "image", "text": "Ağır harekette risk", "images": [
+      {"provider": "pixabay", "id": "1282232", "url": "https://pixabay.com/get/g023de33ec1649c74508e684046f81e051e508c64defbd4ed3c91fd9b8d0448935db39f26cecbd5562e70cb73b3fcdd51d44ffdec6b0d52eabd25da39d3812599_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-person-power-strength-strong-1282232/", "checked": "bearded tattooed man in a barbell back squat at the bottom position, front view, dark gym"}]}},
+    {"text": "Kural şu: setlerin çoğunu bir ile üç tekrar kala bitir. Tükenişi denemek istersen makinede ya da curl gibi güvenli hareketlerde dene.",
+     "visual": {"type": "icons", "icons": [{"icon": "target", "label": "1-3 tekrar kala"}, {"icon": "shield", "label": "Güvenli harekette dene"}]}},
+    {"text": "Her set tükeniş olmak zorunda değil, ama her set kaliteli olmalı.",
+     "visual": {"type": "image", "text": "Kaliteli set", "images": [
+      {"provider": "pixabay", "id": "2260736", "url": "https://pixabay.com/get/g66431e8b1facdb9d867f54aa47d11e99affc87c42dd4caa2660885692adcf22a4475509dbb6485e31324ffddd49c65548634fb5e64aa431dabe59c02755ba8cc_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-personal-trainer-fitness-2260736/", "checked": "top view: woman lying on a bench pressing two dumbbells while a trainer in a blue t-shirt spots her wrists, dark background"}]},
+     "sfx": "pop"}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.0, "notes": [
+  "Grgic 2022 meta-analysis (15 studies, young adults): no significant difference between failure and non-failure training for strength or hypertrophy overall; narration says exactly that.",
+  "Safety: failure kept to machines / isolation moves, 1-3 reps in reserve on most sets; heavy squat/bench risk flagged; spotter shown in the bench photo."
+ ]}
+}

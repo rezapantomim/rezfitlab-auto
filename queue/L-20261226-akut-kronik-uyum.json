@@ -1,0 +1,214 @@
+{
+ "id": "L-20261226-akut-kronik-uyum",
+ "kind": "long",
+ "topic_id": "T19",
+ "publish_at": "2026-12-26T17:00:00Z",
+ "playlist": "exam",
+ "thumb_text": "Neden Hemen Görünmüyor?",
+ "thumb_highlight": "Görünmüyor",
+ "thumb_pose": "arms-folded",
+ "upload": {
+  "title": "Akut Yanıt ve Kronik Uyum: Antrenmanın Etkisi Neden Hemen Görünmez?",
+  "description": "Akut yanıt ve kronik uyum arasındaki farkı bilmek, hem sınavda en sık karıştırılan soruyu çözer hem de salonda erken pes etmeni engeller. Bu videoda tek bir antrenman seansını başlangıçtan zirveye ve soğumaya kadar izliyor; nabız, atım hacmi, kan basıncı, solunum ve terlemede neler olduğunu görüyorsun. Sonra haftalar içinde oluşan kalıcı uyumları, kuvvette sinirsel uyumu ve sınavdaki tuzak soruları öğreniyorsun. Son bölümde pompa, tartı ve kas ağrısı yanılgılarını ve ilerlemeyi doğru zamanda nasıl ölçeceğini konuşuyoruz.\n\n{CHAPTERS}\n\nKaynaklar:\nStatPearls (NCBI Bookshelf) — Cardiovascular responses and adaptations to aerobic exercise: https://www.ncbi.nlm.nih.gov/books/NBK572066/\nPost-exercise hypotension, systematic review (2022): https://pmc.ncbi.nlm.nih.gov/articles/PMC8960741/\nŠkarabot et al. (2020) — The knowns and unknowns of neural adaptations to resistance training: https://pmc.ncbi.nlm.nih.gov/articles/PMC7892509/\nFolland & Williams (2007) — The adaptations to strength training: https://pubmed.ncbi.nlm.nih.gov/17241104/\n\n#antrenmanbilimi #fitnesseğitmeni #egzersizfizyolojisi",
+  "tags": ["akut yanıt", "kronik uyum", "akut ve kronik", "egzersize akut yanıt", "antrenman adaptasyonu", "egzersiz fizyolojisi", "dinlenme nabzı", "atım hacmi", "kalp debisi", "egzersiz sonrası hipotansiyon", "VO2max", "sinirsel uyum", "kas pompası", "fitness eğitmenliği", "fitness eğitmenliği sınavı", "antrenman bilimi", "EREPS", "acute vs chronic exercise"],
+  "hashtags": ["#antrenmanbilimi", "#fitnesseğitmeni", "#egzersizfizyolojisi"],
+  "pinned_comment": "Sabah dinlenme nabzını hiç ölçtün mü? Bugünkü sonucunu yaz, bir ay sonra yeniden ölçüp karşılaştıralım!"
+ },
+ "sources": [
+  {"title": "StatPearls (NCBI Bookshelf) — Cardiovascular responses and adaptations to aerobic exercise", "url": "https://www.ncbi.nlm.nih.gov/books/NBK572066/"},
+  {"title": "Post-exercise hypotension after a single aerobic session — systematic review (Frontiers in Physiology, 2022)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8960741/"},
+  {"title": "Škarabot et al. (2020), Eur J Appl Physiol — The knowns and unknowns of neural adaptations to resistance training", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7892509/"},
+  {"title": "Folland & Williams (2007), Sports Med — The adaptations to strength training: morphological and neurological contributions", "url": "https://pubmed.ncbi.nlm.nih.gov/17241104/"}
+ ],
+ "scenes": [
+  {
+   "title": "Koştun, peki ne değişti?",
+   "layer": "hook",
+   "beats": [
+    {"text": "Bugün koştun. Kalbin hızlandı, terledin, nefesin daraldı. Yarım saat sonra her şey normale döndü. Ertesi sabah aynaya baktığında da hiçbir şey değişmemişti. Peki o koşu boşa mı gitti?",
+     "visual": {"type": "image", "text": "Bugün ne değişti?", "images": [
+      {"provider": "pixabay", "id": "8545861", "url": "https://pixabay.com/get/gc2fbce74468af1e681e15b973d88939309f906c424ae011ad8c13163b1f815162a857c77e57c9cf6c0b150f47740797b966649cbfcbfc276d74c6f81a5a46102_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-treadmill-run-training-gym-8545861/", "checked": "man running on a treadmill in a bright gym, side view, a row of treadmills in front of big windows"}]},
+     "sfx": "impact"},
+    {"text": "Hayır. Sadece iki farklı zaman ölçeğini karıştırıyorsun. Biri dakikalar içinde gelip geçer, diğeri haftalar içinde yavaş yavaş birikir. Fizyolojide bunlara akut yanıt ve kronik uyum denir.",
+     "visual": {"type": "icons", "icons": [{"icon": "clock", "label": "Dakikalar"}, {"icon": "calendar", "label": "Haftalar"}]}},
+    {"text": "Bunu bilmeyen biri, ilk iki haftada aynada bir değişiklik göremeyince programı bırakır. Bilen biri ise nereye bakması gerektiğini bilir ve devam eder. Aradaki fark, sadece bilgi.",
+     "visual": {"type": "image", "text": "Bırakmak mı, devam mı?", "images": [
+      {"provider": "pixabay", "id": "2343558", "url": "https://pixabay.com/get/gc7c482ac21ee1e737ab46d5019a96b29cb9cd19b42fe34aeba1f4c346e4613682585a43438058eaaf4fb23e5e40b91036a2d8f45c9638580215e0cb0933adf4d_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/jogging-run-sport-jog-sporty-race-2343558/", "checked": "muscular legs of a runner in black shorts running on an empty asphalt road toward the camera, dramatic sky"}]}},
+    {"text": "Bu ayrım, fitness eğitmenliği sınavlarında en sık karıştırılan konulardan biri. Salonda ise insanların neden ilk aylarda pes ettiğinin cevabı. İkisini ayırmayı öğrendiğinde, hem soruyu hem de kendi gelişimini doğru okursun.",
+     "visual": {"type": "split", "left": "Akut yanıt", "right": "Kronik uyum", "verdict": "both", "images": [
+      {"provider": "pixabay", "id": "3581502", "url": "https://pixabay.com/get/ge5b03dcc2c661fba513d87da6b27539df5d70759e53bbbfb99d581506394fd42f576fa0e759d0eb92431b4ddbcb0f1c972b36e56836f87c8ad3c99c40dfdaea6_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/black-and-white-human-chest-man-3581502/", "checked": "black-and-white close-up of a man's chest and shoulders in a tank top, sweat running down, face out of frame"},
+      {"provider": "pixabay", "id": "660670", "url": "https://pixabay.com/get/g04bc7d81b5cb32689690001abb64d600934099caee2bd9de1ff60693f5af81098a65e45507b0dd7049f3226c556727c017671b73f886635c8b0240c2d2d09fa1_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/calendar-date-time-month-week-660670/", "checked": "close-up of a white wall calendar page with large black day numbers"}]}},
+    {"text": "Bu videoda önce bir antrenman seansını başından soğumaya kadar izleyeceğiz. Sonra haftalar içinde nelerin kalıcı olarak değiştiğini göreceğiz. En sonunda da ilerlemeni doğru zamanda nasıl ölçeceğini konuşacağız.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "1842062", "url": "https://pixabay.com/get/ga644288b28fdb7206c48a6bba67b7c928388de366e3dba5e0426dbcb7f1ac7bc80c51f5f1ec1d3ca9d11b17aa373883c2e19c1d05aff93cee0df8d9988e4c5d3_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/heart-rate-time-monitor-exercise-1842062/", "checked": "round smartwatch on a black strap, screen shows a red heart icon and the number 61, dark background", "caption": "Bugün"},
+      {"provider": "pixabay", "id": "1851096", "url": "https://pixabay.com/get/g8dd0f3ae74e24e34e37ccf68fa904661656617cf84b4f4cca5d5b9ec250033c778043db569e1c398d6d500ff1fcf9d5556cca0064d8543ba9dccb421d741871b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/fountain-pen-note-notebook-page-1851096/", "checked": "open spiral notebook with blank lined page and a fountain pen on a dark wooden table", "caption": "Haftalar sonra"}]},
+     "sfx": "whoosh"}
+   ]
+  },
+  {
+   "title": "Akut yanıt: tek seansın hikâyesi",
+   "layer": "exam",
+   "beats": [
+    {"text": "Önce tanım. Akut yanıt, vücudun tek bir egzersiz seansına verdiği anlık ve geçici değişikliklerdir. Seans başlar, değişiklikler ortaya çıkar; seans biter, değerler bir süre sonra başlangıca döner.",
+     "visual": {"type": "keyword", "text": "Akut yanıt", "highlight": "Akut", "icon": "bolt", "images": [
+      {"provider": "pixabay", "id": "1509003", "url": "https://pixabay.com/get/g02b8c16d2d3665eb91edebd55da28b8267742fb5e598aef565f1fcd5ddb76492b8816a65c4712d686890be94f00473d738e5ebf42a941ec10ef7f3b0a253fa52_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/jogging-fitness-exercise-training-1509003/", "checked": "two women jogging away from the camera on a park path between green grass, seen from behind"}]},
+     "sfx": "pop"},
+    {"text": "Bunu bir seansın üç anı üzerinden izleyelim: başlangıç, zirve ve soğuma. Sınavda bu sıralama, tek seanstaki değişimi izleme sorusu olarak karşına çıkar.",
+     "visual": {"type": "diagram", "name": "timeline", "text": "Tek seans", "params": {"points": [{"t": "Başlangıç", "label": "ısınma"}, {"t": "Zirve", "label": "en yoğun an"}, {"t": "Soğuma", "label": "toparlanma"}]}}},
+    {"text": "Isınmayla birlikte ilk değişen şey nabzındır. Kasların daha fazla oksijen ister, kalp de daha hızlı atarak cevap verir. Egzersizin şiddeti arttıkça nabız da onunla birlikte yükselir.",
+     "visual": {"type": "image", "text": "Nabız yükselir", "images": [
+      {"provider": "pixabay", "id": "1842062", "url": "https://pixabay.com/get/ga644288b28fdb7206c48a6bba67b7c928388de366e3dba5e0426dbcb7f1ac7bc80c51f5f1ec1d3ca9d11b17aa373883c2e19c1d05aff93cee0df8d9988e4c5d3_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/heart-rate-time-monitor-exercise-1842062/", "checked": "round smartwatch on a black strap, screen shows a red heart icon and the number 61, dark background"}]}},
+    {"text": "Kalbin her atımda pompaladığı kan miktarına atım hacmi denir. O da seansın başında artar, ama antrenmansız kişilerde orta şiddetlerde bir platoya ulaşır. Nabız ile atım hacminin çarpımı olan kalp debisi böylece yükselir.",
+     "visual": {"type": "icons", "icons": [{"icon": "heart", "label": "Atım hacmi"}, {"icon": "up", "label": "Kalp debisi"}]}},
+    {"text": "Kan basıncında ise önemli bir ayrım var. Aerobik egzersizde büyük tansiyon denen sistolik basınç yükselir. Küçük tansiyon denen diyastolik basınç ise genellikle pek değişmez. Sınavda bu ayrım sık sorulur.",
+     "visual": {"type": "image", "text": "Sistolik yükselir", "images": [
+      {"provider": "pixabay", "id": "1749577", "url": "https://pixabay.com/get/g9d5ee3221b64632fb7b4d83681db84e8edefeb31ac3af2bc7a6bf71be66f0a422be80c13905c6510de52b7acc84a88dce845ac25355400d13d264a392937fdbb_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/blood-pressure-monitor-health-1749577/", "checked": "man in a blue polo shirt with a blood pressure cuff on his upper arm, hand on the cuff, white background, face out of frame"}]}},
+    {"text": "Kan akışı da yön değiştirir. Çalışan kaslara giden kan artar, sindirim sistemi gibi o an öncelikli olmayan bölgelere giden pay azalır. Aynı anda nefesin hem hızlanır hem derinleşir.",
+     "visual": {"type": "icons", "icons": [{"icon": "muscle", "label": "Kaslara daha çok"}, {"icon": "food", "label": "Sindirime daha az"}, {"icon": "pulse", "label": "Nefes hızlanır"}]}},
+    {"text": "Zirvede bu değişikliklerin hepsi en yüksek seviyesine ulaşır. Sprint gibi çok yoğun bir anda kasların, oksijenle enerji üretiminin yetişemeyeceği kadar hızlı çalışır. Nefes nefese kalmanın bir sebebi budur.",
+     "visual": {"type": "image", "text": "Zirve", "images": [
+      {"provider": "pixabay", "id": "4782722", "url": "https://pixabay.com/get/g78b5420c45146f40ba20aa2c95da919de1fc39b8b970956fd5c026145e3c0e21d77b92e9b90fd8cc442081aa2e93c84c362f9d276d9020d02bc49606aebd12b9_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/running-woman-race-athlete-sport-4782722/", "checked": "legs of a runner in leggings and white trainers running on an asphalt park path, low angle from behind"}]}},
+    {"text": "Kaslar çalışırken ısı da üretir. Vücut ısın yükselir ve vücut bu ısıyı atmak için terlemeye başlar. Seans boyunca terle kaybettiğin sıvı, tartıda gördüğün anlık düşüşün asıl sebebidir.",
+     "visual": {"type": "image", "text": "Isı ve ter", "images": [
+      {"provider": "pixabay", "id": "3581502", "url": "https://pixabay.com/get/ge5b03dcc2c661fba513d87da6b27539df5d70759e53bbbfb99d581506394fd42f576fa0e759d0eb92431b4ddbcb0f1c972b36e56836f87c8ad3c99c40dfdaea6_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/black-and-white-human-chest-man-3581502/", "checked": "black-and-white close-up of a man's chest and shoulders in a tank top, sweat running down, face out of frame"}]}},
+    {"text": "Sonra soğuma gelir. Tempoyu düşürdüğünde nabız ve solunum inmeye başlar. Birkaç dakika hafif hareket etmek, bu inişi daha kontrollü hale getirir. Sınavda soğuma, akut yanıtların geri dönüş aşaması olarak geçer.",
+     "visual": {"type": "image", "text": "Soğuma", "images": [
+      {"provider": "pixabay", "id": "2573216", "url": "https://pixabay.com/get/ged5ea95c18edc11c1007462958b31e5d8c44bb671aa4033d8bb96114a8c2a13b2971ca7be40664a7709763afb79300b811d33324b0518ce8d8e1c66d252df6ec_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-yoga-stretching-meditation-2573216/", "checked": "woman in child's pose stretching forward on a pink mat in a bright room, arms extended"}]}},
+    {"text": "Soğumadan sonra bile bir akut etki sürebilir. Tek bir aerobik seanstan sonra kan basıncı saatlerce birkaç birim düşük kalabilir. Buna egzersiz sonrası hipotansiyon denir ve yüksek tansiyonlu kişilerde daha belirgindir.",
+     "visual": {"type": "diagram", "name": "bar", "text": "Seans sonrası düşüş", "params": {"unit": "mmHg", "items": [{"label": "Normal tansiyon", "value": 2}, {"label": "Yüksek tansiyon", "value": 9}]}}}
+   ]
+  },
+  {
+   "title": "Kronik uyum: haftaların hikâyesi",
+   "layer": "exam",
+   "beats": [
+    {"text": "Şimdi diğer zaman ölçeğine geçelim. Kronik uyum, düzenli ve tekrarlanan antrenmana karşı vücutta haftalar ve aylar içinde oluşan kalıcı değişikliklerdir. Bunu tek seans değil, seansların toplamı yaratır.",
+     "visual": {"type": "title", "text": "Kronik uyum", "highlight": "Kronik", "icon": "calendar", "images": [
+      {"provider": "pixabay", "id": "660670", "url": "https://pixabay.com/get/g04bc7d81b5cb32689690001abb64d600934099caee2bd9de1ff60693f5af81098a65e45507b0dd7049f3226c556727c017671b73f886635c8b0240c2d2d09fa1_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/calendar-date-time-month-week-660670/", "checked": "close-up of a white wall calendar page with large black day numbers"}]},
+     "sfx": "reveal"},
+    {"text": "Aerobik antrenmanın en bilinen kronik uyumu, dinlenme nabzının düşmesidir. Kalp her atımda daha fazla kan pompalayabildiği için, aynı ihtiyacı daha az atımla karşılar.",
+     "visual": {"type": "icons", "icons": [{"icon": "plus", "label": "Atım hacmi artar"}, {"icon": "down", "label": "Dinlenme nabzı düşer"}]}},
+    {"text": "İkinci uyum, aynı iş yükünde daha düşük nabızdır. Haftalar önce seni zorlayan tempo, artık daha sakin bir nabızla yapılabilir. Bu, uyumun salonda en kolay görülen işaretidir.",
+     "visual": {"type": "image", "text": "Aynı hız, düşük nabız", "images": [
+      {"provider": "pixabay", "id": "4603921", "url": "https://pixabay.com/get/gb62fa094babe30402884f31931b97862f04b9bc49765fc153eac9fb316564365d227efe512bbb76e8e1da2128f87c965f4b75586f2951c4c9ef0d8eb8fac7bf0_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/hour-clock-time-smart-watch-4603921/", "checked": "black sports smartwatch on a man's wrist showing 09:43 and small activity data, grey background"}]}},
+    {"text": "Kaslarda da değişim olur: kılcal damarların sayısı ve enerji üreten mitokondriler artar. Böylece vücudun oksijeni kullanma kapasitesi, yani VO2max denen maksimal oksijen tüketimi yükselir.",
+     "visual": {"type": "icons", "icons": [{"icon": "pulse", "label": "Kılcal damar"}, {"icon": "bolt", "label": "Mitokondri"}, {"icon": "up", "label": "VO2max"}]}},
+    {"text": "Kalbin kendisi de uyum sağlar. Düzenli dayanıklılık antrenmanıyla sol karıncık büyür ve her atımda daha fazla kan pompalayabilir. Dayanıklılık sporcularının dinlenme nabzının düşük olmasının bir sebebi budur.",
+     "visual": {"type": "image", "text": "Kalp de uyum sağlar", "images": [
+      {"provider": "pixabay", "id": "462874", "url": "https://pixabay.com/get/g328cf1fd523b82b903efb296ba33086f17b247d504adde37c001d64a0abfe0614bdb7058b64ce0d21a8d300412ce24fa8f3b7e70d1325d2c5390121f12b07a4f_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-swimmer-pool-swimming-pool-462874/", "checked": "bald man with swimming goggles swimming toward the camera in a bright blue pool"}]}},
+    {"text": "Kuvvet antrenmanında da benzer bir sıra vardır. İlk haftalardaki kuvvet artışının büyük kısmı sinir sisteminden gelir: kaslarını daha iyi devreye sokmayı öğrenirsin. Kas büyümesinin katkısı ise zamanla artar.",
+     "visual": {"type": "image", "text": "Önce sinir sistemi", "images": [
+      {"provider": "pixabay", "id": "3330568", "url": "https://pixabay.com/get/g5b71321b05cac231ca667b656d1ba0849f14bb46ff7ceaf19e38843ed6a1d8f84bc277528293fb0e02466f5bf2134237a802c5605faca88b6b0848af135c265e_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/people-man-adult-athlete-fitness-3330568/", "checked": "close-up of a man's hands gripping a loaded barbell on the floor, deadlift setup, legs and trainers visible, no face"}]}},
+    {"text": "Bu yüzden ilk ay ağırlıkların hızla artarken kollarının aynı göründüğünü fark edebilirsin. Bu normal. Kas büyümesi de antrenmanın başından itibaren başlar, ama gözle görülmesi zaman alır.",
+     "visual": {"type": "diagram", "name": "timeline", "text": "Kuvvet nasıl artar?", "params": {"points": [{"t": "İlk haftalar", "label": "sinirsel uyum"}, {"t": "Sonraki aylar", "label": "kas büyümesi"}]}}},
+    {"text": "Kronik uyumların bir özelliği daha var: kalıcıdırlar, ama sonsuza kadar değil. Antrenmanı bırakırsan zamanla geri giderler. Buna geri dönüşüm ilkesi denir. Bu yüzden düzenlilik, tek bir çok sert seanstan daha değerlidir.",
+     "visual": {"type": "keyword", "text": "Bırakırsan geri gider", "highlight": "geri", "icon": "down", "images": [
+      {"provider": "pixabay", "id": "3338256", "url": "https://pixabay.com/get/gb475ddcb82ed2fc880aadb7f716893e4ffd44f4741a5691be0b02f58d7e1802e5aa23fa01b4d402df975657cf174b1b188193f3c2de36e2d3950e01294af5cb7_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/people-adult-music-portrait-woman-3338256/", "checked": "black-and-white photo of a woman pedalling a stationary bike in a gym, hands on the handlebars"}]}}
+   ]
+  },
+  {
+   "title": "Sınavda nasıl ayırt edersin?",
+   "layer": "exam",
+   "beats": [
+    {"text": "Sınavda akut ile kroniği ayırmanın en kolay yolu, kendine tek bir soru sormaktır: bu değişiklik ne zaman oluştu ve ne kadar sürüyor? Cevap dakikalar ya da saatlerse akut, haftalar ya da aylarsa kroniktir.",
+     "visual": {"type": "icons", "icons": [{"icon": "question", "label": "Ne zaman?"}, {"icon": "clock", "label": "Ne kadar sürüyor?"}]},
+     "sfx": "tick"},
+    {"text": "Seans sırasında ya da hemen sonrasında ortaya çıkıp birkaç saat içinde kaybolan her şey akuttur. Haftalarca düzenli antrenmanla oluşan ve dinlenme halinde bile ölçülebilen değişiklikler ise kroniktir.",
+     "visual": {"type": "split", "left": "Akut", "right": "Kronik", "verdict": "both", "images": [
+      {"provider": "pixabay", "id": "8545861", "url": "https://pixabay.com/get/gc2fbce74468af1e681e15b973d88939309f906c424ae011ad8c13163b1f815162a857c77e57c9cf6c0b150f47740797b966649cbfcbfc276d74c6f81a5a46102_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-treadmill-run-training-gym-8545861/", "checked": "man running on a treadmill in a bright gym, side view, a row of treadmills in front of big windows"},
+      {"provider": "pixabay", "id": "660670", "url": "https://pixabay.com/get/g04bc7d81b5cb32689690001abb64d600934099caee2bd9de1ff60693f5af81098a65e45507b0dd7049f3226c556727c017671b73f886635c8b0240c2d2d09fa1_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/calendar-date-time-month-week-660670/", "checked": "close-up of a white wall calendar page with large black day numbers"}]}},
+    {"text": "Bir örnek hikâye. Ayşe bugün otuz dakika koştu. Koşu sırasında nabzı dakikada yüz altmışa çıktı ve koşudan sonra çok terledi. Bunların hepsi akut yanıttır.",
+     "visual": {"type": "icons", "icons": [{"icon": "run", "label": "Bugün koştu"}, {"icon": "heart", "label": "Nabız 160"}, {"icon": "water", "label": "Bol ter"}]}},
+    {"text": "Sekiz hafta düzenli koştuktan sonra Ayşe'nin sabah dinlenme nabzı düştü ve aynı tempoyu daha düşük bir nabızla koşabiliyor. Bunlar kronik uyumdur.",
+     "visual": {"type": "image", "text": "Sekiz hafta sonra", "images": [
+      {"provider": "pixabay", "id": "1509003", "url": "https://pixabay.com/get/g02b8c16d2d3665eb91edebd55da28b8267742fb5e598aef565f1fcd5ddb76492b8816a65c4712d686890be94f00473d738e5ebf42a941ec10ef7f3b0a253fa52_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/jogging-fitness-exercise-training-1509003/", "checked": "two women jogging away from the camera on a park path between green grass, seen from behind"}]}},
+    {"text": "Tuzak soruya dikkat: egzersiz sonrası tansiyonun birkaç saat düşük kalması uzun sürse de akut bir yanıttır, çünkü tek bir seansa bağlıdır. Dinlenme nabzının haftalar içinde düşmesi ise kroniktir.",
+     "visual": {"type": "image", "text": "Saatler de akut", "images": [
+      {"provider": "pixabay", "id": "1749577", "url": "https://pixabay.com/get/g9d5ee3221b64632fb7b4d83681db84e8edefeb31ac3af2bc7a6bf71be66f0a422be80c13905c6510de52b7acc84a88dce845ac25355400d13d264a392937fdbb_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/blood-pressure-monitor-health-1749577/", "checked": "man in a blue polo shirt with a blood pressure cuff on his upper arm, hand on the cuff, white background, face out of frame"}]}},
+    {"text": "Kısacası zaman ölçeğini düşün. Dakikalar ve saatler akut tarafa aittir: nabız, ter, solunum, seans sonrası tansiyon. Haftalar ve aylar kronik tarafa aittir: dinlenme nabzı, VO2max, kas.",
+     "visual": {"type": "diagram", "name": "timeline", "text": "Zaman ölçeği", "params": {"points": [{"t": "Dakikalar", "label": "nabız, ter"}, {"t": "Saatler", "label": "tansiyon düşüşü"}, {"t": "Haftalar", "label": "dinlenme nabzı"}, {"t": "Aylar", "label": "VO2max, kas"}]}}},
+    {"text": "Bir de şunu bil: tekrarlanan akut yanıtlar, zamanla kronik uyumu yaratır. Her seansta kalbini ve kaslarını zorlarsın; haftalar sonra vücudun bu talebe kalıcı olarak hazırlanır. Yani biri, diğerinin hammaddesidir.",
+     "visual": {"type": "icons", "icons": [{"icon": "rotate", "label": "Tekrar eden seans"}, {"icon": "up", "label": "Kalıcı uyum"}]}}
+   ]
+  },
+  {
+   "title": "Salonda akut yanılgılar",
+   "layer": "gym",
+   "beats": [
+    {"text": "Şimdi salona geçelim, çünkü bu ayrım ilk birkaç ayda motivasyonunu belirler. İlk yanılgı pompa. Setten sonra kolun şişmiş ve dolgun görünür. Bu, kasa giden kanın ve sıvının artmasıyla oluşan akut bir yanıttır.",
+     "visual": {"type": "image", "text": "Pompa geçicidir", "images": [
+      {"provider": "pixabay", "id": "8246973", "url": "https://pixabay.com/get/g8d62bc15030cae647d46e0e19e4096788201151fdd6e163db95a098c160fa0950c4d3fdc4dd8a762ca7b2fe47906c2728bca34dee0b50eea0a69860ea2687223_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/weight-dumbbell-strength-arm-force-8246973/", "checked": "close-up of a man's arm doing a dumbbell biceps curl, navy t-shirt, dumbbell rack blurred behind, no face"}]},
+     "sfx": "whoosh"},
+    {"text": "Pompa birkaç saat içinde geçer. Kötü bir şey değil, ama kas büyümesinin kendisi de değil. Pompa olmadı diye antrenmanın boşa gittiğini düşünme. Gelişimi, haftalar içinde aynı harekette kaldırdığın ağırlıktan ve tekrardan anlarsın.",
+     "visual": {"type": "icons", "icons": [{"icon": "clock", "label": "Saatler içinde"}, {"icon": "minus", "label": "Büyüme değil"}]}},
+    {"text": "İkinci yanılgı tartı. Terli bir seanstan sonra tartıya çıkınca bir kilo eksik görebilirsin. Bu kaybın büyük kısmı sudur; sıvını yerine koyduğunda büyük ölçüde geri gelir.",
+     "visual": {"type": "image", "text": "Tartı yanıltır", "images": [
+      {"provider": "pixabay", "id": "10208209", "url": "https://pixabay.com/get/gd8ad97fc2476463ed568df00fbd7c7a5e5cae39df3f66dd4656daa4b0c4f4560659f42bcedb2cf71e349ab6244067e1d8d245f1241c85303c053e701bd5a802f_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/sportswoman-sports-stadium-woman-10208209/", "checked": "smiling woman in a blue tank top drinking from a water bottle outdoors, trees blurred behind"}]}},
+    {"text": "Yağ kaybı ise kronik bir süreçtir; haftalar içinde, enerji dengesine bağlı olarak yavaş yavaş görülür. Tek bir seansın tartısı sana bunu söyleyemez. Bu yüzden kendini haftalık ortalamalarla değerlendir.",
+     "visual": {"type": "icons", "icons": [{"icon": "water", "label": "Su kaybı"}, {"icon": "scale", "label": "Yağ değil"}]}},
+    {"text": "Üçüncü yanılgı kas ağrısı. Ertesi gün hissettiğin ağrı da tek seansa bağlı bir yanıttır, gelişimin ölçüsü değildir. Keskin bir ağrı ya da şişlik varsa bir sağlık uzmanına danış.",
+     "visual": {"type": "image", "text": "Ağrı ölçü değil", "images": [
+      {"provider": "pixabay", "id": "7445555", "url": "https://pixabay.com/get/gd555095e1192bf2d20f91fb3194d1faba1aa343957cae4ed5fea0fbbcc20ad63b252b62ac2e9d1dbc53e7e0677372365b753041150be72ca868d69b60dbdb991_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/ab-workout-core-workout-fitness-7445555/", "checked": "woman in black workout clothes lying on her back on a gym floor, exhausted, hands on her chest"}]}}
+   ]
+  },
+  {
+   "title": "İlerlemeyi doğru zamanda ölç",
+   "layer": "gym",
+   "beats": [
+    {"text": "Peki ilerlemeyi nasıl ölçeceksin? Kural basit: akut yanıtları her seans izle, ama kronik ilerlemeyi haftalar içinde değerlendir. Günlük dalgalanmalara göre karar verme.",
+     "visual": {"type": "icons", "icons": [{"icon": "eye", "label": "Her seans izle"}, {"icon": "calendar", "label": "Haftalarla değerlendir"}]}},
+    {"text": "Birinci ölçü: sabah dinlenme nabzı. Uyandıktan sonra, yataktan kalkmadan önce bir dakika ölç. Tek bir sabaha değil, haftalık ortalamaya bak. Kahve ya da kötü geçen bir gece bu değeri bir günlüğüne değiştirebilir.",
+     "visual": {"type": "image", "text": "Sabah dinlenme nabzı", "images": [
+      {"provider": "pixabay", "id": "4603921", "url": "https://pixabay.com/get/gb62fa094babe30402884f31931b97862f04b9bc49765fc153eac9fb316564365d227efe512bbb76e8e1da2128f87c965f4b75586f2951c4c9ef0d8eb8fac7bf0_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/hour-clock-time-smart-watch-4603921/", "checked": "black sports smartwatch on a man's wrist showing 09:43 and small activity data, grey background"}]}},
+    {"text": "İkinci ölçü: tekrarlanabilir bir test. Mesela her dört haftada bir, aynı bantta aynı hızda on dakika yürü ve bitişteki nabzını kaydet. Nabız düşüyorsa uyum var demektir.",
+     "visual": {"type": "image", "text": "Aynı test, aynı koşul", "images": [
+      {"provider": "pixabay", "id": "1851096", "url": "https://pixabay.com/get/g8dd0f3ae74e24e34e37ccf68fa904661656617cf84b4f4cca5d5b9ec250033c778043db569e1c398d6d500ff1fcf9d5556cca0064d8543ba9dccb421d741871b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/fountain-pen-note-notebook-page-1851096/", "checked": "open spiral notebook with blank lined page and a fountain pen on a dark wooden table"}]}},
+    {"text": "Testi her seferinde benzer koşullarda yap: aynı saat, benzer uyku ve beslenme, ağır bir antrenmanın ertesi günü değil. Koşullar değişirse sonuç, uyumu değil o günü ölçer.",
+     "visual": {"type": "icons", "icons": [{"icon": "clock", "label": "Aynı saat"}, {"icon": "sleep", "label": "Benzer uyku"}]}},
+    {"text": "Kuvvet tarafında da aynısı geçerli. Aynı harekette, aynı tekrar sayısında kaldırdığın ağırlığı not et. Aynı eforla daha fazla kaldırıyorsan, ayna henüz söylemese de ilerliyorsun.",
+     "visual": {"type": "image", "text": "Defter kazanır", "images": [
+      {"provider": "pixabay", "id": "2793007", "url": "https://pixabay.com/get/g7bb6eeaa2f661bcde10da771be2a5b781b76a59bd30af147c8a789f22d74fdcd452cc4d7db360aadf74ecea5fce3d904a899b54d20913b023d98f2071e7c8de4_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-sport-fitness-biceps-arms-2793007/", "checked": "man in a white t-shirt doing a standing dumbbell curl in a gym, side view, elbow at his side"}]}},
+    {"text": "Bir uyarı: dinlenme nabzın birkaç gün üst üste belirgin şekilde yüksekse, bu yetersiz toparlanma, hastalık ya da stres sinyali olabilir. O hafta yükü azalt; şikâyetin sürerse bir sağlık uzmanına danış.",
+     "visual": {"type": "icons", "icons": [{"icon": "heart", "label": "Nabız yüksek"}, {"icon": "sleep", "label": "Toparlanma eksik"}, {"icon": "down", "label": "Yükü azalt"}]},
+     "sfx": "tick"},
+    {"text": "Son olarak sabır. Kronik uyum yavaş birikir ve ilk haftalarda aynada pek görünmez. İnsanların çoğu tam da bu dönemde bırakır, oysa en değerli değişiklikler o sırada içeride oluşmaya başlar.",
+     "visual": {"type": "image", "text": "Sabır kazanır", "images": [
+      {"provider": "pixabay", "id": "333185", "url": "https://pixabay.com/get/gb7b2b2088f937a81c87c37163dfaafb807f5397a6a1283c08e4818b5b46c63ad9d4010c5e0670fb2709433d7a2310dba0c7d9e2c8f48b0c74a763051d038190c_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/marathon-to-run-corridor-madrid-333185/", "checked": "runner lying on his back on the ground after a race, finisher medal on his chest, eyes closed, relaxed"}]}}
+   ]
+  },
+  {
+   "title": "Sınavda hatırla / Salonda uygula",
+   "layer": "summary",
+   "beats": [
+    {"text": "Toparlayalım. Sınavda hatırla: akut yanıt tek seansa bağlı ve geçicidir; nabız, atım hacmi, sistolik basınç, solunum ve vücut ısısı artar. Kronik uyum düzenli antrenmanla haftalar içinde oluşur; dinlenme nabzı düşer, VO2max artar.",
+     "visual": {"type": "image", "text": "Sınavda hatırla", "images": [
+      {"provider": "pixabay", "id": "4670347", "url": "https://pixabay.com/get/g864dbd3a3754c39c7fb6da6ac0f61f87755b373c9c073ec857080d62b533b6f2bb7b8b208148d168f23d7573c2c47fcff0c5013d45f42c0117f915914d032bc2_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/senior-walk-pension-park-4670347/", "checked": "two older men nordic walking with poles along a harbour promenade, side view"}]},
+     "sfx": "reveal"},
+    {"text": "Tuzak soruda tek soruyu sor: değişiklik ne zaman oluştu ve ne kadar sürüyor? Egzersiz sonrası tansiyon düşüşü saatler sürse de akuttur.",
+     "visual": {"type": "icons", "icons": [{"icon": "question", "label": "Ne zaman?"}, {"icon": "warning", "label": "Saatler: akut"}]}},
+    {"text": "Salonda uygula: pompaya, terle düşen kiloya ve ertesi günkü ağrıya göre karar verme. İlerlemeni sabah nabzıyla, tekrarlanabilir bir testle ve antrenman defterinle, haftalar içinde ölç.",
+     "visual": {"type": "image", "text": "Salonda uygula", "images": [
+      {"provider": "pixabay", "id": "3330568", "url": "https://pixabay.com/get/g5b71321b05cac231ca667b656d1ba0849f14bb46ff7ceaf19e38843ed6a1d8f84bc277528293fb0e02466f5bf2134237a802c5605faca88b6b0848af135c265e_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/people-man-adult-athlete-fitness-3330568/", "checked": "close-up of a man's hands gripping a loaded barbell on the floor, deadlift setup, legs and trainers visible, no face"}]}}
+   ]
+  },
+  {
+   "title": "Sıra sende",
+   "layer": "cta",
+   "beats": [
+    {"text": "Şimdi sen söyle: sabah dinlenme nabzını hiç ölçtün mü, kaç çıktı? Yorumlara yaz, bir ay sonra yeniden ölçüp birlikte karşılaştıralım.",
+     "visual": {"type": "image", "text": "Sabah nabzın kaç?", "images": [
+      {"provider": "pixabay", "id": "1842062", "url": "https://pixabay.com/get/ga644288b28fdb7206c48a6bba67b7c928388de366e3dba5e0426dbcb7f1ac7bc80c51f5f1ec1d3ca9d11b17aa373883c2e19c1d05aff93cee0df8d9988e4c5d3_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/heart-rate-time-monitor-exercise-1842062/", "checked": "round smartwatch on a black strap, screen shows a red heart icon and the number 61, dark background"}]},
+     "sfx": "pop"},
+    {"text": "Sınava hazırlanıyorsan, aşırı yüklenme ilkesi ve nabız bölgeleri videolarımız da fitness eğitmenliği oynatma listesinde seni bekliyor. Görüşmek üzere, düzenini bozma.",
+     "visual": {"type": "image", "text": "Oynatma listesi", "images": [
+      {"provider": "pixabay", "id": "2573216", "url": "https://pixabay.com/get/ged5ea95c18edc11c1007462958b31e5d8c44bb671aa4033d8bb96114a8c2a13b2971ca7be40664a7709763afb79300b811d33324b0518ce8d8e1c66d252df6ec_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-yoga-stretching-meditation-2573216/", "checked": "woman in child's pose stretching forward on a pink mat in a bright room, arms extended"}]}}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.2, "notes": [
+  "Facts re-checked: HR rises with intensity; stroke volume plateaus around moderate intensity (~40-60 % VO2max) in untrained people (StatPearls); systolic BP rises, diastolic roughly unchanged; post-exercise hypotension after one aerobic session, about -2/-3 mmHg normotensive vs -9/-9 mmHg hypertensive (review), larger in hypertension; chronic: lower resting HR, larger left ventricle / stroke volume, more capillaries and mitochondria, higher VO2max; early strength gains mainly neural while hypertrophy starts from the onset (Škarabot 2020, Folland & Williams 2007).",
+  "Exam layer: definitions, start-peak-cool-down sequence, time-scale rule, two-scenario story, trap (PEH lasts hours but is acute). Gym layer: pump, scale water loss and DOMS are acute; measure progress with morning resting HR, a repeatable submax test under similar conditions and a training log.",
+  "Safety: sharp pain/swelling and persistently raised resting HR -> sağlık uzmanı; no diagnosis or treatment claims. Ayşe story labelled as an example.",
+  "Visuals: no text-only beats; bar uses systolic values from the cited review; no photo on more than 3 beats."
+ ]}
+}

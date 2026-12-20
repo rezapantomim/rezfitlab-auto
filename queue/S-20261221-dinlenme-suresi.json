@@ -1,0 +1,47 @@
+{
+ "id": "S-20261221-dinlenme-suresi",
+ "kind": "short",
+ "short_type": "gym",
+ "topic_id": "G-dinlenme-set",
+ "publish_at": "2026-12-21T15:00:00Z",
+ "playlist": "gym",
+ "upload": {
+  "title": "Setler arası 1 dakika dinlenmek yeter mi? Araştırma ne diyor",
+  "description": "Setler arası kısa dinlenmek daha mı etkili? Antrenmanlı erkeklerle yapılan bir çalışmada 3 dakika dinlenenler, 1 dakika dinlenenlere göre daha fazla güç ve kas kazandı. Hareketine göre ne kadar dinlenmen gerektiği, 30 saniyede.",
+  "tags": ["setler arası dinlenme", "dinlenme süresi", "set arası kaç dakika", "kas gelişimi", "hipertrofi", "kuvvet antrenmanı", "squat", "deadlift", "antrenman ipuçları", "salon ipuçları"],
+  "hashtags": ["#dinlenme", "#fitness", "#shorts"],
+  "pinned_comment": "Sen setler arası kaç dakika dinleniyorsun: kronometreyle mi, hisle mi?"
+ },
+ "sources": [
+  {"title": "Schoenfeld et al. (2016), J Strength Cond Res — Longer interset rest periods enhance muscle strength and hypertrophy in resistance-trained men", "url": "https://pubmed.ncbi.nlm.nih.gov/26605807/"},
+  {"title": "Grgic et al. (2017) — The effects of short versus long inter-set rest intervals on muscle hypertrophy: a systematic review", "url": "https://researchgate.net/profile/Brad_Schoenfeld/publication/317832672_The_effects_of_short_versus_long_inter-set_rest_intervals_in_resistance_training_on_measures_of_muscle_hypertrophy_A_systematic_review/links/59a010ad0f7e9b18359db18f/The-effects-of-short-versus-long-inter-set-rest-intervals-in-resistance-training-on-measures-of-muscle-hypertrophy-A-systematic-review.pdf"}
+ ],
+ "scenes": [
+  {
+   "title": "Dinlenme süresi",
+   "beats": [
+    {"text": "Setler arası bir dakikadan fazla dinlenmek antrenmanı boşa mı harcar? Tam tersi olabilir.",
+     "visual": {"type": "image", "text": "Bir dakika yeter mi?", "images": [
+      {"provider": "pixabay", "id": "8592037", "url": "https://pixabay.com/get/g0c85f50c24bea653d71389f769249e6aab73a6455763a35dcc193914bd0ce2c2e7edae8a1c6fb9bfe61819f2058f02a0c18843e58e35205f2d1b39b4068656d9_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/asian-woman-gym-fitness-workout-8592037/", "checked": "woman sitting on the edge of a treadmill resting, hand on her head, row of treadmills behind her"}]},
+     "sfx": "impact"},
+    {"text": "Antrenmanlı erkeklerle yapılan bir çalışmada, üç dakika dinlenen grup, bir dakika dinlenenlerden sekiz haftada daha fazla güç ve bacakta daha fazla kas kazandı.",
+     "visual": {"type": "icons", "icons": [{"icon": "clock", "label": "1 dakika"}, {"icon": "up", "label": "3 dakika kazandı"}]}},
+    {"text": "Çünkü yeterince dinlenince sonraki sette daha fazla tekrar yaparsın; toplam iş artar.",
+     "visual": {"type": "image", "text": "Daha çok tekrar", "images": [
+      {"provider": "pixabay", "id": "3330568", "url": "https://pixabay.com/get/g5b71321b05cac231ca667b656d1ba0849f14bb46ff7ceaf19e38843ed6a1d8f84bc277528293fb0e02466f5bf2134237a802c5605faca88b6b0848af135c265e_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/people-man-adult-athlete-fitness-3330568/", "checked": "close-up of a man's hands gripping a loaded barbell on the floor, deadlift setup, legs and trainers visible, no face"}]}},
+    {"text": "Squat ve deadlift gibi büyük hareketlerde iki üç dakika, curl gibi küçük hareketlerde bir iki dakika dinlen.",
+     "visual": {"type": "split", "left": "Büyük: 2-3 dk", "right": "Küçük: 1-2 dk", "verdict": "both", "images": [
+      {"provider": "pixabay", "id": "1282232", "url": "https://pixabay.com/get/g023de33ec1649c74508e684046f81e051e508c64defbd4ed3c91fd9b8d0448935db39f26cecbd5562e70cb73b3fcdd51d44ffdec6b0d52eabd25da39d3812599_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/man-person-power-strength-strong-1282232/", "checked": "bearded tattooed man in a barbell back squat at the bottom position, front view, dark gym"},
+      {"provider": "pixabay", "id": "8246973", "url": "https://pixabay.com/get/g8d62bc15030cae647d46e0e19e4096788201151fdd6e163db95a098c160fa0950c4d3fdc4dd8a762ca7b2fe47906c2728bca34dee0b50eea0a69860ea2687223_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/weight-dumbbell-strength-arm-force-8246973/", "checked": "close-up of a man's arm doing a dumbbell biceps curl, navy t-shirt, dumbbell rack blurred behind, no face"}]}},
+    {"text": "Nefesin toparlanınca başla. Bir dakika her zaman yetmez.",
+     "visual": {"type": "image", "text": "Hazır olunca başla", "images": [
+      {"provider": "pixabay", "id": "10208209", "url": "https://pixabay.com/get/gd8ad97fc2476463ed568df00fbd7c7a5e5cae39df3f66dd4656daa4b0c4f4560659f42bcedb2cf71e349ab6244067e1d8d245f1241c85303c053e701bd5a802f_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/sportswoman-sports-stadium-woman-10208209/", "checked": "smiling woman in a blue tank top drinking from a water bottle outdoors, trees blurred behind"}]},
+     "sfx": "pop"}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.0, "notes": [
+  "Schoenfeld 2016: 21 trained men, 8 weeks, 3-min rest > 1-min rest for squat/bench 1RM and anterior-thigh muscle thickness; mechanism (more reps / volume load) matches the authors' interpretation and Grgic 2017 review.",
+  "Rest guidance (2-3 min compound, 1-2 min isolation) is a conservative general cue, not a prescription; loop line echoes the hook ('Bir dakika')."
+ ]}
+}

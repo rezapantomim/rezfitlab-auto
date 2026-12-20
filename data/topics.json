@@ -120,7 +120,8 @@
   ],
   "gym_angle": "kardiyoda ilerleme planı",
   "order": 8,
-  "status": "todo"
+  "status": "queued",
+  "episode": "L-20261222-aerobik-asiri-yuklenme"
  },
  {
   "id": "T19",
@@ -131,7 +132,8 @@
   ],
   "gym_angle": "ilerleme neden hemen görünmez",
   "order": 9,
-  "status": "todo"
+  "status": "queued",
+  "episode": "L-20261226-akut-kronik-uyum"
  },
  {
   "id": "T14",

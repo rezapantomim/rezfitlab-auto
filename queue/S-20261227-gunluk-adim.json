@@ -1,0 +1,45 @@
+{
+ "id": "S-20261227-gunluk-adim",
+ "kind": "short",
+ "short_type": "gym",
+ "topic_id": "G-adim-sayisi",
+ "publish_at": "2026-12-27T15:00:00Z",
+ "playlist": "gym",
+ "upload": {
+  "title": "Günde 10.000 adım şart mı? Bilim ne diyor",
+  "description": "Günde on bin adım atmazsan boşa mı yürüyorsun? On beş çalışmayı birleştiren bir analize göre fayda, yaşa göre günde yaklaşık 6-8 bin ya da 8-10 bin adımda düzleşiyor. Az yürüyorsan nereden başlaman gerektiği, 30 saniyede.",
+  "tags": ["günde kaç adım", "10000 adım", "on bin adım", "adım sayısı", "yürüyüş", "günlük aktivite", "sağlıklı yaşam", "kardiyo", "fitness efsaneleri", "salon ipuçları"],
+  "hashtags": ["#yürüyüş", "#fitness", "#shorts"],
+  "pinned_comment": "Dün kaç adım attın? Telefonuna bak ve yaz!"
+ },
+ "sources": [
+  {"title": "Paluch et al. (2022), Lancet Public Health — Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts", "url": "https://pubmed.ncbi.nlm.nih.gov/35247352/"}
+ ],
+ "scenes": [
+  {
+   "title": "Günde kaç adım?",
+   "beats": [
+    {"text": "Günde on bin adım atmazsan yürümenin bir faydası yok mu? Bilim daha esnek konuşuyor.",
+     "visual": {"type": "image", "text": "On bin şart mı?", "images": [
+      {"provider": "pixabay", "id": "400811", "url": "https://pixabay.com/get/ga117f7d94fc85dad6f421d0a3c6c619b6c3df6713f25e67a2a258c07f567bc3a27d01bd0c76804fb3dab6c20eea4085ecec07f8a30af9e806ff2b16597cf108e_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/pedestrians-people-busy-movement-400811/", "checked": "crowd of pedestrians crossing a zebra crossing, motion-blurred, no recognisable faces"}]},
+     "sfx": "impact"},
+    {"text": "On beş çalışmayı birleştiren bir analizde, günde daha fazla adım atanlarda ölüm riski daha düşüktü, ama fayda bir noktadan sonra düzleşti.",
+     "visual": {"type": "icons", "icons": [{"icon": "run", "label": "Adım arttıkça"}, {"icon": "heart", "label": "Risk azaldı"}]}},
+    {"text": "Altmış yaş üstünde bu nokta günde yaklaşık altı ile sekiz bin, altmış yaş altında sekiz ile on bin adımdı.",
+     "visual": {"type": "split", "left": "60 üstü: 6-8 bin", "right": "60 altı: 8-10 bin", "verdict": "none", "images": [
+      {"provider": "pixabay", "id": "4670347", "url": "https://pixabay.com/get/g864dbd3a3754c39c7fb6da6ac0f61f87755b373c9c073ec857080d62b533b6f2bb7b8b208148d168f23d7573c2c47fcff0c5013d45f42c0117f915914d032bc2_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/senior-walk-pension-park-4670347/", "checked": "two older men nordic walking with poles along a harbour promenade, side view"},
+      {"provider": "pixabay", "id": "2635038", "url": "https://pixabay.com/get/g788d6a7c6b3440018d4778130c61356a47ffb7536f356b1ee76f363a358f5b40de0e2480295aa0a60bb643d336491fba6d5fa30bc6e460a226d74a9f391fbae8_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/legs-shoes-walking-walk-path-2635038/", "checked": "legs in jeans and red trainers walking on a paved promenade at golden sunset"}]}},
+    {"text": "Yani şu an günde üç bin adım atıyorsan, hedefin hemen on bin olmak zorunda değil. Önce bin adım ekle, alışınca bir bin daha.",
+     "visual": {"type": "icons", "icons": [{"icon": "plus", "label": "Bin adım ekle"}, {"icon": "up", "label": "Sonra bir bin daha"}]}},
+    {"text": "Her ek adım sayılır. On bin güzel bir hedef, ama şart değil.",
+     "visual": {"type": "image", "text": "Her adım sayılır", "images": [
+      {"provider": "pixabay", "id": "4603921", "url": "https://pixabay.com/get/gb62fa094babe30402884f31931b97862f04b9bc49765fc153eac9fb316564365d227efe512bbb76e8e1da2128f87c965f4b75586f2951c4c9ef0d8eb8fac7bf0_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/hour-clock-time-smart-watch-4603921/", "checked": "black sports smartwatch on a man's wrist showing 09:43 and small activity data, grey background"}]},
+     "sfx": "pop"}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.1, "notes": [
+  "Paluch 2022 (Lancet Public Health, 15 cohorts): more daily steps associated with progressively lower all-cause mortality, levelling off at ~6000-8000 steps/day for adults 60+ and ~8000-10000 for adults <60. Narration presents it as an association ('daha fazla adım atanlarda risk daha düşüktü'), not a guarantee.",
+  "Actionable cue (add ~1000 steps, then more) is conservative; no weight-loss or health promises; loop line returns to 'on bin'."
+ ]}
+}

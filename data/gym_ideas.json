@@ -79,22 +79,26 @@
  {
   "id": "G-dinlenme-set",
   "idea": "Setler arası ne kadar dinlenmeli? Hedefe göre süre",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20261221-dinlenme-suresi"
  },
  {
   "id": "G-tempo",
   "idea": "Tekrar hızı (tempo) kas gelişimini etkiler mi?",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20261223-tekrar-temposu"
  },
  {
   "id": "G-failure",
   "idea": "Her seti tükenişe kadar götürmek gerekir mi?",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20261225-tukenis-set"
  },
  {
   "id": "G-adim-sayisi",
   "idea": "Günde 10.000 adım şart mı? Bilim ne diyor",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20261227-gunluk-adim"
  },
  {
   "id": "G-uyku-kas",

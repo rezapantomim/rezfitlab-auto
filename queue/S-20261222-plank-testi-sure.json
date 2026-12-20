@@ -1,0 +1,53 @@
+{
+ "id": "S-20261222-plank-testi-sure",
+ "kind": "short",
+ "short_type": "quiz",
+ "topic_id": "Q043",
+ "related_long_topic": "T22",
+ "publish_at": "2026-12-22T15:00:00Z",
+ "playlist": "quiz",
+ "upload": {
+  "title": "Plank testindeki süre en çok neyi gösterir?",
+  "description": "Plank testinde tuttuğun süre kuvveti mi, dayanıklılığı mı ölçer? Cevap ve açıklaması bu Short'ta. Plank testinin tam protokolü ve sık yapılan hatalar uzun videoda: {LONG_URL}",
+  "tags": ["plank testi", "plank", "gövde dayanıklılığı", "core", "izometrik", "fitness testi", "fitness quiz", "fitness eğitmenliği", "fitness eğitmenliği sınavı", "EREPS"],
+  "hashtags": ["#plank", "#fitnessquiz", "#shorts"],
+  "pinned_comment": "Doğru cevabı süre bitmeden bulabildin mi? En uzun plank süreni de yaz!"
+ },
+ "sources": [
+  {"title": "Topend Sports — Plank Test (protocol)", "url": "https://www.topendsports.com/testing/tests/plank.htm"}
+ ],
+ "quiz": {
+  "question": "Plank testindeki süre en çok neyi gösterir?",
+  "options": ["Gövde kaslarının dayanıklılığı", "Maksimal karın kuvveti", "Kalp-damar dayanıklılığı", "Bel esnekliği"],
+  "answer": 0,
+  "explanation": "Plankta gövde hareket etmez; kaslar pozisyonu izometrik olarak korur. Süre bu gövde dayanıklılığını gösterir.",
+  "countdown_s": 4
+ },
+ "scenes": [
+  {
+   "title": "Plank testi quiz",
+   "beats": [
+    {"text": "Plank testinde tuttuğun süre en çok neyi gösterir?",
+     "visual": {"type": "image", "text": "Süre neyi gösterir?", "images": [
+      {"provider": "pixabay", "id": "2793016", "url": "https://pixabay.com/get/gc6ff6ad427b7bb8e196d96bd164b73a5922ffbc4b6fca3425871b7e93f2aba0606d2b1603d113bd57dfe9d0209c07b640e1c4f3ae737855e495bc95bb27e53b5_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/plank-abs-sport-fitness-2793016/", "checked": "bald man in a forearm plank on a stone wall outdoors, side view, straight line from head to heels, cloudy sky"}]}},
+    {"text": "Dört seçenek var, düşün bakalım.",
+     "visual": {"type": "icons", "icons": [{"icon": "timer", "label": "Süre başladı"}]},
+     "sfx": "tick"},
+    {"text": "Doğru cevap A: gövde kaslarının dayanıklılığı. Plankta gövde hareket etmez; kaslar pozisyonu korumak için izometrik çalışır.",
+     "visual": {"type": "image", "text": "Gövde dayanıklılığı", "images": [
+      {"provider": "pixabay", "id": "1291997", "url": "https://pixabay.com/get/g0a90f4bfe4b6f90c3933b8b2912afe05f7412642957e78ceeec985c04f6ba09d4c6b532e432703c2829b70e6ecd6a91067b3dd8fd920773e38e899b8d62cdc1f_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/fitness-training-gym-gray-fitness-1291997/", "checked": "black-and-white photo: a trainer kneels next to a man holding a forearm plank, dumbbells on the floor, white background"}]},
+     "sfx": "reveal"},
+    {"text": "Yani süre maksimal kuvveti değil, pozisyonu ne kadar koruyabildiğini ölçer. Kalçan düştüğü an test biter.",
+     "visual": {"type": "icons", "icons": [{"icon": "shield", "label": "Pozisyonu koru"}, {"icon": "warning", "label": "Kalça düşerse biter"}]}},
+    {"text": "Detaylı anlatım kanalda, plank testi videosunda.",
+     "visual": {"type": "image", "text": "Detaylı anlatım kanalda", "images": [
+      {"provider": "pixabay", "id": "2793016", "url": "https://pixabay.com/get/gc6ff6ad427b7bb8e196d96bd164b73a5922ffbc4b6fca3425871b7e93f2aba0606d2b1603d113bd57dfe9d0209c07b640e1c4f3ae737855e495bc95bb27e53b5_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/plank-abs-sport-fitness-2793016/", "checked": "bald man in a forearm plank on a stone wall outdoors, side view, straight line from head to heels, cloudy sky"}]},
+     "sfx": "pop"}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.0, "notes": [
+  "One clearly correct option: the timed plank (prone bridge) is a static/isometric core endurance test; the score is how long correct position is held. Distractors (max abdominal strength, cardio endurance, low-back flexibility) are plausible but wrong.",
+  "Question written fresh, not copied from the AHA bank; differs from earlier plank Shorts (hips dropping cue) and from the Q048 Short this week (which asks what time is recorded)."
+ ]}
+}

@@ -539,7 +539,8 @@
   ],
   "source_note": "Zaman ölçeğini soran ifade bozuk.",
   "long_topic": "T19",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20261226-akut-yanit-quiz"
  },
  {
   "id": "Q041",
@@ -580,7 +581,8 @@
   ],
   "source_note": "Anahtar kuvveti ve dayanıklılığı birlikte veriyor. Süre, ilgili pozisyondaki dayanıklılığı gösterir.",
   "long_topic": "T22",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20261222-plank-testi-sure"
  },
  {
   "id": "Q044",
@@ -645,7 +647,8 @@
   ],
   "source_note": "Soru kökü bozuk. Seçenek ve anahtar doğru pozisyonun süresini işaret ediyor.",
   "long_topic": "T22",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20261224-plank-kronometre"
  },
  {
   "id": "Q049",
