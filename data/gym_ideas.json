@@ -79,8 +79,9 @@
  {
   "id": "G-dinlenme-set",
   "idea": "Setler arası ne kadar dinlenmeli? Hedefe göre süre",
-  "status": "queued",
-  "episode": "S-20261221-dinlenme-suresi"
+  "status": "done",
+  "episode": "S-20261221-dinlenme-suresi",
+  "video_id": "40-I0vKs5Co"
  },
  {
   "id": "G-tempo",
