@@ -120,8 +120,9 @@
   ],
   "gym_angle": "kardiyoda ilerleme planı",
   "order": 8,
-  "status": "queued",
-  "episode": "L-20261222-aerobik-asiri-yuklenme"
+  "status": "done",
+  "episode": "L-20261222-aerobik-asiri-yuklenme",
+  "video_id": "kCQf0K1XSrk"
  },
  {
   "id": "T19",
