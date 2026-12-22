@@ -409,6 +409,19 @@
    "music": null,
    "thumb": true,
    "comment_pending": "Kardiyonda en son hangi düğmeyi çevirdin: süreyi mi, sıklığı mı, şiddeti mi? Bir de ne kadar zamandır aynı programdasın, yaz bakalım!"
+  },
+  {
+   "id": "S-20261223-tekrar-temposu",
+   "kind": "short",
+   "topic_id": "G-tempo",
+   "title": "Tekrarları çok yavaş yapmak kası daha çok büyütür mü?",
+   "video_id": "l-JDyx1uzwQ",
+   "publish_at": "2026-12-23T15:00:00Z",
+   "uploaded_at": "2026-12-22T12:47:03+00:00",
+   "seconds": 28.2,
+   "music": null,
+   "thumb": null,
+   "comment_pending": "Sen tekrarlarını kaç saniyede yapıyorsun? İnişi sayıyor musun?"
   }
  ]
 }

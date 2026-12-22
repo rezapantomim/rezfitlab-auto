@@ -86,8 +86,9 @@
  {
   "id": "G-tempo",
   "idea": "Tekrar hızı (tempo) kas gelişimini etkiler mi?",
-  "status": "queued",
-  "episode": "S-20261223-tekrar-temposu"
+  "status": "done",
+  "episode": "S-20261223-tekrar-temposu",
+  "video_id": "l-JDyx1uzwQ"
  },
  {
   "id": "G-failure",
