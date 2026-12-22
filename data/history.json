@@ -394,8 +394,7 @@
    "uploaded_at": "2026-12-21T13:04:20+00:00",
    "seconds": 28.9,
    "music": null,
-   "thumb": null,
-   "comment_pending": "Doğru cevabı süre bitmeden bulabildin mi? En uzun plank süreni de yaz!"
+   "thumb": null
   },
   {
    "id": "L-20261222-aerobik-asiri-yuklenme",
@@ -407,8 +406,7 @@
    "uploaded_at": "2026-12-21T13:52:55+00:00",
    "seconds": 617.6,
    "music": null,
-   "thumb": true,
-   "comment_pending": "Kardiyonda en son hangi düğmeyi çevirdin: süreyi mi, sıklığı mı, şiddeti mi? Bir de ne kadar zamandır aynı programdasın, yaz bakalım!"
+   "thumb": true
   },
   {
    "id": "S-20261223-tekrar-temposu",
