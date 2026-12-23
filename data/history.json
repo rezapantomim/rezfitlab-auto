@@ -420,6 +420,19 @@
    "music": null,
    "thumb": null,
    "comment_pending": "Sen tekrarlarını kaç saniyede yapıyorsun? İnişi sayıyor musun?"
+  },
+  {
+   "id": "S-20261224-plank-kronometre",
+   "kind": "short",
+   "topic_id": "Q048",
+   "title": "Plank testinde kronometreye hangi süre yazılır?",
+   "video_id": "FkfD12q3rAw",
+   "publish_at": "2026-12-24T15:00:00Z",
+   "uploaded_at": "2026-12-23T12:24:36+00:00",
+   "seconds": 30.2,
+   "music": null,
+   "thumb": null,
+   "comment_pending": "Plank yaparken süreyi form bozulduğunda mı durduruyorsun, yoksa yere düşünce mi?"
   }
  ]
 }
