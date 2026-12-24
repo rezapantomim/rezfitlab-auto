@@ -432,6 +432,19 @@
    "music": null,
    "thumb": null,
    "comment_pending": "Plank yaparken süreyi form bozulduğunda mı durduruyorsun, yoksa yere düşünce mi?"
+  },
+  {
+   "id": "S-20261225-tukenis-set",
+   "kind": "short",
+   "topic_id": "G-failure",
+   "title": "Her seti tükenişe kadar götürmek şart mı?",
+   "video_id": "B7MTbl0X8lM",
+   "publish_at": "2026-12-25T15:00:00Z",
+   "uploaded_at": "2026-12-24T12:33:58+00:00",
+   "seconds": 32.6,
+   "music": null,
+   "thumb": null,
+   "comment_pending": "Sen setlerini tükenişe kadar mı götürüyorsun, yoksa birkaç tekrar kala mı bırakıyorsun?"
   }
  ]
 }

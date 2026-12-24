@@ -93,8 +93,9 @@
  {
   "id": "G-failure",
   "idea": "Her seti tükenişe kadar götürmek gerekir mi?",
-  "status": "queued",
-  "episode": "S-20261225-tukenis-set"
+  "status": "done",
+  "episode": "S-20261225-tukenis-set",
+  "video_id": "B7MTbl0X8lM"
  },
  {
   "id": "G-adim-sayisi",
