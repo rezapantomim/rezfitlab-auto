@@ -1,0 +1,32 @@
+name: Test alert
+
+# Manual only: sends the "upload by hand" package with a small test video to Telegram. Never touches YouTube, queue or history.
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-requests
+      - run: ffmpeg -loglevel error -f lavfi -i testsrc=size=1080x1920:rate=30:duration=5 -pix_fmt yuv420p test.mp4
+      - env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          /usr/bin/python3 - <<'PY'
+          import datetime as dt, pathlib, sys
+          from pipeline import handoff, notify
+          ok = notify.send('🧪 این فقط یک تست است. پیام‌های بعدی نمونه هشدار آپلود دستی‌اند؛ چیزی آپلود نکن.')
+          at = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5)).strftime('%Y-%m-%dT%H:%M:%SZ')
+          hist = {}
+          handoff.failed(hist, {'id': 'TEST', 'publish_at': at}, RuntimeError('TEST - not a real error'), 5.0,
+                         pathlib.Path('test.mp4'), None, 'TEST title', 'TEST description', ['test'])
+          delivered = ok and hist['handoff']['TEST']['sent']
+          print('delivered:', delivered)
+          sys.exit(0 if delivered else 1)
+          PY

@@ -6,9 +6,10 @@ python -m pipeline.run --id S-20261202-x --dry-run   # one episode, even if not 
 """
 import argparse, datetime as dt, json, os, pathlib, shutil, subprocess, sys, traceback
 from .common import ROOT, CFG, WORK, PUBLIC, load, save, sh
-from . import tts, media, audio, qa, notify
+from . import tts, media, audio, qa, notify, handoff
 
 HIST = 'data/history.json'
+NO_VIDEO = '\n🚨 ویدیو ساخته نشد. اگر تا زمان انتشار ({} ترکیه) درست نشود، لطفاً یک ویدیوی دیگر دستی آپلود کن.'
 
 
 def now():
@@ -133,6 +134,23 @@ def post_pending_comments(yt, hist):
                 print('comment failed', e['id'], ex)
 
 
+def finish(hist, f, ep, vid, secs, track=None, thumb_ok=None):
+    """Record a video that is on YouTube and move its episode out of the queue."""
+    pin = ep['upload']['pinned_comment'].replace('{LONG_URL}', long_url(ep, hist))
+    hist['episodes'].append({'id': ep['id'], 'kind': ep['kind'], 'topic_id': ep['topic_id'], 'title': ep['upload']['title'],
+                             'video_id': vid, 'publish_at': ep['publish_at'], 'uploaded_at': now().isoformat(timespec='seconds'),
+                             'seconds': round(secs, 1), 'music': track, 'thumb': thumb_ok, 'comment_pending': pin})
+    hist.get('handoff', {}).pop(ep['id'], None)
+    save(HIST, hist)
+    (ROOT / 'archive').mkdir(exist_ok=True); shutil.move(str(f), ROOT / 'archive' / f.name)
+    for bank in ('data/topics.json', 'data/quiz.json', 'data/gym_ideas.json'):
+        items = load(bank, [])
+        for x in items:
+            if x['id'] == ep['topic_id']:
+                x['status'] = 'done'; x['video_id'] = vid
+        save(bank, items)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--dry-run', action='store_true')
@@ -146,27 +164,42 @@ def main():
     hist = load(HIST, {'episodes': []})
     today = now().strftime('%Y-%m-%d')
     left = CFG['schedule']['max_uploads_per_day'] - sum(1 for e in hist['episodes'] if (e.get('uploaded_at') or '').startswith(today))
-    yt = None
+    yt = yt_error = None
     if not a.dry_run:
         from . import youtube
-        yt = youtube.client()
-        post_pending_comments(yt, hist); save(HIST, hist)
+        try:
+            yt = youtube.client()
+        except (Exception, SystemExit) as e:             # dead token / API down: still build, the owner uploads by hand
+            traceback.print_exc(); yt_error = e
+        if yt:
+            post_pending_comments(yt, hist); save(HIST, hist)
     done_ids = {e['id'] for e in hist['episodes']}
     report = []
     for f, ep in due(a.id, a.file):
         if ep['id'] in done_ids:
             continue
+        rec = hist.get('handoff', {}).get(ep['id'])
+        if rec and not a.dry_run:                        # an earlier upload failed: did the owner upload it by hand?
+            try:
+                vid = handoff.find_manual(yt, hist, ep) if yt else None
+            except Exception as e:                       # cannot tell -> do not risk a second copy
+                report.append(f'❌ {ep["id"]}: کانال قابل بررسی نبود ({type(e).__name__})؛ اگر دستی آپلودش نکرده‌ای، لطفاً آپلود کن.'); continue
+            if vid:
+                finish(hist, f, ep, vid, rec['seconds'])
+                report.append(f'✅ {ep["id"]}: آپلود دستی تو پیدا شد -> https://youtu.be/{vid}'); continue
+            if not yt and rec['sent']:
+                report.append(f'❌ {ep["id"]}: اتصال YouTube قطع است؛ اگر هنوز دستی آپلودش نکرده‌ای، لطفاً آپلود کن ({handoff.local(ep)} ترکیه).'); continue
         if not a.dry_run and left <= 0:
             report.append(f'⏸ {ep["id"]}: daily upload cap reached, tomorrow'); break
         v = subprocess.run([sys.executable, str(ROOT / 'tools/validate.py'), '--no-style', str(f)], capture_output=True, text=True)
         if v.returncode != 0:
-            report.append(f'❌ {ep["id"]}: invalid\n{v.stdout[-800:]}'); continue
+            report.append(f'❌ {ep["id"]}: invalid\n{v.stdout[-800:]}{NO_VIDEO.format(handoff.local(ep)) if handoff.urgent(ep) else ""}'); continue
         out = WORK / ep['id']
         try:
             final, thumb, timeline, track, secs = build(ep, out)
         except Exception as e:
             traceback.print_exc()
-            report.append(f'❌ {ep["id"]}: build failed: {str(e)[:500]}')
+            report.append(f'❌ {ep["id"]}: build failed: {str(e)[:500]}{NO_VIDEO.format(handoff.local(ep)) if handoff.urgent(ep) else ""}')
             late = now() - dt.datetime.fromisoformat(ep['publish_at'].replace('Z', '+00:00'))
             if late > dt.timedelta(hours=24) and not a.dry_run:          # give up: park it so the queue keeps moving
                 (ROOT / 'failed').mkdir(exist_ok=True); shutil.move(str(f), ROOT / 'failed' / f.name)
@@ -177,29 +210,29 @@ def main():
             report.append(f'🧪 TEST (yüklenmedi / not uploaded): {ep["id"]} built OK, {secs // 60:.0f}:{secs % 60:02.0f} - video in the run artifacts'); continue
         from . import youtube
         title = ep['upload']['title'] + (' #Shorts' if ep['kind'] == 'short' and '#shorts' not in ep['upload']['title'].lower() else '')
-        vid = youtube.upload(yt, final, ep, title, desc, ep['upload']['tags'])
+        try:
+            if yt_error:
+                raise yt_error
+            vid = youtube.upload(yt, final, ep, title, desc, ep['upload']['tags'])
+        except (Exception, SystemExit) as e:
+            traceback.print_exc()
+            report.append(handoff.failed(hist, ep, e, secs, final, thumb, title, desc, ep['upload']['tags']))
+            save(HIST, hist); continue
         thumb_ok = youtube.set_thumb(yt, vid, thumb) if thumb else None
         try:
             youtube.add_to_playlist(yt, vid, ep.get('playlist') or ('exam' if ep['kind'] == 'long' else ep.get('short_type', 'gym')))
         except Exception as e:
             print('playlist failed', e)
-        pin = ep['upload']['pinned_comment'].replace('{LONG_URL}', long_url(ep, hist))
-        hist['episodes'].append({'id': ep['id'], 'kind': ep['kind'], 'topic_id': ep['topic_id'], 'title': ep['upload']['title'],
-                                 'video_id': vid, 'publish_at': ep['publish_at'], 'uploaded_at': now().isoformat(timespec='seconds'),
-                                 'seconds': round(secs, 1), 'music': track, 'thumb': thumb_ok, 'comment_pending': pin})
-        save(HIST, hist)
-        (ROOT / 'archive').mkdir(exist_ok=True); shutil.move(str(f), ROOT / 'archive' / f.name)
-        for bank in ('data/topics.json', 'data/quiz.json', 'data/gym_ideas.json'):
-            items = load(bank, [])
-            for x in items:
-                if x['id'] == ep['topic_id']:
-                    x['status'] = 'done'; x['video_id'] = vid
-            save(bank, items)
+        finish(hist, f, ep, vid, secs, track, thumb_ok)
         left -= 1
-        report.append(f'✅ {ep["id"]} -> https://youtu.be/{vid} (yayın {ep["publish_at"]})')
+        report.append(f'✅ {ep["id"]} -> https://youtu.be/{vid} (yayın {ep["publish_at"]})'
+                      + ('\n⚠️ این بار خودکار آپلود شد؛ دیگر دستی آپلودش نکن.' if rec and rec['sent'] else ''))
     q = len(list((ROOT / 'queue').glob('*.json')))
     if q < 3 and not a.dry_run:
         report.append(f'⚠️ queue has only {q} episodes left - the weekly writer must run')
+    gap = None if a.dry_run or a.id else handoff.missing_day(hist, [load(f) for f in (ROOT / 'queue').glob('*.json')])
+    if gap:
+        report.append(gap)
     if report:
         msg = 'Rez Fitlab\n' + '\n'.join(report); print(msg); notify.send(msg)
     else:
@@ -209,4 +242,8 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    try:
+        main()
+    except Exception as e:
+        notify.send(f'🚨 Rez Fitlab: publisher crashed ({type(e).__name__}: {str(e)[:300]})\nممکن است ویدیوی بعدی آپلود نشود.\n{handoff.run_url()}')
+        raise

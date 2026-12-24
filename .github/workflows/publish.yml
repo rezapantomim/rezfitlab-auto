@@ -52,6 +52,7 @@ jobs:
         run: npm ci && npx remotion browser ensure
 
       - name: Build and publish
+        id: publish
         env:
           YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -76,6 +77,18 @@ jobs:
             work/*/upload.json
           retention-days: 7
 
+      - name: Video files for a manual upload (when the automatic upload failed)
+        if: always() && steps.publish.outcome == 'failure'
+        uses: actions/upload-artifact@v5
+        with:
+          name: manual-upload-${{ github.run_number }}
+          path: |
+            work/*/final.mp4
+            work/*/thumb.jpg
+            work/*/upload.json
+          if-no-files-found: ignore
+          retention-days: 7
+
       - name: Save state (history, archive, queue)
         if: always() && !(github.event_name == 'workflow_dispatch' && inputs.dry_run)
         run: |
@@ -88,3 +101,14 @@ jobs:
           git diff --cached --quiet && { echo "nothing to save"; exit 0; }
           git commit -m "publish: $(date -u +%F) [skip ci]"
           for i in 1 2 3; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push && break; sleep 5; done
+
+      - name: Alert when the run broke outside the publisher (setup, time limit, state push)
+        if: (failure() || cancelled()) && steps.publish.outcome != 'failure'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          [ -z "$TELEGRAM_BOT_TOKEN" ] && exit 0
+          curl -sS -o /dev/null "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
+            --data-urlencode "text=🚨 Rez Fitlab: اجرای انتشار ناتمام ماند. اگر اجرای بعدی هم موفق نشود، آپلود دستی لازم است. ${RUN_URL}"

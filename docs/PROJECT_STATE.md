@@ -25,6 +25,11 @@
   GitHub dry runs green: S-20261129 (run 46040889859), L-20261201 (run 46041665218).
 
 ## Decisions
+- **Owner rule 2026-12-24: no day without a video.** Any upload problem (API error, quota/upload limit, dead token) -> tell the owner
+  at once; the owner uploads by hand. `pipeline/handoff.py`: <= 30 h before publish time (`schedule.manual_upload_hours`, default 30)
+  the video, title, description, tags and thumbnail go to Telegram (> 49 MB: run artifact `manual-upload-<n>`); earlier failures only
+  notify and are retried. Later runs recognise a hand-uploaded video by length (+-2 s) and never upload it twice. Also alerts: build
+  failure, broken run, nothing ready for the next 24 h. Not covered: GitHub cron not starting at all.
 - Decision 2026-12-08: stay at 2 long + 7 Shorts/week (owner). Scaling stays open; daily long ≈ 2.5x writing usage.
 - Fully automatic, no human review; writing on the owner's PC (Claude Code), render/upload on GitHub Actions.
 - Turkish, two audiences (gym-goers + instructor-exam candidates), two-layer long videos.
