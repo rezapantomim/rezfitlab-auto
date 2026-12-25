@@ -444,6 +444,32 @@
    "music": null,
    "thumb": null,
    "comment_pending": "Sen setlerini tükenişe kadar mı götürüyorsun, yoksa birkaç tekrar kala mı bırakıyorsun?"
+  },
+  {
+   "id": "S-20261226-akut-yanit-quiz",
+   "kind": "short",
+   "topic_id": "Q040",
+   "title": "Tek bir koşu seansında hangisi akut bir yanıttır?",
+   "video_id": "AgQte-rdkz8",
+   "publish_at": "2026-12-26T15:00:00Z",
+   "uploaded_at": "2026-12-25T12:19:37+00:00",
+   "seconds": 29.2,
+   "music": null,
+   "thumb": null,
+   "comment_pending": "Süre bitmeden doğru cevabı bulabildin mi? Bir tane de sen akut yanıt örneği yaz!"
+  },
+  {
+   "id": "L-20261226-akut-kronik-uyum",
+   "kind": "long",
+   "topic_id": "T19",
+   "title": "Akut Yanıt ve Kronik Uyum: Antrenmanın Etkisi Neden Hemen Görünmez?",
+   "video_id": "6TVQkkPg1TE",
+   "publish_at": "2026-12-26T17:00:00Z",
+   "uploaded_at": "2026-12-25T13:08:44+00:00",
+   "seconds": 627.8,
+   "music": null,
+   "thumb": true,
+   "comment_pending": "Sabah dinlenme nabzını hiç ölçtün mü? Bugünkü sonucunu yaz, bir ay sonra yeniden ölçüp karşılaştıralım!"
   }
  ]
 }

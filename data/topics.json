@@ -133,8 +133,9 @@
   ],
   "gym_angle": "ilerleme neden hemen görünmez",
   "order": 9,
-  "status": "queued",
-  "episode": "L-20261226-akut-kronik-uyum"
+  "status": "done",
+  "episode": "L-20261226-akut-kronik-uyum",
+  "video_id": "6TVQkkPg1TE"
  },
  {
   "id": "T14",
