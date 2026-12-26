@@ -100,8 +100,9 @@
  {
   "id": "G-adim-sayisi",
   "idea": "Günde 10.000 adım şart mı? Bilim ne diyor",
-  "status": "queued",
-  "episode": "S-20261227-gunluk-adim"
+  "status": "done",
+  "episode": "S-20261227-gunluk-adim",
+  "video_id": "q5wS6ocQnIQ"
  },
  {
   "id": "G-uyku-kas",
