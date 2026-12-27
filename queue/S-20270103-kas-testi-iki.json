@@ -1,0 +1,58 @@
+{
+ "id": "S-20270103-kas-testi-iki",
+ "kind": "short",
+ "short_type": "quiz",
+ "topic_id": "Q031",
+ "related_long_topic": "T14",
+ "publish_at": "2027-01-03T15:00:00Z",
+ "playlist": "quiz",
+ "upload": {
+  "title": "Manuel kas testinde 2 puan nasıl test edilir?",
+  "description": "Manuel kas testinde 2 puan için uzvun konumu neden değiştirilir? Yer çekiminin etkisini kaldırmanın mantığı ve cevabı bu Short'ta. 0'dan 5'e tüm puanlama uzun videoda: {LONG_URL}",
+  "tags": ["manuel kas testi", "kas gücü puanlama", "MRC skalası", "Oxford skalası", "yer çekimi elimine", "kas testi 2 puan", "fitness quiz", "fitness eğitmenliği", "fitness eğitmenliği sınavı", "EREPS"],
+  "hashtags": ["#fitnessquiz", "#fitnesseğitmeni", "#shorts"],
+  "pinned_comment": "Dirsek bükme dışında, yer çekimi kaldırılmış bir test pozisyonu örneği verebilir misin?"
+ },
+ "sources": [
+  {"title": "StatPearls (NCBI Bookshelf) — Muscle Strength Grading", "url": "https://www.ncbi.nlm.nih.gov/books/NBK436008/"}
+ ],
+ "quiz": {
+  "question": "Manuel kas testinde 2 puan nasıl test edilir?",
+  "options": ["Yer çekimine karşı, dirençsiz", "Yer çekimi kaldırılmış, tam hareket", "Orta dirence karşı hareket", "Hareketsiz, sadece kasılma"],
+  "answer": 1,
+  "explanation": "2 puanda uzuv, hareket yere paralel olacak şekilde konumlanır; yer çekimi etkisi kaldırılmışken tam hareket açıklığı görülür.",
+  "countdown_s": 4
+ },
+ "scenes": [
+  {
+   "title": "Soru",
+   "beats": [
+    {"text": "Manuel kas testinde iki puan nasıl test edilir?",
+     "visual": {"type": "image", "text": "İki puan nasıl?", "images": [
+      {"provider": "pixabay", "id": "8471966", "url": "https://pixabay.com/get/gd7cd3c5b14980a7d86e83fa3ee5e846d47187d73654bc2e58a928ad9c33afc38842299bc4155037f37edc6f5f03dd0540ca82b5fe2110aef3f8bb976eceb665e_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/arm-body-care-center-chiropractic-8471966/", "checked": "therapist in blue scrubs holding a young man's raised arm at the elbow and wrist in a bright clinic room, treatment table behind"}]},
+     "sfx": "impact"},
+    {"text": "Seçenekleri oku, süren başladı.",
+     "visual": {"type": "icons", "icons": [{"icon": "timer", "label": "Süre başladı"}]},
+     "sfx": "tick"}
+   ]
+  },
+  {
+   "title": "Cevap",
+   "beats": [
+    {"text": "Doğru cevap B: yer çekimi etkisi kaldırılmışken tam hareket açıklığı.",
+     "visual": {"type": "diagram", "name": "mmt_grades", "text": "2: yer çekimi yok", "params": {"highlight": 2}},
+     "sfx": "reveal"},
+    {"text": "Bunun için uzvun konumunu değiştirirsin; hareket yere paralel olur. Örneğin dirsek bükmede ön kol, masanın üstünde yatay kayar.",
+     "visual": {"type": "icons", "icons": [{"icon": "rotate", "label": "Konumu değiştir"}, {"icon": "minus", "label": "Yer çekimi yok"}]}},
+    {"text": "Aynı hareketi yer çekimine karşı tam yapabiliyorsa puan üçe çıkar. Detaylı anlatım kanalda.",
+     "visual": {"type": "image", "text": "Detaylı anlatım kanalda", "images": [
+      {"provider": "pixabay", "id": "8246973", "url": "https://pixabay.com/get/g8d62bc15030cae647d46e0e19e4096788201151fdd6e163db95a098c160fa0950c4d3fdc4dd8a762ca7b2fe47906c2728bca34dee0b50eea0a69860ea2687223_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/weight-dumbbell-strength-arm-force-8246973/", "checked": "close-up of a man's arm holding a dumbbell with the elbow bent, forearm raised against gravity, no face"}]},
+     "sfx": "pop"}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.0, "notes": [
+  "Exactly one correct option: MRC grade 2 = full range of motion with gravity eliminated (StatPearls: patient positioned so the movement is perpendicular to gravity, i.e. in the horizontal plane). A = grade 3, C = grade 4, D = grade 1.",
+  "Example (elbow flexion with forearm sliding on a table) is the standard gravity-minimised position; contrast to grade 3 included. Question written fresh because AHA item 31 text is corrupt."
+ ]}
+}

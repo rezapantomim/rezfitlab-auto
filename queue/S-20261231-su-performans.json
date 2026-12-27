@@ -1,0 +1,44 @@
+{
+ "id": "S-20261231-su-performans",
+ "kind": "short",
+ "short_type": "gym",
+ "topic_id": "G-su",
+ "publish_at": "2026-12-31T15:00:00Z",
+ "playlist": "gym",
+ "upload": {
+  "title": "Antrenmanda ne kadar su içmelisin? Tartı ile basit test",
+  "description": "Antrenmanda su içmek performansı nasıl etkiler? ACSM'ye göre amaç, terle vücut ağırlığının yüzde 2'sinden fazlasını kaybetmemek. Kendi ihtiyacını antrenman öncesi ve sonrası tartılarak nasıl bulacağını 30 saniyede anlatıyorum.",
+  "tags": ["antrenmanda su", "su içmek", "sıvı kaybı", "terleme", "performans", "hidrasyon", "antrenman sırasında su", "ACSM", "salon ipuçları", "fitness"],
+  "hashtags": ["#su", "#fitness", "#shorts"],
+  "pinned_comment": "Antrenmandan önce ve sonra hiç tartıldın mı? Fark kaç çıktı?"
+ },
+ "sources": [
+  {"title": "ACSM Position Stand (2007) — Exercise and fluid replacement, Med Sci Sports Exerc", "url": "https://pubmed.ncbi.nlm.nih.gov/17277604/"}
+ ],
+ "scenes": [
+  {
+   "title": "Su ve performans",
+   "beats": [
+    {"text": "Antrenmanın sonunda gücün düşüyorsa, sebep program değil, şişende kalan su olabilir.",
+     "visual": {"type": "image", "text": "Sebep su mu?", "images": [
+      {"provider": "pixabay", "id": "10208209", "url": "https://pixabay.com/get/gd8ad97fc2476463ed568df00fbd7c7a5e5cae39df3f66dd4656daa4b0c4f4560659f42bcedb2cf71e349ab6244067e1d8d245f1241c85303c053e701bd5a802f_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/sportswoman-sports-stadium-woman-10208209/", "checked": "smiling woman in a blue tank top drinking from a water bottle outdoors, trees blurred behind"}]},
+     "sfx": "impact"},
+    {"text": "Amerikan Spor Hekimliği Koleji'nin önerisi net: terle vücut ağırlığının yüzde ikisinden fazlasını kaybetme. Bu sınırın üstünde performans düşebilir.",
+     "visual": {"type": "icons", "icons": [{"icon": "water", "label": "Ter kaybı"}, {"icon": "down", "label": "%2 üstü: düşüş"}]}},
+    {"text": "Ama herkes aynı terlemez. Kendi ihtiyacını bulmanın yolu basit: antrenmandan önce ve sonra tartıl.",
+     "visual": {"type": "image", "text": "Önce ve sonra tartıl", "images": [
+      {"provider": "pixabay", "id": "3581502", "url": "https://pixabay.com/get/ge5b03dcc2c661fba513d87da6b27539df5d70759e53bbbfb99d581506394fd42f576fa0e759d0eb92431b4ddbcb0f1c972b36e56836f87c8ad3c99c40dfdaea6_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/black-and-white-human-chest-man-3581502/", "checked": "black-and-white close-up of a man's chest and shoulders in a tank top, sweat running down, face out of frame"}]}},
+    {"text": "Yetmiş kiloysan, sınırın yaklaşık bir buçuk kilo. Bu kadar eksik çıkıyorsan, bir sonraki seansta daha sık yudumla. Kilo alacak kadar da içme.",
+     "visual": {"type": "icons", "icons": [{"icon": "scale", "label": "70 kg: ~1,4 kg"}, {"icon": "plus", "label": "Daha sık yudum"}]}},
+    {"text": "Program iyi olabilir. Önce şişene bak.",
+     "visual": {"type": "image", "text": "Önce şişene bak", "images": [
+      {"provider": "pixabay", "id": "8592037", "url": "https://pixabay.com/get/g0c85f50c24bea653d71389f769249e6aab73a6455763a35dcc193914bd0ce2c2e7edae8a1c6fb9bfe61819f2058f02a0c18843e58e35205f2d1b39b4068656d9_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/asian-woman-gym-fitness-workout-8592037/", "checked": "woman sitting on the edge of a treadmill resting, hand on her head, tired, row of treadmills behind"}]},
+     "sfx": "pop"}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 7.9, "notes": [
+  "ACSM 2007 position stand: drink to prevent >2 % body-mass loss from water deficit to avoid compromised performance; individual sweat rates vary, estimate by weighing before/after; also warns against drinking beyond sweat loss (weight gain). 2 % of 70 kg = 1.4 kg, narrated as 'yaklaşık bir buçuk kilo'.",
+  "No medical claims; cue (weigh, sip more often, do not overdrink) is conservative. Loop line returns to the bottle."
+ ]}
+}

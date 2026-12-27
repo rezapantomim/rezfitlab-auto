@@ -1,0 +1,59 @@
+{
+ "id": "S-20261230-kas-testi-sifir",
+ "kind": "short",
+ "short_type": "quiz",
+ "topic_id": "Q029",
+ "related_long_topic": "T14",
+ "publish_at": "2026-12-30T15:00:00Z",
+ "playlist": "quiz",
+ "upload": {
+  "title": "Manuel kas testinde 0 puan ne anlama gelir?",
+  "description": "Manuel kas testinde 0 ile 1 puan sınavda en sık karıştırılan ikilidir. 0 puan tam olarak ne demek? Cevap ve ayrımı bu Short'ta. 0'dan 5'e tüm puanlama uzun videoda: {LONG_URL}",
+  "tags": ["manuel kas testi", "kas gücü puanlama", "MRC skalası", "kas testi 0 puan", "Oxford skalası", "kas gücü", "fitness quiz", "fitness eğitmenliği", "fitness eğitmenliği sınavı", "EREPS"],
+  "hashtags": ["#fitnessquiz", "#fitnesseğitmeni", "#shorts"],
+  "pinned_comment": "Süre bitmeden bildin mi? 1 puanı da kendi cümlenle tarif et!"
+ },
+ "sources": [
+  {"title": "StatPearls (NCBI Bookshelf) — Muscle Strength Grading", "url": "https://www.ncbi.nlm.nih.gov/books/NBK436008/"}
+ ],
+ "quiz": {
+  "question": "Manuel kas testinde 0 puan ne anlama gelir?",
+  "options": ["Hiç kasılma saptanmıyor", "Kasılma var, hareket yok", "Yer çekimsiz tam hareket", "Hafif dirence karşı hareket"],
+  "answer": 0,
+  "explanation": "0 puanda görülen ya da elle hissedilen hiçbir kasılma yoktur. Kasılma hissedilip eklem hareket etmiyorsa puan 1'dir.",
+  "countdown_s": 4
+ },
+ "scenes": [
+  {
+   "title": "Soru",
+   "beats": [
+    {"text": "Manuel kas testinde sıfır puan ne anlama gelir?",
+     "visual": {"type": "image", "text": "Sıfır puan?", "images": [
+      {"provider": "pixabay", "id": "8471966", "url": "https://pixabay.com/get/gd7cd3c5b14980a7d86e83fa3ee5e846d47187d73654bc2e58a928ad9c33afc38842299bc4155037f37edc6f5f03dd0540ca82b5fe2110aef3f8bb976eceb665e_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/arm-body-care-center-chiropractic-8471966/", "checked": "therapist in blue scrubs holding a young man's raised arm at the elbow and wrist in a bright clinic room, treatment table behind"}]},
+     "sfx": "impact"},
+    {"text": "Seçenekleri oku, süren başladı.",
+     "visual": {"type": "icons", "icons": [{"icon": "timer", "label": "Süre başladı"}]},
+     "sfx": "tick"}
+   ]
+  },
+  {
+   "title": "Cevap",
+   "beats": [
+    {"text": "Doğru cevap A: hiç kasılma saptanmıyor. Ne gözle görülen ne de elle hissedilen bir kasılma vardır.",
+     "visual": {"type": "image", "text": "Kasılma yok", "images": [
+      {"provider": "pixabay", "id": "10309879", "url": "https://pixabay.com/get/g2018e0d4283afe59a8561dd5a572f930374a54e3daa56aea13edcb022eb13d816be1e4bf3ef333d8ecb01192a2a7d81468ced903ed2a42ae6bc7741b8ae73c93_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/knee-orthopedics-therapy-pain-10309879/", "checked": "close-up of a clinician's hands resting on a seated patient's bare knee and thigh, examining by touch, no faces"}]},
+     "sfx": "reveal"},
+    {"text": "Tuzak şu: kasılma hissediliyor ama eklem hiç hareket etmiyorsa, puan sıfır değil, birdir.",
+     "visual": {"type": "diagram", "name": "mmt_grades", "text": "0 mı, 1 mi?", "params": {"highlight": 1}}},
+    {"text": "Sınavda bu ikisini karıştırma. Detaylı anlatım kanalda, manuel kas testi videosunda.",
+     "visual": {"type": "icons", "icons": [{"icon": "cross", "label": "0: kasılma yok"}, {"icon": "check", "label": "1: kasılma var"}], "images": [
+      {"provider": "pixabay", "id": "8471966", "url": "https://pixabay.com/get/gd7cd3c5b14980a7d86e83fa3ee5e846d47187d73654bc2e58a928ad9c33afc38842299bc4155037f37edc6f5f03dd0540ca82b5fe2110aef3f8bb976eceb665e_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/arm-body-care-center-chiropractic-8471966/", "checked": "therapist in blue scrubs holding a young man's raised arm at the elbow and wrist in a bright clinic room, treatment table behind"}]},
+     "sfx": "pop"}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.1, "notes": [
+  "Exactly one correct option: MRC/Oxford grade 0 = no detectable contraction (StatPearls Muscle Strength Grading); B = grade 1, C = grade 2, D = grade 4 range — each a different grade, so only A is correct.",
+  "Trap (palpable contraction without joint movement = 1) matches the source note for AHA item 29/30; wording written fresh."
+ ]}
+}

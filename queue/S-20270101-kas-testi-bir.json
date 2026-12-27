@@ -1,0 +1,58 @@
+{
+ "id": "S-20270101-kas-testi-bir",
+ "kind": "short",
+ "short_type": "quiz",
+ "topic_id": "Q030",
+ "related_long_topic": "T14",
+ "publish_at": "2027-01-01T15:00:00Z",
+ "playlist": "quiz",
+ "upload": {
+  "title": "Kasılma var ama eklem oynamıyor: kas testinde kaç puan?",
+  "description": "Kasılma elle hissediliyor ama eklem hiç hareket etmiyor. Manuel kas testinde bu kaç puandır? Cevap ve sınavdaki tuzak bu Short'ta. 0'dan 5'e tüm puanlama uzun videoda: {LONG_URL}",
+  "tags": ["manuel kas testi", "kas gücü puanlama", "MRC skalası", "Oxford skalası", "kas testi 1 puan", "kas gücü", "fitness quiz", "fitness eğitmenliği", "fitness eğitmenliği sınavı", "EREPS"],
+  "hashtags": ["#fitnessquiz", "#fitnesseğitmeni", "#shorts"],
+  "pinned_comment": "Hangi şıkkı seçtin? 0 ile 1 arasındaki farkı tek cümleyle yaz!"
+ },
+ "sources": [
+  {"title": "StatPearls (NCBI Bookshelf) — Muscle Strength Grading", "url": "https://www.ncbi.nlm.nih.gov/books/NBK436008/"}
+ ],
+ "quiz": {
+  "question": "Kasılma hissediliyor ama eklem hiç oynamıyor. Kas testinde kaç puan?",
+  "options": ["0 puan", "1 puan", "2 puan", "3 puan"],
+  "answer": 1,
+  "explanation": "1 puan: kasılma görülür ya da elle hissedilir ama eklemde hareket oluşmaz. Hiç kasılma yoksa 0 puandır.",
+  "countdown_s": 4
+ },
+ "scenes": [
+  {
+   "title": "Soru",
+   "beats": [
+    {"text": "Kasılma elle hissediliyor ama eklem hiç oynamıyor. Manuel kas testinde bu kaç puan?",
+     "visual": {"type": "image", "text": "Kaç puan?", "images": [
+      {"provider": "pixabay", "id": "10309879", "url": "https://pixabay.com/get/g2018e0d4283afe59a8561dd5a572f930374a54e3daa56aea13edcb022eb13d816be1e4bf3ef333d8ecb01192a2a7d81468ced903ed2a42ae6bc7741b8ae73c93_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/knee-orthopedics-therapy-pain-10309879/", "checked": "close-up of a clinician's hands resting on a seated patient's bare knee and thigh, examining by touch, no faces"}]},
+     "sfx": "impact"},
+    {"text": "Seçenekleri oku, süren başladı.",
+     "visual": {"type": "icons", "icons": [{"icon": "timer", "label": "Süre başladı"}]},
+     "sfx": "tick"}
+   ]
+  },
+  {
+   "title": "Cevap",
+   "beats": [
+    {"text": "Doğru cevap B: bir puan. Kasılma görülür ya da parmak uçlarınla hissedilir, ama eklemde hareket oluşmaz.",
+     "visual": {"type": "diagram", "name": "mmt_grades", "text": "1: iz kasılma", "params": {"highlight": 1}},
+     "sfx": "reveal"},
+    {"text": "Hiç kasılma yoksa sıfır. Yer çekimi ortadan kaldırılınca tam hareket varsa iki. Ölçüt, eklemin hareket edip etmemesi.",
+     "visual": {"type": "icons", "icons": [{"icon": "cross", "label": "0: kasılma yok"}, {"icon": "rotate", "label": "2: hareket var"}]}},
+    {"text": "Detaylı anlatım kanalda, manuel kas testi videosunda.",
+     "visual": {"type": "image", "text": "Detaylı anlatım kanalda", "images": [
+      {"provider": "pixabay", "id": "8471966", "url": "https://pixabay.com/get/gd7cd3c5b14980a7d86e83fa3ee5e846d47187d73654bc2e58a928ad9c33afc38842299bc4155037f37edc6f5f03dd0540ca82b5fe2110aef3f8bb976eceb665e_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/arm-body-care-center-chiropractic-8471966/", "checked": "therapist in blue scrubs holding a young man's raised arm at the elbow and wrist in a bright clinic room, treatment table behind"}]},
+     "sfx": "pop"}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.0, "notes": [
+  "Exactly one correct option: palpable/visible contraction without joint movement = grade 1 (trace) on the MRC/Oxford scale (StatPearls). 0, 2, 3 are the adjacent grades and each is clearly defined differently.",
+  "Addresses the AHA item 30 source note (key mentioned only visible contraction): narration includes 'görülür ya da hissedilir' and 'eklemde hareket yok'. Question written fresh."
+ ]}
+}

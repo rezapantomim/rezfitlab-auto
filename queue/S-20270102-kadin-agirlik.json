@@ -1,0 +1,45 @@
+{
+ "id": "S-20270102-kadin-agirlik",
+ "kind": "short",
+ "short_type": "gym",
+ "topic_id": "G-kadin-agirlik",
+ "publish_at": "2027-01-02T15:00:00Z",
+ "playlist": "gym",
+ "upload": {
+  "title": "Kadınlar ağırlık çalışınca iri mi görünür? Bilim ne diyor",
+  "description": "Kadınlar ağırlık çalışınca iri mi görünür? Araştırmalar kadınların ve erkeklerin kas kazanımının oransal olarak benzer olduğunu, ama mutlak artışın kadınlarda daha küçük kaldığını gösteriyor. Neden korkmaman gerektiği ve nereden başlayacağın, 30 saniyede.",
+  "tags": ["kadınlar ağırlık", "kadın ağırlık antrenmanı", "kadınlar kas yapar mı", "iri görünmek", "ağırlık çalışan kadın", "kuvvet antrenmanı", "direnç antrenmanı", "fitness efsaneleri", "salon ipuçları", "fitness"],
+  "hashtags": ["#kadınfitness", "#kuvvetantrenmanı", "#shorts"],
+  "pinned_comment": "Sen de bir zamanlar 'iri görünürüm' diye ağırlıktan kaçtın mı? Yaz bakalım!"
+ },
+ "sources": [
+  {"title": "Roberts, Nuckols & Krieger (2020), J Strength Cond Res — Sex differences in resistance training: a systematic review and meta-analysis", "url": "https://pubmed.ncbi.nlm.nih.gov/32218059/"},
+  {"title": "WHO — Physical activity fact sheet (muscle-strengthening activities on 2 or more days a week)", "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"}
+ ],
+ "scenes": [
+  {
+   "title": "İri görünür müsün?",
+   "beats": [
+    {"text": "Ağırlık kaldırırsam iri görünürüm. Bu cümle, salondaki en pahalı efsane olabilir.",
+     "visual": {"type": "image", "text": "İri mi görünürsün?", "images": [
+      {"provider": "pixabay", "id": "10624629", "url": "https://pixabay.com/get/g31c2967b2c68787fc0267a3e6dc55ff87502b70fef02217e6a527ddfa978d43e38c0cd534535e06ca3e398fe46ef0d46a278ad2d05408f1d64d5b3c72f4c4b1b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/deadlift-woman-lifting-10624629/", "checked": "woman standing tall holding a loaded barbell at hip height (deadlift lockout) in a bright home gym, side view, rack and window behind"}]},
+     "sfx": "impact"},
+    {"text": "Araştırmaları birleştiren bir analizde kadınlar ve erkekler, başlangıçlarına göre benzer oranda kas kazandı.",
+     "visual": {"type": "icons", "icons": [{"icon": "person", "label": "Kadın"}, {"icon": "person", "label": "Erkek"}, {"icon": "chart", "label": "Benzer oran"}]}},
+    {"text": "Ama kadınlar daha az kas kütlesiyle başlar ve testosteron düzeyleri çok daha düşüktür. Bu yüzden mutlak artış daha küçük kalır.",
+     "visual": {"type": "image", "text": "Mutlak artış küçük", "images": [
+      {"provider": "pixabay", "id": "5807825", "url": "https://pixabay.com/get/ga705a2f76d4dd58893e514e93eb58c361811e668faa66a1e5ba45ad6c17805ced1f6e62485e41c3bd80c495f3b8ca65a6315f18eab4ae8725f6d8298de747d1b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-exercise-workout-5807825/", "checked": "trainer standing next to a woman doing a dumbbell curl, guiding her arm, white background"}]}},
+    {"text": "İri görünmek yıllarca hedefli antrenman ve beslenme ister. Haftada iki ya da üç gün ağırlık çalışmak ise seni günlük hayatta da güçlendirir.",
+     "visual": {"type": "icons", "icons": [{"icon": "calendar", "label": "Haftada 2-3 gün"}, {"icon": "muscle", "label": "Daha güçlü"}]}},
+    {"text": "Ağırlık seni iri yapmaz. Güçlü yapar.",
+     "visual": {"type": "image", "text": "Güçlü yapar", "images": [
+      {"provider": "pixabay", "id": "3516208", "url": "https://pixabay.com/get/g703478b77fb5eb85c543a67adf14a7a73df4afb62a49ba5de9e67fa67dd19a5fbb5e667a2b1ce7752b5c81fd3c610cfbd8c0c7a2cc4fa11293e81408a4401cac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-lift-training-bodybuilding-3516208/", "checked": "woman in a barbell back squat inside a rack, side view, neutral back"}]},
+     "sfx": "pop"}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.0, "notes": [
+  "Roberts, Nuckols & Krieger 2020 (meta-analysis): no significant sex difference in relative hypertrophy; women start with less muscle mass, so absolute gains are smaller (also noted by later meta-analyses). Lower testosterone in women is textbook physiology; no number claimed. WHO recommends muscle-strengthening on ≥2 days/week.",
+  "No body shaming: 'iri' framed as a fear, not as bad; no aesthetic promises, only 'daha güçlü'. Loop-style closing line."
+ ]}
+}

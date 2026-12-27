@@ -1,0 +1,45 @@
+{
+ "id": "S-20261229-uyku-kas",
+ "kind": "short",
+ "short_type": "gym",
+ "topic_id": "G-uyku-kas",
+ "publish_at": "2026-12-29T15:00:00Z",
+ "playlist": "gym",
+ "upload": {
+  "title": "Uykusuz bir gece kas gelişimini yavaşlatır mı?",
+  "description": "Uykusuz bir gece kas gelişimini yavaşlatır mı? Küçük bir laboratuvar çalışmasında tek gece uykusuzluk kas protein sentezini yaklaşık yüzde 18 düşürdü. Kas salonda uyarılır, uykuda onarılır; 30 saniyede ne yapman gerektiği.",
+  "tags": ["uyku ve kas", "uykusuzluk", "kas gelişimi", "kas protein sentezi", "toparlanma", "uyku", "kas yapmak", "hipertrofi", "salon ipuçları", "fitness efsaneleri"],
+  "hashtags": ["#uyku", "#fitness", "#shorts"],
+  "pinned_comment": "Dün gece kaç saat uyudun? Dürüst ol ve yaz!"
+ },
+ "sources": [
+  {"title": "Lamon et al. (2021), Physiological Reports — The effect of acute sleep deprivation on skeletal muscle protein synthesis and the hormonal environment", "url": "https://pubmed.ncbi.nlm.nih.gov/33400856/"},
+  {"title": "CDC — About Sleep (how much sleep adults need)", "url": "https://www.cdc.gov/sleep/about/index.html"}
+ ],
+ "scenes": [
+  {
+   "title": "Uyku ve kas",
+   "beats": [
+    {"text": "Antrenmanın kusursuz, proteinin tamam. Ama dün gece neredeyse hiç uyumadıysan, kasın bunu fark eder.",
+     "visual": {"type": "image", "text": "Uykusuz gece?", "images": [
+      {"provider": "pixabay", "id": "650684", "url": "https://pixabay.com/get/g8eb727ec2f415edaad498ed4bb9169c063f6b4196acb67333c64b0dc985e2371613fbc922dc88abe8fb8c513fdaedfff7b79a673a460e92971143f0c6f3233e5_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/sleeping-time-man-bedroom-rest-650684/", "checked": "close-up of a young man asleep on his side, eyes closed, hand under his cheek, dark pillow"}]},
+     "sfx": "impact"},
+    {"text": "Küçük bir laboratuvar çalışmasında gençler bir gece hiç uyumadı. Ertesi gün kas protein sentezi yaklaşık yüzde on sekiz düşüktü.",
+     "visual": {"type": "icons", "icons": [{"icon": "sleep", "label": "Uykusuz gece"}, {"icon": "down", "label": "Sentez %18 düşük"}]}},
+    {"text": "Stres hormonu kortizol yükseldi, testosteron düştü. Yani kasın onarım ortamı bozuldu.",
+     "visual": {"type": "image", "text": "Onarım yavaşlar", "images": [
+      {"provider": "pixabay", "id": "8592037", "url": "https://pixabay.com/get/g0c85f50c24bea653d71389f769249e6aab73a6455763a35dcc193914bd0ce2c2e7edae8a1c6fb9bfe61819f2058f02a0c18843e58e35205f2d1b39b4068656d9_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/asian-woman-gym-fitness-workout-8592037/", "checked": "woman sitting on the edge of a treadmill resting, hand on her head, tired, row of treadmills behind"}]}},
+    {"text": "Kas salonda uyarılır, dinlenirken onarılır. O yüzden yetişkinler için önerilen en az yedi saati antrenman planının bir parçası say.",
+     "visual": {"type": "icons", "icons": [{"icon": "dumbbell", "label": "Salonda uyarı"}, {"icon": "sleep", "label": "En az 7 saat"}]}},
+    {"text": "Kusursuz antrenman, kötü uykuyla yarım kalır.",
+     "visual": {"type": "image", "text": "Uyku da antrenman", "images": [
+      {"provider": "pixabay", "id": "8246973", "url": "https://pixabay.com/get/g8d62bc15030cae647d46e0e19e4096788201151fdd6e163db95a098c160fa0950c4d3fdc4dd8a762ca7b2fe47906c2728bca34dee0b50eea0a69860ea2687223_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/weight-dumbbell-strength-arm-force-8246973/", "checked": "close-up of a man's arm doing a dumbbell biceps curl, navy t-shirt, dumbbell rack blurred behind, no face"}]},
+     "sfx": "pop"}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.0, "notes": [
+  "Lamon 2021 (13 young adults, randomized crossover): one night of total sleep deprivation lowered muscle protein synthesis by 18 %, raised cortisol (~21 %) and lowered testosterone (~24 %). Framed as 'küçük bir laboratuvar çalışması', no overgeneralisation; CDC recommends 7+ hours for adults.",
+  "Hook = surprising claim, mini turn (training fine, sleep missing), one actionable cue (≥7 h as part of the plan), loop line returns to 'kusursuz antrenman'. No medical advice."
+ ]}
+}

@@ -149,7 +149,8 @@
   ],
   "gym_angle": "güç seviyesini doğru okumak",
   "order": 10,
-  "status": "todo"
+  "status": "queued",
+  "episode": "L-20261229-manuel-kas-testi"
  },
  {
   "id": "T20",
@@ -167,7 +168,8 @@
   ],
   "gym_angle": "kavrama gücü genel sağlığın göstergesi",
   "order": 11,
-  "status": "todo"
+  "status": "queued",
+  "episode": "L-20270102-kavrama-kuvveti"
  },
  {
   "id": "T13",

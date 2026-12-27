@@ -1,0 +1,59 @@
+{
+ "id": "S-20261228-duvar-squat-aci",
+ "kind": "short",
+ "short_type": "quiz",
+ "topic_id": "Q049",
+ "related_long_topic": "T21",
+ "publish_at": "2026-12-28T15:00:00Z",
+ "playlist": "quiz",
+ "upload": {
+  "title": "Duvar squat testinde diz açısı kaç derece olmalı?",
+  "description": "Duvar squat testinde süreyi değil, önce açıyı doğru kurmalısın. Standart protokolde diz yaklaşık kaç derece olmalı ve neden önemli? Cevap bu Short'ta. Testin tüm adımları uzun videoda: {LONG_URL}",
+  "tags": ["duvar squat", "duvar squat testi", "wall sit", "diz açısı", "90 derece", "bacak dayanıklılığı", "fitness testi", "fitness quiz", "fitness eğitmenliği", "fitness eğitmenliği sınavı"],
+  "hashtags": ["#fitnessquiz", "#fitnesseğitmeni", "#shorts"],
+  "pinned_comment": "Duvar squatında açını hiç yandan çektirip kontrol ettin mi? Sonucunu yaz!"
+ },
+ "sources": [
+  {"title": "Topend Sports — Wall Squat Test", "url": "https://www.topendsports.com/testing/tests/wall-squat.htm"},
+  {"title": "BrianMac Sports Coach — Wall Squat Test", "url": "https://www.brianmac.co.uk/wallsquat.htm"}
+ ],
+ "quiz": {
+  "question": "Duvar squat testinde diz açısı kaç derece olmalı?",
+  "options": ["Yaklaşık 45 derece", "Yaklaşık 90 derece", "Yaklaşık 135 derece", "Açı fark etmez"],
+  "answer": 1,
+  "explanation": "Standart protokolde uyluk yere paralel, diz yaklaşık 90 derecedir; açı değişirse sonuçlar karşılaştırılamaz.",
+  "countdown_s": 4
+ },
+ "scenes": [
+  {
+   "title": "Soru",
+   "beats": [
+    {"text": "Duvar squat testinde diz açısı kaç derece olmalı?",
+     "visual": {"type": "image", "text": "Kaç derece?", "images": [
+      {"provider": "pixabay", "id": "3516208", "url": "https://pixabay.com/get/g703478b77fb5eb85c543a67adf14a7a73df4afb62a49ba5de9e67fa67dd19a5fbb5e667a2b1ce7752b5c81fd3c610cfbd8c0c7a2cc4fa11293e81408a4401cac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-lift-training-bodybuilding-3516208/", "checked": "woman in a barbell back squat inside a rack, side view, hips and knees bent"}]},
+     "sfx": "impact"},
+    {"text": "Seçenekleri oku, süren başladı.",
+     "visual": {"type": "icons", "icons": [{"icon": "timer", "label": "Süre başladı"}]},
+     "sfx": "tick"}
+   ]
+  },
+  {
+   "title": "Cevap",
+   "beats": [
+    {"text": "Doğru cevap B: yaklaşık doksan derece. Uyluğun yere paralel, dizin tam bir dik açı yapar.",
+     "visual": {"type": "diagram", "name": "joint_action", "text": "Diz: 90 derece", "params": {"from": 175, "to": 90, "label": "Uyluk yere paralel"}},
+     "sfx": "reveal"},
+    {"text": "Açıyı göz kararı değil, yandan çekilen bir fotoğrafla kontrol et. Biraz daha yukarıda durmak testi kolaylaştırır ve sonucu şişirir.",
+     "visual": {"type": "icons", "icons": [{"icon": "eye", "label": "Yandan kontrol"}, {"icon": "warning", "label": "Yüksek dur: kolay"}]}},
+    {"text": "Açı her testte aynı kalırsa, iki sonucu dürüstçe karşılaştırabilirsin. Detaylı anlatım kanalda, duvar squat testi videosunda.",
+     "visual": {"type": "image", "text": "Detaylı anlatım kanalda", "images": [
+      {"provider": "pixabay", "id": "5807825", "url": "https://pixabay.com/get/ga705a2f76d4dd58893e514e93eb58c361811e668faa66a1e5ba45ad6c17805ced1f6e62485e41c3bd80c495f3b8ca65a6315f18eab4ae8725f6d8298de747d1b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-exercise-workout-5807825/", "checked": "trainer standing next to a woman exercising, watching and guiding her form, white background"}]},
+     "sfx": "pop"}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.1, "notes": [
+  "Exactly one correct option: wall squat protocol (Topend Sports, BrianMac) has thighs parallel to the floor, knee and hip at about 90 degrees; 45 and 135 are plausible distractors, 'angle does not matter' is the common misconception.",
+  "Cue to check from a side photo matches the T21 long video; higher position = easier hold is a logical, conservative statement. Question written fresh, not from AHA text; title not used before."
+ ]}
+}

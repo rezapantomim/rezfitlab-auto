@@ -396,7 +396,8 @@
   ],
   "source_note": "Anahtardaki «kas gücü yok» ifadesi geniştir. Ölçüt saptanabilir kasılmanın olmamasıdır.",
   "long_topic": "T14",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20261230-kas-testi-sifir"
  },
  {
   "id": "Q030",
@@ -409,7 +410,8 @@
   ],
   "source_note": "Anahtar yalnız görünür kasılmayı anıyor. Hissedilebilen kasılmayı ve eklem hareketinin yokluğunu belirtmiyor.",
   "long_topic": "T14",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20270101-kas-testi-bir"
  },
  {
   "id": "Q031",
@@ -422,7 +424,8 @@
   ],
   "source_note": "Soru kökü, seçenek ve anahtar metni bozuk.",
   "long_topic": "T14",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20270103-kas-testi-iki"
  },
  {
   "id": "Q032",
@@ -664,7 +667,8 @@
   ],
   "source_note": "",
   "long_topic": "T21",
-  "status": "todo"
+  "status": "queued",
+  "episode": "S-20261228-duvar-squat-aci"
  },
  {
   "id": "Q050",

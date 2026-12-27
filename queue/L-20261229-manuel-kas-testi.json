@@ -1,0 +1,226 @@
+{
+ "id": "L-20261229-manuel-kas-testi",
+ "kind": "long",
+ "topic_id": "T14",
+ "publish_at": "2026-12-29T17:00:00Z",
+ "playlist": "exam",
+ "thumb_text": "Kasın Kaç Puan?",
+ "thumb_highlight": "Puan",
+ "thumb_pose": "portrait-gym",
+ "upload": {
+  "title": "Manuel kas testi: 0'dan 5'e kas gücü nasıl puanlanır?",
+  "description": "Manuel kas testi, kas gücünü sıfırdan beşe puanlayan ve fitness eğitmenliği sınavlarında en sık sorulan ölçeklerden biri. Bu videoda testin adımlarını (pozisyon, sabitleme, kırma testi, iki tarafı karşılaştırma), altı puanı tek tek ve sınavdaki 0-1 ve 2-3 tuzaklarını görüyorsun. Sonra bu bilginin salonda ne işe yaradığını konuşuyoruz: fizyoterapi raporunu okumak, yüksek puanların neden yanıltabileceği ve sağ-sol güç farkını tekrarlanabilir ölçümlerle takip etmek.\n\n{CHAPTERS}\n\nKaynaklar:\nStatPearls (NCBI Bookshelf) — Muscle Strength Grading: https://www.ncbi.nlm.nih.gov/books/NBK436008/\nBohannon (2005), Clinical Rehabilitation — Manual muscle testing: does it meet the standards of an adequate screening test?: https://scilit.com/publications/1c98f3f8c31ae1a8ead41679f7145b5e\nCuthbert & Goodheart (2007), Chiropractic & Osteopathy — On the reliability and validity of manual muscle testing: a literature review: https://pmc.ncbi.nlm.nih.gov/articles/PMC1847521/\n\n#fitnesseğitmeni #antrenmanbilimi #kasgücü",
+  "tags": ["manuel kas testi", "kas gücü puanlama", "MRC skalası", "Oxford skalası", "kas testi", "kas gücü testi", "0-5 kas gücü", "yer çekimi elimine", "kırma testi", "fizyoterapi", "kas gücü değerlendirme", "fitness eğitmenliği", "fitness eğitmenliği sınavı", "antrenman bilimi", "EREPS", "asimetri", "manual muscle testing"],
+  "hashtags": ["#fitnesseğitmeni", "#antrenmanbilimi", "#kasgücü"],
+  "pinned_comment": "Sağ ve sol tarafın arasında belirgin bir güç farkı fark ettin mi? Hangi harekette? Yaz, birlikte bakalım!"
+ },
+ "sources": [
+  {"title": "StatPearls (NCBI Bookshelf) — Muscle Strength Grading", "url": "https://www.ncbi.nlm.nih.gov/books/NBK436008/"},
+  {"title": "Bohannon (2005), Clinical Rehabilitation 19(6):662-667 — Manual muscle testing: does it meet the standards of an adequate screening test?", "url": "https://scilit.com/publications/1c98f3f8c31ae1a8ead41679f7145b5e"},
+  {"title": "Cuthbert & Goodheart (2007), Chiropractic & Osteopathy — On the reliability and validity of manual muscle testing: a literature review", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1847521/"}
+ ],
+ "scenes": [
+  {
+   "title": "Kasın kaç puan?",
+   "layer": "hook",
+   "beats": [
+    {"text": "Bir fizyoterapist kolunu tutuyor ve sadece 'it' diyor. Birkaç saniye sonra kâğıda tek bir rakam yazıyor: dört. Peki o rakam ne anlatıyor ve neden beş değil?",
+     "visual": {"type": "image", "text": "Neden beş değil?", "images": [
+      {"provider": "pixabay", "id": "8471966", "url": "https://pixabay.com/get/gd7cd3c5b14980a7d86e83fa3ee5e846d47187d73654bc2e58a928ad9c33afc38842299bc4155037f37edc6f5f03dd0540ca82b5fe2110aef3f8bb976eceb665e_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/arm-body-care-center-chiropractic-8471966/", "checked": "therapist in blue scrubs holding a young man's raised arm at the elbow and wrist in a bright clinic room, treatment table behind"}]},
+     "sfx": "impact"},
+    {"text": "Bu rakam, manuel kas testinin puanıdır. Sıfırdan beşe uzanan bu ölçek, kliniklerde her gün kullanılır ve fitness eğitmenliği sınavlarında en çok sorulan konulardan biridir.",
+     "visual": {"type": "icons", "icons": [{"icon": "question", "label": "Kaç puan?"}, {"icon": "chart", "label": "Sıfırdan beşe"}]}},
+    {"text": "Sınavdaki tuzak hep aynı yerdedir: bir puanı sıfırla, iki puanı üçle karıştırmak. Tanımdaki tek bir kelimeyi kaçırırsan yanlış şıkkı işaretlersin.",
+     "visual": {"type": "diagram", "name": "mmt_grades", "text": "Tuzak nerede?"}},
+    {"text": "Salonda da işine yarar. Bir danışanın sakatlık sonrası elinde bir raporla gelirse, o rakamları okuyabilmen gerekir. Testin neyi ölçemediğini bilmen ise daha da önemlidir, çünkü güçlü görünen bir danışanda bile iki taraf arasında gizli bir fark olabilir.",
+     "visual": {"type": "image", "text": "Raporu oku", "images": [
+      {"provider": "pixabay", "id": "5807825", "url": "https://pixabay.com/get/ga705a2f76d4dd58893e514e93eb58c361811e668faa66a1e5ba45ad6c17805ced1f6e62485e41c3bd80c495f3b8ca65a6315f18eab4ae8725f6d8298de747d1b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-exercise-workout-5807825/", "checked": "trainer standing next to a woman doing a dumbbell curl, guiding her arm, white background"}]}},
+    {"text": "Bu videoda önce testin nasıl yapıldığını, sonra altı puanı tek tek göreceğiz. En sonunda da bu bilginin salonda neyi değiştirdiğini konuşacağız.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "10309879", "url": "https://pixabay.com/get/g2018e0d4283afe59a8561dd5a572f930374a54e3daa56aea13edcb022eb13d816be1e4bf3ef333d8ecb01192a2a7d81468ced903ed2a42ae6bc7741b8ae73c93_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/knee-orthopedics-therapy-pain-10309879/", "checked": "close-up of a clinician's hands resting on a seated patient's bare knee and thigh, examining by touch, no faces", "caption": "Test"},
+      {"provider": "pixabay", "id": "3516208", "url": "https://pixabay.com/get/g703478b77fb5eb85c543a67adf14a7a73df4afb62a49ba5de9e67fa67dd19a5fbb5e667a2b1ce7752b5c81fd3c610cfbd8c0c7a2cc4fa11293e81408a4401cac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-lift-training-bodybuilding-3516208/", "checked": "woman in a barbell back squat inside a rack, side view, neutral back", "caption": "Salon"}]},
+     "sfx": "whoosh"}
+   ]
+  },
+  {
+   "title": "Manuel kas testi nasıl yapılır?",
+   "layer": "exam",
+   "beats": [
+    {"text": "Önce tanım. Manuel kas testi, bir kasın ya da kas grubunun gücünü, değerlendiren kişinin elleri ve gözlemiyle puanlamasıdır. Cihaz gerekmez; bu yüzden hızlıdır ve her yerde uygulanabilir.",
+     "visual": {"type": "keyword", "text": "Manuel kas testi", "highlight": "Manuel", "icon": "muscle", "images": [
+      {"provider": "pixabay", "id": "8471966", "url": "https://pixabay.com/get/gd7cd3c5b14980a7d86e83fa3ee5e846d47187d73654bc2e58a928ad9c33afc38842299bc4155037f37edc6f5f03dd0540ca82b5fe2110aef3f8bb976eceb665e_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/arm-body-care-center-chiropractic-8471966/", "checked": "therapist in blue scrubs holding a young man's raised arm at the elbow and wrist in a bright clinic room, treatment table behind"}]},
+     "sfx": "pop"},
+    {"text": "En yaygın kullanılan ölçek, İngiltere Tıbbi Araştırma Konseyi'nin adını taşıyan MRC ölçeğidir. Kitaplarda Oxford ölçeği olarak da geçer. Sonuç, değerlendirenin deneyimine de bağlıdır. Puanlar sıfırdan beşe kadar altı basamaktır.",
+     "visual": {"type": "diagram", "name": "mmt_grades", "text": "MRC ölçeği"}},
+    {"text": "Test belli bir sırayla yapılır. Önce kişiyi doğru pozisyona alırsın. Sonra test edilen eklemin üstündeki bölümü sabitlersin; örneğin dirsek testinde üst kolu elinle desteklersin.",
+     "visual": {"type": "icons", "icons": [{"icon": "person", "label": "Pozisyon"}, {"icon": "shield", "label": "Sabitle"}]}},
+    {"text": "Sabitlemenin amacı, kişinin başka kaslarla telafi etmesini önlemektir. Omuz testinde gövdesini yana yatırırsa, ölçtüğün şey artık o kas değildir.",
+     "visual": {"type": "image", "text": "Önce sabitle", "images": [
+      {"provider": "pixabay", "id": "10608858", "url": "https://pixabay.com/get/g00afd31bd6e03f34374c569295007b88a2a041495fc133a1809c59dde95ce5c787dbf79088e8b1861c08d005303b1157930ca614a0b126017ecf84fd9786e556_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/physiotherapy-chiropractic-back-pain-10608858/", "checked": "clinician's two hands placed on the lower back of a seated woman in a grey t-shirt, examining by touch, bright clinic, faces out of frame"}]}},
+    {"text": "Sonra kişiden hareketi yapmasını istersin ve hareket açıklığını izlersin. Gerekirse kasın üstüne parmak uçlarınla dokunur, kasılmayı hissetmeye çalışırsın.",
+     "visual": {"type": "icons", "icons": [{"icon": "eye", "label": "İzle"}, {"icon": "target", "label": "Dokun, hisset"}]}},
+    {"text": "Yüksek puanlarda direnç eklenir. Yaygın yöntemlerden biri kırma testidir: kişi pozisyonu tutar, sen de direnci yavaş yavaş artırarak bu pozisyonu bozmaya çalışırsın.",
+     "visual": {"type": "image", "text": "Kırma testi", "images": [
+      {"provider": "pixabay", "id": "8471966", "url": "https://pixabay.com/get/gd7cd3c5b14980a7d86e83fa3ee5e846d47187d73654bc2e58a928ad9c33afc38842299bc4155037f37edc6f5f03dd0540ca82b5fe2110aef3f8bb976eceb665e_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/arm-body-care-center-chiropractic-8471966/", "checked": "therapist in blue scrubs holding a young man's raised arm at the elbow and wrist in a bright clinic room, treatment table behind"}]}},
+    {"text": "Son kural: her zaman iki tarafı karşılaştır. Sağ ve sol aynı pozisyonda, aynı şekilde test edilir. Kayda puanla birlikte kasın adını ve tarafı da yazarsın.",
+     "visual": {"type": "icons", "icons": [{"icon": "rotate", "label": "Sağ ve sol"}, {"icon": "check", "label": "Kas ve taraf"}]}}
+   ]
+  },
+  {
+   "title": "Sıfır, bir, iki: hareketin eşiği",
+   "layer": "exam",
+   "beats": [
+    {"text": "Şimdi puanlara geçelim. Sıfır puan: kasılma yok. Ne gözle görülen ne de parmak uçlarınla hissedilen herhangi bir kasılma saptanabilir.",
+     "visual": {"type": "image", "text": "0: kasılma yok", "images": [
+      {"provider": "pixabay", "id": "10309879", "url": "https://pixabay.com/get/g2018e0d4283afe59a8561dd5a572f930374a54e3daa56aea13edcb022eb13d816be1e4bf3ef333d8ecb01192a2a7d81468ced903ed2a42ae6bc7741b8ae73c93_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/knee-orthopedics-therapy-pain-10309879/", "checked": "close-up of a clinician's hands resting on a seated patient's bare knee and thigh, examining by touch, no faces"}]},
+     "sfx": "reveal"},
+    {"text": "Bir puan: kasılma var, hareket yok. Kasın gerildiğini görürsün ya da hissedersin, ama eklemde hiçbir hareket oluşmaz. Buna iz kasılma da denir.",
+     "visual": {"type": "diagram", "name": "mmt_grades", "text": "1: iz kasılma", "params": {"highlight": 1}},
+     "sfx": "tick"},
+    {"text": "Sınavın en sevdiği tuzak buradadır. Şıkta 'kas gücü yok' yazabilir. Ama kasılma hissediliyorsa puan sıfır değil, birdir. Ölçüt, saptanabilir bir kasılmanın olup olmamasıdır.",
+     "visual": {"type": "icons", "icons": [{"icon": "cross", "label": "0: hiç yok"}, {"icon": "check", "label": "1: hissedilir"}]}},
+    {"text": "İki puan: yer çekiminin etkisi kaldırılmışken tam hareket açıklığı. Kas, eklemi tüm açıklıkta hareket ettirebilir, ama yer çekimine karşı kaldıramaz.",
+     "visual": {"type": "diagram", "name": "mmt_grades", "text": "2: yer çekimi yok", "params": {"highlight": 2}}},
+    {"text": "Yer çekimini nasıl kaldırırsın? Uzvun konumunu değiştirirsin, böylece hareket yere paralel olur. Dirsek bükmede ön kolu masanın üstüne koyarsın; ön kol masada yatay kayar.",
+     "visual": {"type": "icons", "icons": [{"icon": "rotate", "label": "Konumu değiştir"}, {"icon": "minus", "label": "Yer çekimi yok"}]}},
+    {"text": "Neden konumu değiştiriyoruz? Çünkü yer çekimi, zayıf bir kas için ek bir yüktür. Bu yükü kaldırdığında, kasın hareketi tamamlayıp tamamlayamadığını adil bir şekilde görürsün.",
+     "visual": {"type": "image", "text": "Önce yükü kaldır", "images": [
+      {"provider": "pixabay", "id": "5807825", "url": "https://pixabay.com/get/ga705a2f76d4dd58893e514e93eb58c361811e668faa66a1e5ba45ad6c17805ced1f6e62485e41c3bd80c495f3b8ca65a6315f18eab4ae8725f6d8298de747d1b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-exercise-workout-5807825/", "checked": "trainer standing next to a woman doing a dumbbell curl, supporting and guiding her arm, white background"}]}}
+   ]
+  },
+  {
+   "title": "Üç, dört, beş: yer çekimi ve direnç",
+   "layer": "exam",
+   "beats": [
+    {"text": "Üç puan, ölçeğin dönüm noktasıdır. Kas, eklemi yer çekimine karşı tam açıklıkta hareket ettirir, ama sen ek bir direnç uygulamazsın.",
+     "visual": {"type": "diagram", "name": "mmt_grades", "text": "3: yer çekimine karşı", "params": {"highlight": 3}},
+     "sfx": "reveal"},
+    {"text": "Dirsek bükmede bu, kol yanda dururken ön kolu tam olarak yukarı kaldırabilmek demektir. Elde ağırlık yok, sadece kolun kendi ağırlığı var.",
+     "visual": {"type": "icons", "icons": [{"icon": "up", "label": "Tam yukarı"}, {"icon": "minus", "label": "Ek direnç yok"}]}},
+    {"text": "Dört puan: yer çekimine karşı tam hareket ve orta düzeyde dirence karşı koyabilme. Kişi pozisyonu tutar, ama güçlü bir dirençte sonunda pes eder.",
+     "visual": {"type": "image", "text": "4: orta direnç", "images": [
+      {"provider": "pixabay", "id": "2260736", "url": "https://pixabay.com/get/g66431e8b1facdb9d867f54aa47d11e99affc87c42dd4caa2660885692adcf22a4475509dbb6485e31324ffddd49c65548634fb5e64aa431dabe59c02755ba8cc_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-personal-trainer-fitness-2260736/", "checked": "top view: woman lying on a bench pressing two dumbbells while a trainer in a blue shirt stands over her, spotting"}]}},
+    {"text": "Beş puan: normal güç. Kas, yer çekimine karşı tam hareketi yapar ve değerlendirenin uygulayabildiği en güçlü dirence karşı pozisyonu korur.",
+     "visual": {"type": "diagram", "name": "mmt_grades", "text": "5: normal güç", "params": {"highlight": 5}}},
+    {"text": "Bazı kaynaklar arada artı ve eksi işaretleri de kullanır, örneğin dört artı ya da üç eksi. Ama sınavda ana ölçek, sıfırdan beşe uzanan altı basamaktır.",
+     "visual": {"type": "icons", "icons": [{"icon": "plus", "label": "Dört artı"}, {"icon": "minus", "label": "Üç eksi"}]}},
+    {"text": "Şimdi bütün ölçeği iki soruyla özetleyelim. Birinci soru: eklem hareket ediyor mu? Hayırsa puan sıfır ya da birdir. Evetse iki ya da üstündedir.",
+     "visual": {"type": "diagram", "name": "timeline", "text": "İki soru", "params": {"points": [{"t": "Hareket yok", "label": "0-1"}, {"t": "Yer çekimsiz", "label": "2"}, {"t": "Yer çekimine karşı", "label": "3"}, {"t": "Dirence karşı", "label": "4-5"}]}}},
+    {"text": "İkinci soru: yer çekimine karşı tam açıklık var mı? Yoksa iki, varsa en az üç. Direnç eklendiğinde dört ile beşi ayıran şey, kişinin ne kadar direnci tolere ettiğidir.",
+     "visual": {"type": "icons", "icons": [{"icon": "question", "label": "Yer çekimine karşı?"}, {"icon": "up", "label": "Sonra direnç"}]}},
+    {"text": "Bir tuzak daha: uzvu doğru sabitlemezsen, kişi başka kasları devreye sokar ve puan olduğundan yüksek çıkar. Yanlış sabitleme, yanlış puan demektir.",
+     "visual": {"type": "image", "text": "Sabitleme şart", "images": [
+      {"provider": "pixabay", "id": "10608858", "url": "https://pixabay.com/get/g00afd31bd6e03f34374c569295007b88a2a041495fc133a1809c59dde95ce5c787dbf79088e8b1861c08d005303b1157930ca614a0b126017ecf84fd9786e556_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/physiotherapy-chiropractic-back-pain-10608858/", "checked": "clinician's two hands placed on the lower back of a seated woman in a grey t-shirt, examining by touch, bright clinic, faces out of frame"}]}}
+   ]
+  },
+  {
+   "title": "Tek hareket, altı puan: dirsek bükme",
+   "layer": "exam",
+   "beats": [
+    {"text": "Şimdi ölçeği tek bir hareket üzerinden baştan sona yürüyelim: dirsek bükme, yani ön kolun yukarı kalkması. Biceps'in de görev aldığı bu hareket, sınavda en sık kullanılan örneklerden biridir.",
+     "visual": {"type": "image", "text": "Örnek: dirsek bükme", "images": [
+      {"provider": "pixabay", "id": "2793007", "url": "https://pixabay.com/get/g7bb6eeaa2f661bcde10da771be2a5b781b76a59bd30af147c8a789f22d74fdcd452cc4d7db360aadf74ecea5fce3d904a899b54d20913b023d98f2071e7c8de4_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-sport-fitness-biceps-arms-2793007/", "checked": "man in a white t-shirt doing a standing dumbbell curl in a gym, side view, elbow at his side, forearm raised"}]},
+     "sfx": "whoosh"},
+    {"text": "Önce kişi rahat bir pozisyona alınır, sen de üst kolunu elinle sabitlersin. Kişi hiç kasılma oluşturamıyorsa ve sen de biceps'in üstünde hiçbir şey hissetmiyorsan, puan sıfırdır.",
+     "visual": {"type": "icons", "icons": [{"icon": "shield", "label": "Üst kolu sabitle"}, {"icon": "cross", "label": "Hiçbir şey: 0"}]}},
+    {"text": "Parmak uçlarının altında biceps'in gerildiğini hissediyor ama ön kolun hiç kıpırdamadığını görüyorsan, puan birdir. Kasılma var, hareket yok.",
+     "visual": {"type": "image", "text": "Hissediyorsan: 1", "images": [
+      {"provider": "pixabay", "id": "10608858", "url": "https://pixabay.com/get/g00afd31bd6e03f34374c569295007b88a2a041495fc133a1809c59dde95ce5c787dbf79088e8b1861c08d005303b1157930ca614a0b126017ecf84fd9786e556_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/physiotherapy-chiropractic-back-pain-10608858/", "checked": "clinician's two hands placed on the lower back of a seated woman in a grey t-shirt, examining by touch, bright clinic, faces out of frame"}]}},
+    {"text": "Şimdi kolu masaya yatırırsın; ön kol masanın üstünde yatay kayar. Bu pozisyonda dirseğini tam bükebiliyorsa puan ikidir. Hareket yarıda kalıyorsa, bazı kaynaklar bunu iki eksi olarak yazar.",
+     "visual": {"type": "icons", "icons": [{"icon": "rotate", "label": "Masada yatay"}, {"icon": "check", "label": "Tam hareket: 2"}]}},
+    {"text": "Ardından kişi dik oturur ve ön kolunu yer çekimine karşı, omzuna doğru tam olarak kaldırır. Ek direnç yoksa ve hareket tamamsa puan üçtür.",
+     "visual": {"type": "diagram", "name": "joint_action", "text": "Yer çekimine karşı: 3", "params": {"from": 175, "to": 45, "label": "Dirsek bükme"}}},
+    {"text": "Son olarak bileğin hemen üstünden aşağı doğru direnç uygularsın. Kişi orta bir direnci tutup güçlü dirençte bırakıyorsa dört; en güçlü direncine rağmen pozisyonu koruyorsa beş.",
+     "visual": {"type": "icons", "icons": [{"icon": "down", "label": "Direnç uygula"}, {"icon": "up", "label": "Tutarsa: 5"}]}},
+    {"text": "Gördüğün gibi her puan, bir öncekinin üstüne bir koşul ekler: önce kasılma, sonra hareket, sonra yer çekimi, en sonunda direnç. Bu sırayı bilirsen tabloyu ezberlemen gerekmez.",
+     "visual": {"type": "diagram", "name": "timeline", "text": "Her basamak bir koşul", "params": {"points": [{"t": "Kasılma", "label": "1"}, {"t": "Hareket", "label": "2"}, {"t": "Yer çekimi", "label": "3"}, {"t": "Direnç", "label": "4-5"}]}}}
+   ]
+  },
+  {
+   "title": "Salonda: rapordaki rakamı doğru oku",
+   "layer": "gym",
+   "beats": [
+    {"text": "Şimdi salona geçelim. Fitness eğitmeni olarak kas testiyle tanı koymazsın; bu bir sağlık uzmanının işidir. Ama bu dili bilmek, danışanını doğru yönlendirmeni sağlar.",
+     "visual": {"type": "image", "text": "Tanı senin işin değil", "images": [
+      {"provider": "pixabay", "id": "8626304", "url": "https://pixabay.com/get/g9d50888e6d3006854087c233c7cfad2fbeae6ab0b27d1e7444d1aecd08c99575abacfda91d2443d67b2855f7ad28795d87f89db26187457bf9332984a4bf67c7_1280.png", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/physiotherapy-physiology-physio-8626304/", "checked": "female trainer kneeling beside an older woman seated on a green exercise ball, both holding a green resistance band overhead, bright gym with dumbbells behind"}]},
+     "sfx": "whoosh"},
+    {"text": "Diyelim bir danışan, diz ameliyatı sonrası fizyoterapiden geliyor. Raporunda, dizi düzleştiren kas grubu için üç puan yazıyor. Bu sana ne anlatır?",
+     "visual": {"type": "icons", "icons": [{"icon": "person", "label": "Danışan"}, {"icon": "chart", "label": "Raporda: 3"}]}},
+    {"text": "Üç puan, bacağını yer çekimine karşı düzleştirebildiği ama direnç eklenince zorlandığı anlamına gelir. Yani ağır bir leg extension ya da squat için henüz hazır olmayabilir.",
+     "visual": {"type": "image", "text": "Henüz ağır değil", "images": [
+      {"provider": "pixabay", "id": "7200528", "url": "https://pixabay.com/get/g684ac025331f9c6e00bc12abddb0b2e61244b785652e98236f4dde515752fac8128bc5848be76c55a1c0dad400895b8b9f13a4b96aadc9a4748366b8f3d050ac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-leg-day-exercise-fitness-7200528/", "checked": "woman seated on a leg extension machine, shins under the roller pad, bright gym"}]}},
+    {"text": "Böyle bir durumda programı tek başına kurgulamazsın. Fizyoterapistin önerdiği sınırlar içinde, onun onayıyla ilerlersin. Ağrı ya da şişlik varsa danışanı bir sağlık uzmanına yönlendir.",
+     "visual": {"type": "icons", "icons": [{"icon": "shield", "label": "Onayla ilerle"}, {"icon": "warning", "label": "Ağrı: uzmana"}]}},
+    {"text": "İkinci önemli nokta: manuel kas testi, yüksek puanlarda kaba bir araçtır. Dört ile beş arasındaki fark, büyük ölçüde değerlendirenin yorumuna ve kendi gücüne bağlıdır.",
+     "visual": {"type": "image", "text": "Dört mü, beş mi?", "images": [
+      {"provider": "pixabay", "id": "2793007", "url": "https://pixabay.com/get/g7bb6eeaa2f661bcde10da771be2a5b781b76a59bd30af147c8a789f22d74fdcd452cc4d7db360aadf74ecea5fce3d904a899b54d20913b023d98f2071e7c8de4_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-sport-fitness-biceps-arms-2793007/", "checked": "man in a white t-shirt doing a standing dumbbell curl in a gym, side view, elbow at his side"}]}},
+    {"text": "Bir araştırmada diz açma gücü elle test edildi ve el dinamometresiyle karşılaştırıldı. Elle test, gerçek güç farklarının önemli bir kısmını kaçırdı; duyarlılığı yüzde yetmiş beşi hiç geçmedi.",
+     "visual": {"type": "stat", "value": "%75", "label": "En fazla duyarlılık", "images": [
+      {"provider": "pixabay", "id": "10309879", "url": "https://pixabay.com/get/g2018e0d4283afe59a8561dd5a572f930374a54e3daa56aea13edcb022eb13d816be1e4bf3ef333d8ecb01192a2a7d81468ced903ed2a42ae6bc7741b8ae73c93_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/knee-orthopedics-therapy-pain-10309879/", "checked": "close-up of a clinician's hands resting on a seated patient's bare knee and thigh, examining by touch, no faces"}]},
+     "sfx": "tick"},
+    {"text": "Yani bir sporcunun beş üzerinden beş alması, iki bacağının eşit güçte olduğunu garanti etmez. Güçlü insanlarda farklar, ancak ölçülebilir bir testle ortaya çıkar.",
+     "visual": {"type": "icons", "icons": [{"icon": "check", "label": "Beşte beş"}, {"icon": "question", "label": "Eşit mi?"}]}},
+    {"text": "Salonda bunun karşılığı basit: güç seviyesini tahminle değil, tekrarlanabilir ölçümlerle oku. Aynı harekette, aynı tekrar sayısında kaldırdığın ağırlığı not et.",
+     "visual": {"type": "image", "text": "Ölç ve not et", "images": [
+      {"provider": "pixabay", "id": "1851096", "url": "https://pixabay.com/get/g8dd0f3ae74e24e34e37ccf68fa904661656617cf84b4f4cca5d5b9ec250033c778043db569e1c398d6d500ff1fcf9d5556cca0064d8543ba9dccb421d741871b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/fountain-pen-note-notebook-page-1851096/", "checked": "open spiral notebook with blank lined page and a fountain pen on a dark wooden table"}]}}
+   ]
+  },
+  {
+   "title": "Sağ ve sol: farkı erken yakala",
+   "layer": "gym",
+   "beats": [
+    {"text": "Kas testinden salona taşıyabileceğin en değerli fikir, iki tarafı karşılaştırmaktır. Tek taraflı hareketler bu karşılaştırmayı sana her antrenmanda ücretsiz olarak sunar.",
+     "visual": {"type": "image", "text": "Sağ ve sol", "images": [
+      {"provider": "pixabay", "id": "2699780", "url": "https://pixabay.com/get/g45285e0d1c8e6c118eeeef8631d172185f49ac01407467eb26714ebf9f8e758df1062b6dde08eb5e6c90b8a303dbbac500ad69927820795e5275f65941a75c12_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/young-woman-girl-athletic-nature-2699780/", "checked": "woman in a forward lunge by a river, side view, front knee bent, both feet on the ground"}]},
+     "sfx": "whoosh"},
+    {"text": "Örneğin tek bacak leg press ya da tek kol dumbbell row yaparken, iki tarafın aynı ağırlıkla kaç tekrar yaptığını yaz. Belirgin ve süren bir fark varsa, zayıf taraftan başla.",
+     "visual": {"type": "icons", "icons": [{"icon": "rotate", "label": "İki taraf"}, {"icon": "target", "label": "Zayıftan başla"}]}},
+    {"text": "Zayıf tarafla başlayıp güçlü tarafta da aynı tekrar sayısında durmak, farkın büyümesini önlemeye yardım eder. Bu, salonda kullanılan basit ve güvenli bir yaklaşımdır.",
+     "visual": {"type": "image", "text": "Aynı tekrarda dur", "images": [
+      {"provider": "pixabay", "id": "2793007", "url": "https://pixabay.com/get/g7bb6eeaa2f661bcde10da771be2a5b781b76a59bd30af147c8a789f22d74fdcd452cc4d7db360aadf74ecea5fce3d904a899b54d20913b023d98f2071e7c8de4_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-sport-fitness-biceps-arms-2793007/", "checked": "man in a white t-shirt doing a standing dumbbell curl in a gym, side view, elbow at his side"}]}},
+    {"text": "Ama farkla birlikte ağrı, uyuşma ya da ani bir güç kaybı varsa, bu bir antrenman sorunu değildir. Danışanını vakit kaybetmeden bir sağlık uzmanına yönlendir.",
+     "visual": {"type": "icons", "icons": [{"icon": "warning", "label": "Ağrı, uyuşma"}, {"icon": "shield", "label": "Uzmana yönlendir"}]}},
+    {"text": "Son olarak, sonuç ne olursa olsun ilerlemeyi aynı koşullarda ölç: aynı pozisyon, aynı hareket, aynı sıra. Koşullar değişirse, sonuç gücü değil o günü ölçer.",
+     "visual": {"type": "image", "text": "Aynı koşul, aynı test", "images": [
+      {"provider": "pixabay", "id": "5807825", "url": "https://pixabay.com/get/ga705a2f76d4dd58893e514e93eb58c361811e668faa66a1e5ba45ad6c17805ced1f6e62485e41c3bd80c495f3b8ca65a6315f18eab4ae8725f6d8298de747d1b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-exercise-workout-5807825/", "checked": "trainer standing next to a woman doing a dumbbell curl, watching her form, white background"}]}},
+    {"text": "Bir örnek hikâye. Mert tek kol dumbbell row'da aynı ağırlıkla sağ koluyla on iki, sol koluyla dokuz tekrar yapabiliyor. Ağrısı yok, sadece sol tarafı geride.",
+     "visual": {"type": "icons", "icons": [{"icon": "dumbbell", "label": "Sağ: 12 tekrar"}, {"icon": "dumbbell", "label": "Sol: 9 tekrar"}]}},
+    {"text": "Mert artık her seti sol kolla başlatıyor ve sağ kolda da dokuz tekrarda duruyor. Birkaç hafta sonra aynı testi aynı ağırlıkla tekrarlıyor ve farkın kapanıp kapanmadığına bakıyor.",
+     "visual": {"type": "image", "text": "Birkaç hafta sonra", "images": [
+      {"provider": "pixabay", "id": "1851096", "url": "https://pixabay.com/get/g8dd0f3ae74e24e34e37ccf68fa904661656617cf84b4f4cca5d5b9ec250033c778043db569e1c398d6d500ff1fcf9d5556cca0064d8543ba9dccb421d741871b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/fountain-pen-note-notebook-page-1851096/", "checked": "open spiral notebook with blank lined page and a fountain pen on a dark wooden table"}]}}
+   ]
+  },
+  {
+   "title": "Sınavda hatırla / Salonda uygula",
+   "layer": "summary",
+   "beats": [
+    {"text": "Toparlayalım. Sınavda hatırla: sıfır, kasılma yok. Bir, kasılma var ama hareket yok. İki, yer çekimi kaldırılmışken tam hareket. Üç, yer çekimine karşı tam hareket.",
+     "visual": {"type": "diagram", "name": "mmt_grades", "text": "Sınavda hatırla"},
+     "sfx": "reveal"},
+    {"text": "Dört, orta dirence karşı; beş, tam dirence karşı tam hareket. Ve testten önce doğru pozisyon, sabitleme ve iki tarafı karşılaştırma şarttır.",
+     "visual": {"type": "icons", "icons": [{"icon": "person", "label": "Pozisyon"}, {"icon": "shield", "label": "Sabitleme"}, {"icon": "rotate", "label": "İki taraf"}]}},
+    {"text": "Salonda uygula: rapordaki puanı okuyabil, ama tanı koyma. Yüksek puanlara körü körüne güvenme; gücü tekrarlanabilir ölçümlerle ve iki tarafı karşılaştırarak takip et.",
+     "visual": {"type": "image", "text": "Salonda uygula", "images": [
+      {"provider": "pixabay", "id": "3516208", "url": "https://pixabay.com/get/g703478b77fb5eb85c543a67adf14a7a73df4afb62a49ba5de9e67fa67dd19a5fbb5e667a2b1ce7752b5c81fd3c610cfbd8c0c7a2cc4fa11293e81408a4401cac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-lift-training-bodybuilding-3516208/", "checked": "woman in a barbell back squat inside a rack, side view, neutral back"}]}}
+   ]
+  },
+  {
+   "title": "Sıra sende",
+   "layer": "cta",
+   "beats": [
+    {"text": "Şimdi sen söyle: sağ ve sol tarafın arasında belirgin bir güç farkı fark ettin mi? Hangi harekette? Yorumlara yaz, birlikte bakalım.",
+     "visual": {"type": "image", "text": "Hangi taraf güçlü?", "images": [
+      {"provider": "pixabay", "id": "10624629", "url": "https://pixabay.com/get/g31c2967b2c68787fc0267a3e6dc55ff87502b70fef02217e6a527ddfa978d43e38c0cd534535e06ca3e398fe46ef0d46a278ad2d05408f1d64d5b3c72f4c4b1b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/deadlift-woman-lifting-10624629/", "checked": "woman standing tall holding a loaded barbell at hip height (deadlift lockout) in a bright home gym, side view, rack and window behind"}]},
+     "sfx": "pop"},
+    {"text": "Bir sonraki videoda kavrama kuvvetini el dinamometresiyle nasıl ölçeceğimizi göreceğiz; yani elle tahmin etmek yerine gücü bir sayıyla ölçmeyi. Sınava hazırlanıyorsan, fitness eğitmenliği oynatma listesindeki diğer test videolarına da göz at. Görüşmek üzere.",
+     "visual": {"type": "image", "text": "Sıradaki: kavrama gücü", "images": [
+      {"provider": "pixabay", "id": "1839088", "url": "https://pixabay.com/get/gfab26f726a74b5bd3317ae9c712ce117860d2840265f4e5cd4d043c5c9579fe1a4f0ba1fdb36acb7d82eeef49a1ac6baefb8bd28c0f25c10264a6ceca78ac58f_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/dark-effort-exercise-fitness-gym-1839088/", "checked": "muscular tattooed man in a dark gym holding a kettlebell with both hands between his legs, spotlight from above, green floor"}]}}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.0, "notes": [
+  "Facts: MRC/Oxford 0-5 scale as in StatPearls (0 no contraction, 1 trace contraction without movement, 2 full ROM gravity eliminated, 3 full ROM against gravity, 4 against some/moderate resistance, 5 normal); gravity eliminated = movement in the horizontal plane; +/- modifiers exist in expanded versions. Bohannon 2005: MMT of knee extension vs hand-held dynamometry, sensitivity never above 75 %.",
+  "Exam layer: definition, procedure (position, stabilisation, observation/palpation, break test, bilateral comparison and recording muscle + side), all six grades, 0/1 and 2/3 traps, two-question decision rule. Gym layer: reading a physio report without diagnosing, MMT is coarse at grades 4-5, track strength with repeatable measures, unilateral comparison, red flags to a professional.",
+  "Safety: no diagnosis or treatment; post-surgery client progresses only within the physiotherapist's limits; pain, swelling, numbness, sudden weakness -> sağlık uzmanı."
+ ]}
+}

@@ -1,0 +1,226 @@
+{
+ "id": "L-20270102-kavrama-kuvveti",
+ "kind": "long",
+ "topic_id": "T20",
+ "publish_at": "2027-01-02T17:00:00Z",
+ "playlist": "exam",
+ "thumb_text": "Elin Ne Kadar Güçlü?",
+ "thumb_highlight": "Güçlü",
+ "thumb_pose": "arms-folded",
+ "upload": {
+  "title": "Kavrama kuvveti testi: el dinamometresi doğru nasıl yapılır?",
+  "description": "Kavrama kuvveti testi, el dinamometresiyle birkaç dakikada yapılan ama küçük hatalarla kolayca bozulan bir ölçümdür. Bu videoda tutacak ayarını, oturarak ve ayakta pozisyonu, cihazı sıfırlamayı, deneme sayısını ve hangi değerin raporlanacağını (her elin en iyisi mi, genel en iyi mi?) adım adım görüyorsun. Ekrandaki kilogramın aslında kilogram kuvvet olduğunu, büyük bir çalışmada kavrama gücünün sağlıkla ilişkisini ve salonda kavramayı nasıl çalışacağını da konuşuyoruz.\n\n{CHAPTERS}\n\nKaynaklar:\nRoberts et al. (2011), Age and Ageing — A review of the measurement of grip strength in clinical and epidemiological studies: https://pubmed.ncbi.nlm.nih.gov/21624928/\nShirley Ryan AbilityLab — Hand-held dynamometer / grip strength (rehabilitation measure): https://sralab.org/rehabilitation-measures/hand-held-dynamometergrip-strength\nLeong et al. (2015), The Lancet — Prognostic value of grip strength (PURE study): https://pubmed.ncbi.nlm.nih.gov/25982160/\nWHO — Physical activity fact sheet: https://www.who.int/news-room/fact-sheets/detail/physical-activity\n\n#fitnesseğitmeni #antrenmanbilimi #kavramagücü",
+  "tags": ["kavrama kuvveti", "kavrama gücü", "el dinamometresi", "dinamometre testi", "kavrama kuvveti testi", "grip strength", "handgrip", "kilogram kuvvet", "kas gücü testi", "çiftçi yürüyüşü", "ön kol kuvveti", "fitness testleri", "fitness eğitmenliği", "fitness eğitmenliği sınavı", "antrenman bilimi", "EREPS", "grip strength test"],
+  "hashtags": ["#fitnesseğitmeni", "#antrenmanbilimi", "#kavramagücü"],
+  "pinned_comment": "Deadliftte ya da barfikste seti ilk bitiren elin mi, sırtın mı? Yaz bakalım!"
+ },
+ "sources": [
+  {"title": "Roberts et al. (2011), Age and Ageing — A review of the measurement of grip strength in clinical and epidemiological studies: towards a standardised approach", "url": "https://pubmed.ncbi.nlm.nih.gov/21624928/"},
+  {"title": "Shirley Ryan AbilityLab — Rehabilitation Measures Database: Hand-held dynamometer / grip strength", "url": "https://sralab.org/rehabilitation-measures/hand-held-dynamometergrip-strength"},
+  {"title": "Leong et al. (2015), The Lancet — Prognostic value of grip strength: findings from the PURE study", "url": "https://pubmed.ncbi.nlm.nih.gov/25982160/"},
+  {"title": "WHO — Physical activity fact sheet (muscle-strengthening activities on 2 or more days a week)", "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"}
+ ],
+ "scenes": [
+  {
+   "title": "Elini sık",
+   "layer": "hook",
+   "beats": [
+    {"text": "Elini sık. Ne kadar güçlü sıktığın, sadece ön kolunla ilgili değil. Yaklaşık yüz kırk bin yetişkinin izlendiği büyük bir çalışmada, kavrama kuvveti genel sağlıkla ilgili önemli bir işaret olarak öne çıktı.",
+     "visual": {"type": "image", "text": "Elini sık", "images": [
+      {"provider": "pixabay", "id": "8246972", "url": "https://pixabay.com/get/g8234ec0ee264d2f2a9ec786ec22d70be0d94dbc860f974afeb31e0c724a5c581b533c4bf85cb7d8b36fedf92f4f6dd984ef6462c4d248e4d488e00acaedfd066_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/weights-dumbbells-strength-force-8246972/", "checked": "a forearm reaching down and gripping a dumbbell handle on a rack of black dumbbells, bright white gym, no face"}]},
+     "sfx": "impact"},
+    {"text": "Üstelik bu ölçüm için pahalı bir laboratuvar gerekmez. Elde tutulan küçük bir cihaz ve birkaç dakika yeter. Bu cihazın adı el dinamometresi.",
+     "visual": {"type": "icons", "icons": [{"icon": "timer", "label": "Birkaç dakika"}, {"icon": "target", "label": "Tek cihaz"}]}},
+    {"text": "Ama bu kadar basit bir test, en çok da basit hatalarla bozulur. Yanlış tutacak ayarı, sıfırlanmamış bir ibre ya da değişen kol pozisyonu sonucu değiştirebilir.",
+     "visual": {"type": "image", "text": "Küçük hata, farklı sonuç", "images": [
+      {"provider": "pixabay", "id": "1839088", "url": "https://pixabay.com/get/gfab26f726a74b5bd3317ae9c712ce117860d2840265f4e5cd4d043c5c9579fe1a4f0ba1fdb36acb7d82eeef49a1ac6baefb8bd28c0f25c10264a6ceca78ac58f_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/dark-effort-exercise-fitness-gym-1839088/", "checked": "muscular tattooed man in a dark gym holding a kettlebell with both hands between his legs, spotlight from above, green floor"}]}},
+    {"text": "Sınavda sorular tam da bu ayrıntılardan gelir: hangi pozisyon, kaç deneme, hangi değer raporlanır ve ekrandaki kilogram aslında ne demek? Bu videonun sonunda bu dört sorunun cevabını net olarak bileceksin.",
+     "visual": {"type": "icons", "icons": [{"icon": "question", "label": "Kaç deneme?"}, {"icon": "chart", "label": "Hangi değer?"}]}},
+    {"text": "Bu videoda önce testi adım adım kuracağız, sonra sonuçları doğru okuyacağız. En sonunda da kavrama gücünün salonda neden önemli olduğunu konuşacağız.",
+     "visual": {"type": "collage", "images": [
+      {"provider": "pixabay", "id": "666470", "url": "https://pixabay.com/get/g3adbb74476b3f7ffbeabebbf7c4e7eda8ebce03b30d0f123ed41f4ffde336c3d3d93ecb5295eaab2db9b0d7770474adbeee3b1e6eee7d03a1304a5dfce2cc4fa_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/hand-grip-hilt-exercise-device-666470/", "checked": "close-up of a chrome spring hand gripper with black handles on a white background", "caption": "Kavrama"},
+      {"provider": "pixabay", "id": "10624629", "url": "https://pixabay.com/get/g31c2967b2c68787fc0267a3e6dc55ff87502b70fef02217e6a527ddfa978d43e38c0cd534535e06ca3e398fe46ef0d46a278ad2d05408f1d64d5b3c72f4c4b1b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/deadlift-woman-lifting-10624629/", "checked": "woman standing tall holding a loaded barbell at hip height (deadlift lockout) in a bright home gym, side view, rack and window behind", "caption": "Salon"}]},
+     "sfx": "whoosh"}
+   ]
+  },
+  {
+   "title": "Dinamometre neyi ölçer?",
+   "layer": "exam",
+   "beats": [
+    {"text": "Önce tanım. El dinamometresi kavrama kuvvetini ölçer: elini ve ön kolunu kullanarak tutacağı sıkabildiğin en yüksek statik, yani izometrik kuvveti.",
+     "visual": {"type": "keyword", "text": "Kavrama kuvveti", "highlight": "Kavrama", "icon": "bolt", "images": [
+      {"provider": "pixabay", "id": "8246972", "url": "https://pixabay.com/get/g8234ec0ee264d2f2a9ec786ec22d70be0d94dbc860f974afeb31e0c724a5c581b533c4bf85cb7d8b36fedf92f4f6dd984ef6462c4d248e4d488e00acaedfd066_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/weights-dumbbells-strength-force-8246972/", "checked": "a forearm reaching down and gripping a dumbbell handle on a rack of black dumbbells, bright white gym, no face"}]},
+     "sfx": "pop"},
+    {"text": "Burada önemli bir ayrım var. Tek ve maksimal bir sıkma, kavrama kuvvetini ölçer. Bir yükü uzun süre tutabilmek ise kavrama dayanıklılığıdır ve farklı bir testle ölçülür.",
+     "visual": {"type": "split", "left": "Kuvvet: tek sıkma", "right": "Dayanıklılık: uzun tutuş", "verdict": "both", "images": [
+      {"provider": "pixabay", "id": "8246973", "url": "https://pixabay.com/get/g8d62bc15030cae647d46e0e19e4096788201151fdd6e163db95a098c160fa0950c4d3fdc4dd8a762ca7b2fe47906c2728bca34dee0b50eea0a69860ea2687223_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/weight-dumbbell-strength-arm-force-8246973/", "checked": "close-up of a man's arm holding a dumbbell with the elbow bent, navy t-shirt, dumbbell rack blurred behind, no face"},
+      {"provider": "pixabay", "id": "10624629", "url": "https://pixabay.com/get/g31c2967b2c68787fc0267a3e6dc55ff87502b70fef02217e6a527ddfa978d43e38c0cd534535e06ca3e398fe46ef0d46a278ad2d05408f1d64d5b3c72f4c4b1b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/deadlift-woman-lifting-10624629/", "checked": "woman standing tall holding a loaded barbell at hip height (deadlift lockout) in a bright home gym, side view"}]}},
+    {"text": "Araştırmalarda en sık kullanılan hidrolik el dinamometresinin test tekrar testi, değerlendiriciler arası ve değerlendirici içi güvenilirliği yüksek bulunmuştur. Yani doğru uygulanırsa güvenilir bir ölçümdür.",
+     "visual": {"type": "icons", "icons": [{"icon": "shield", "label": "Güvenilir"}, {"icon": "check", "label": "Doğru uygulanırsa"}]}},
+    {"text": "Cihazın tutacağı ayarlanabilir; genellikle beş ayrı açıklık konumu vardır. Doğru konum el boyutuna göre seçilir: parmaklar tutacağı rahatça sarmalı, ne çok açık ne çok kapalı olmalı.",
+     "visual": {"type": "exercise_card", "text": "Tutacak ayarı", "cues": ["El boyutuna göre", "Genelde 2. konum", "Ayarı kaydet"], "images": [
+      {"provider": "pixabay", "id": "8246972", "url": "https://pixabay.com/get/g8234ec0ee264d2f2a9ec786ec22d70be0d94dbc860f974afeb31e0c724a5c581b533c4bf85cb7d8b36fedf92f4f6dd984ef6462c4d248e4d488e00acaedfd066_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/weights-dumbbells-strength-force-8246972/", "checked": "a forearm reaching down and gripping a dumbbell handle, fingers wrapped around the handle, bright white gym"}]}},
+    {"text": "Birçok protokolde yetişkinler için ikinci konum önerilir. Ama asıl kural şu: hangi konumu kullandıysan kayda yaz ve sonraki ölçümlerde aynı ayarı kullan.",
+     "visual": {"type": "icons", "icons": [{"icon": "target", "label": "İkinci konum"}, {"icon": "check", "label": "Ayarı yaz"}]}}
+   ]
+  },
+  {
+   "title": "Pozisyon, sıfırlama ve denemeler",
+   "layer": "exam",
+   "beats": [
+    {"text": "Sonra pozisyon. Amerikan El Terapistleri Derneği'nin yaygın protokolünde kişi sırtı dik bir sandalyede oturur, ayakları yerde, omzu gövdesinin yanındadır.",
+     "visual": {"type": "diagram", "name": "joint_action", "text": "Oturarak test", "params": {"from": 175, "to": 90, "label": "Dirsek 90 derece"}}},
+    {"text": "Dirsek doksan derece bükülüdür ve ön kol nötr durumdadır; yani başparmak yukarı bakar. Bilek düz ya da hafifçe yukarı kalkıktır.",
+     "visual": {"type": "icons", "icons": [{"icon": "rotate", "label": "Dirsek 90 derece"}, {"icon": "up", "label": "Başparmak yukarı"}]}},
+    {"text": "Bazı protokoller ise testi ayakta, kol yanda ve dirsek düz olarak uygular. Sınavda dikkat et: sorunun hangi protokolü anlattığına bak ve ona göre cevap ver.",
+     "visual": {"type": "keyword", "text": "Protokole bak", "highlight": "Protokole", "icon": "eye", "images": [
+      {"provider": "pixabay", "id": "1851096", "url": "https://pixabay.com/get/g8dd0f3ae74e24e34e37ccf68fa904661656617cf84b4f4cca5d5b9ec250033c778043db569e1c398d6d500ff1fcf9d5556cca0064d8543ba9dccb421d741871b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/fountain-pen-note-notebook-page-1851096/", "checked": "open spiral notebook with blank lined page and a fountain pen on a dark wooden table"}]}},
+    {"text": "Hangi protokolü seçersen seç, pozisyon her denemede aynı kalmalı. Gövdeyi bükmek, kolu gövdeden uzaklaştırmak ya da bileği kırmak sonucu değiştirir; kullandığın pozisyonu da kayda geçir.",
+     "visual": {"type": "icons", "icons": [{"icon": "warning", "label": "Pozisyon değişmesin"}, {"icon": "check", "label": "Kayda geçir"}]}},
+    {"text": "Her denemeden önce cihazı sıfırla. İbreli modellerde en yüksek değeri gösteren ibre, bir önceki denemede kalır. Geri çevrilmezse yeni değer yerine eskisini okursun.",
+     "visual": {"type": "image", "text": "Önce sıfırla", "images": [
+      {"provider": "pixabay", "id": "4610989", "url": "https://pixabay.com/get/g98f0832cf217ec284a474b4443f3acb0d821acbed95102a4a531266a8c3c6a3622e96dc0b78e245b79c223d065f673289586eabde2e6502cce5c864b8fcd523a_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/time-management-schedule-business-4610989/", "checked": "a hand holding up a silver analog stopwatch against a dark blue network background"}]},
+     "sfx": "tick"},
+    {"text": "Dijital modellerde de ekranın sıfırı gösterdiğinden emin ol. Bu küçük adım atlanırsa, kayda gerçek olmayan bir değer yazılır ve bütün karşılaştırmalar o yanlış sayının üstüne kurulur.",
+     "visual": {"type": "icons", "icons": [{"icon": "check", "label": "Ekranda sıfır"}, {"icon": "cross", "label": "Eski değer yok"}]}},
+    {"text": "Sonra kişiden birkaç saniye boyunca olabildiğince güçlü sıkmasını istersin. Her denemede aynı şekilde, aynı tonda teşvik et; çünkü teşvikin şiddeti de sonucu etkileyebilir.",
+     "visual": {"type": "image", "text": "Sık!", "images": [
+      {"provider": "pixabay", "id": "1839088", "url": "https://pixabay.com/get/gfab26f726a74b5bd3317ae9c712ce117860d2840265f4e5cd4d043c5c9579fe1a4f0ba1fdb36acb7d82eeef49a1ac6baefb8bd28c0f25c10264a6ceca78ac58f_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/dark-effort-exercise-fitness-gym-1839088/", "checked": "muscular man in a dark gym gripping a kettlebell with both hands, effortful posture, spotlight from above"}]}},
+    {"text": "Deneme sayısı protokole göre değişir. Yaygın protokollerde her el için üç deneme yapılır, eller sırayla değiştirilir ve denemeler arasında kısa bir dinlenme verilir.",
+     "visual": {"type": "icons", "icons": [{"icon": "rotate", "label": "Eller sırayla"}, {"icon": "timer", "label": "Kısa dinlenme"}]}},
+    {"text": "Bazı uygulama dosyalarında ise her el için dört deneme istenir. Sınavda sayıyı ezberlemekten çok, sorudaki protokole uymayı ve her denemeyi ayrı ayrı kaydetmeyi bil.",
+     "visual": {"type": "image", "text": "Her denemeyi kaydet", "images": [
+      {"provider": "pixabay", "id": "1851096", "url": "https://pixabay.com/get/g8dd0f3ae74e24e34e37ccf68fa904661656617cf84b4f4cca5d5b9ec250033c778043db569e1c398d6d500ff1fcf9d5556cca0064d8543ba9dccb421d741871b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/fountain-pen-note-notebook-page-1851096/", "checked": "open spiral notebook with blank lined page and a fountain pen on a dark wooden table"}]}}
+   ]
+  },
+  {
+   "title": "Hangi değer raporlanır?",
+   "layer": "exam",
+   "beats": [
+    {"text": "Şimdi en çok karışan konu: hangi değer raporlanır? Önce bütün ham değerleri her el için ayrı yazarsın. Hiçbir denemeyi silmezsin.",
+     "visual": {"type": "keyword", "text": "Hiçbir denemeyi silme", "highlight": "silme", "icon": "warning", "images": [
+      {"provider": "pixabay", "id": "3330568", "url": "https://pixabay.com/get/g5b71321b05cac231ca667b656d1ba0849f14bb46ff7ceaf19e38843ed6a1d8f84bc277528293fb0e02466f5bf2134237a802c5605faca88b6b0848af135c265e_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/people-man-adult-athlete-fitness-3330568/", "checked": "close-up of a man's hands gripping a loaded barbell on the floor, deadlift setup, legs and trainers visible, no face"}]},
+     "sfx": "reveal"},
+    {"text": "Sonra her elin en iyi değerini bulursun. Bazı protokoller ayrıca iki elin en iyisini, yani genel en yüksek değeri raporlar; bazıları ise ortalamayı kullanır.",
+     "visual": {"type": "icons", "icons": [{"icon": "check", "label": "Her elin en iyisi"}, {"icon": "up", "label": "Genel en iyi"}]}},
+    {"text": "Bir örnekle bakalım. Sağ elde otuz dört ve otuz altı, sol elde otuz bir ve otuz iki kilogram ölçtün. Sağın en iyisi otuz altı, solun en iyisi otuz iki, genel en iyi değer ise otuz altıdır.",
+     "visual": {"type": "diagram", "name": "bar", "text": "Örnek ölçüm", "params": {"unit": " kg", "items": [{"label": "Sağ 1", "value": 34}, {"label": "Sağ 2", "value": 36}, {"label": "Sol 1", "value": 31}, {"label": "Sol 2", "value": 32}]}}},
+    {"text": "Sınavda dikkat: soru her elin en iyisini mi istiyor, yoksa genel en iyiyi mi? Bu ikisi farklı cevaplardır ve şıklarda genellikle ikisi de bulunur.",
+     "visual": {"type": "icons", "icons": [{"icon": "question", "label": "Her elin mi?"}, {"icon": "question", "label": "Genel mi?"}]}},
+    {"text": "Bir de birim meselesi var. Ekranda kilogram yazar, ama dinamometre bir kütle değil, bir kuvvet ölçer. Doğrusu kilogram kuvvettir: bir kilogramlık kütleye yer çekiminin uyguladığı kuvvet.",
+     "visual": {"type": "keyword", "text": "Kilogram kuvvet", "highlight": "kuvvet", "icon": "scale", "images": [
+      {"provider": "pixabay", "id": "592905", "url": "https://pixabay.com/get/g8f93f2d7777f1a4175296633cfd1060b8210224ee84de2487196d68123a7a495c8f0703112d1c8d0ac7e6661aa3a92bfc4fd36a7b0ca70add1dd45316a9e1870_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/kettle-bell-training-fitness-592905/", "checked": "black 8 kg kettlebell standing on a rubber gym floor in the foreground, a second kettlebell and people stretching blurred behind"}]}},
+    {"text": "Bir kilogram kuvvet yaklaşık dokuz virgül sekiz newtondur. Bazı cihazlar pound, bazıları newton gösterir. Sonuçları karşılaştırmadan önce hepsini aynı birime çevir.",
+     "visual": {"type": "icons", "icons": [{"icon": "scale", "label": "1 kgf: 9,8 N"}, {"icon": "check", "label": "Aynı birim"}]}},
+    {"text": "Peki iki eli neden ayrı ölçeriz? Baskın el genellikle biraz daha güçlüdür ve iki el arasındaki fark tek başına bir bilgidir. Kayda hangi elin baskın olduğunu da yaz.",
+     "visual": {"type": "image", "text": "Baskın el hangisi?", "images": [
+      {"provider": "pixabay", "id": "8246973", "url": "https://pixabay.com/get/g8d62bc15030cae647d46e0e19e4096788201151fdd6e163db95a098c160fa0950c4d3fdc4dd8a762ca7b2fe47906c2728bca34dee0b50eea0a69860ea2687223_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/weight-dumbbell-strength-arm-force-8246973/", "checked": "close-up of a man's arm holding a dumbbell with the elbow bent, navy t-shirt, dumbbell rack blurred behind, no face"}]}}
+   ]
+  },
+  {
+   "title": "Testi bozan beş hata",
+   "layer": "exam",
+   "beats": [
+    {"text": "Şimdi testi en çok bozan hataları tek tek sayalım. Birincisi, kişiyi hazırlamadan ölçmek. Önce cihazı göster ve hafif bir deneme sıkması yaptır; böylece kişi neyle karşılaşacağını bilir.",
+     "visual": {"type": "icons", "icons": [{"icon": "eye", "label": "Cihazı göster"}, {"icon": "check", "label": "Deneme sıkması"}]}},
+    {"text": "İkincisi, nefesi tutup yüzü kızaracak kadar ıkınmak. Maksimal sıkma sırasında nefesini tutmamasını hatırlat. Yüksek tansiyonu ya da kalp rahatsızlığı olan biri, testten önce bir sağlık uzmanına danışmalı.",
+     "visual": {"type": "image", "text": "Nefesini tutma", "images": [
+      {"provider": "pixabay", "id": "1749577", "url": "https://pixabay.com/get/g9d5ee3221b64632fb7b4d83681db84e8edefeb31ac3af2bc7a6bf71be66f0a422be80c13905c6510de52b7acc84a88dce845ac25355400d13d264a392937fdbb_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/blood-pressure-monitor-health-1749577/", "checked": "man in a blue polo shirt with a blood pressure cuff on his upper arm, hand on the cuff, white background, face out of frame"}]},
+     "sfx": "tick"},
+    {"text": "Üçüncüsü, denemeler arasında yeterli dinlenme vermemek. Arka arkaya sıkmalar ön kolu yorar ve son değerler düşük çıkar. Elleri sırayla test etmek bu yüzden işe yarar.",
+     "visual": {"type": "icons", "icons": [{"icon": "timer", "label": "Dinlenme ver"}, {"icon": "rotate", "label": "Eller sırayla"}]}},
+    {"text": "Dördüncüsü, kişinin kolunu masaya ya da bacağına dayaması. Destek, ölçülen kuvveti değiştirebilir. Protokol bir destek tanımlamıyorsa kol serbest kalmalı.",
+     "visual": {"type": "image", "text": "Kol serbest", "images": [
+      {"provider": "pixabay", "id": "8246973", "url": "https://pixabay.com/get/g8d62bc15030cae647d46e0e19e4096788201151fdd6e163db95a098c160fa0950c4d3fdc4dd8a762ca7b2fe47906c2728bca34dee0b50eea0a69860ea2687223_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/weight-dumbbell-strength-arm-force-8246973/", "checked": "close-up of a man's arm holding a dumbbell with the elbow bent, upper arm free at his side, dumbbell rack blurred behind, no face"}]}},
+    {"text": "Beşincisi, sonucu kaydederken eli ve tutacak ayarını yazmayı unutmak. Üç ay sonra yeniden ölçtüğünde hangi ayarı kullandığını bilmiyorsan, iki sayıyı dürüstçe karşılaştıramazsın.",
+     "visual": {"type": "icons", "icons": [{"icon": "check", "label": "El ve ayar"}, {"icon": "calendar", "label": "Üç ay sonra"}]}}
+   ]
+  },
+  {
+   "title": "Kavrama gücü ve sağlık",
+   "layer": "gym",
+   "beats": [
+    {"text": "Şimdi bu sayının salonda ve hayatta ne anlattığına bakalım. On yedi ülkede yaklaşık yüz kırk bin yetişkinin izlendiği PURE çalışmasında, kavrama kuvveti el dinamometresiyle ölçüldü.",
+     "visual": {"type": "image", "text": "140 bin yetişkin", "images": [
+      {"provider": "pixabay", "id": "4670347", "url": "https://pixabay.com/get/g864dbd3a3754c39c7fb6da6ac0f61f87755b373c9c073ec857080d62b533b6f2bb7b8b208148d168f23d7573c2c47fcff0c5013d45f42c0117f915914d032bc2_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/senior-walk-pension-park-4670347/", "checked": "two older men nordic walking with poles along a harbour promenade, side view"}]},
+     "sfx": "whoosh"},
+    {"text": "Kavrama kuvvetindeki her beş kilogramlık düşüş, takip süresince ölüm riskinde yaklaşık yüzde on altılık bir artışla ilişkiliydi. Kalp ve damar kaynaklı ölümlerde bu oran yüzde on yediydi.",
+     "visual": {"type": "stat", "value": "%16", "label": "Her 5 kg düşüşte", "images": [
+      {"provider": "pixabay", "id": "1842062", "url": "https://pixabay.com/get/ga644288b28fdb7206c48a6bba67b7c928388de366e3dba5e0426dbcb7f1ac7bc80c51f5f1ec1d3ca9d11b17aa373883c2e19c1d05aff93cee0df8d9988e4c5d3_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/heart-rate-time-monitor-exercise-1842062/", "checked": "round smartwatch on a black strap, screen shows a red heart icon and the number 61, dark background"}]}},
+    {"text": "Araştırmacılara göre kavrama kuvveti, ölüm riskini sistolik kan basıncından daha güçlü öngördü. Ama dikkat: bu bir ilişki. Elini güçlendirmenin bu riski tek başına düşürdüğü kanıtlanmış değil.",
+     "visual": {"type": "icons", "icons": [{"icon": "heart", "label": "İlişki var"}, {"icon": "question", "label": "Neden-sonuç?"}]}},
+    {"text": "Bunu şöyle düşün: kavrama gücü, genel kas gücünün pratik bir göstergesidir. Güçlü bir el çoğu zaman düzenli hareket eden ve kas kütlesini koruyan bir bedenin işaretidir.",
+     "visual": {"type": "image", "text": "Genel gücün aynası", "images": [
+      {"provider": "pixabay", "id": "3516208", "url": "https://pixabay.com/get/g703478b77fb5eb85c543a67adf14a7a73df4afb62a49ba5de9e67fa67dd19a5fbb5e667a2b1ce7752b5c81fd3c610cfbd8c0c7a2cc4fa11293e81408a4401cac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-lift-training-bodybuilding-3516208/", "checked": "woman in a barbell back squat inside a rack, side view, neutral back"}]}},
+    {"text": "Kendi sonucun yaşına ve cinsiyetine göre beklenenin altında çıkarsa panik yapma ve kendine tanı koymaya çalışma. Bir sağlık uzmanıyla konuş ve genel kuvvet antrenmanına odaklan.",
+     "visual": {"type": "icons", "icons": [{"icon": "warning", "label": "Beklenenin altında?"}, {"icon": "shield", "label": "Uzmana danış"}]}},
+    {"text": "Yaş ilerledikçe kas gücü doğal olarak azalır ve kavrama kuvveti bu düşüşü gösteren pratik ölçümlerden biridir. Bu yüzden özellikle orta yaş ve üstündeki danışanlarda düzenli takip etmeye değer.",
+     "visual": {"type": "image", "text": "Yaşla azalır", "images": [
+      {"provider": "pixabay", "id": "4670347", "url": "https://pixabay.com/get/g864dbd3a3754c39c7fb6da6ac0f61f87755b373c9c073ec857080d62b533b6f2bb7b8b208148d168f23d7573c2c47fcff0c5013d45f42c0117f915914d032bc2_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/senior-walk-pension-park-4670347/", "checked": "two older men nordic walking with poles along a harbour promenade, side view"}]}},
+    {"text": "İyi haber şu: düzenli direnç antrenmanı her yaşta kas gücünü artırabilir. Dünya Sağlık Örgütü de yetişkinlere haftada en az iki gün kas güçlendirici aktivite öneriyor.",
+     "visual": {"type": "icons", "icons": [{"icon": "calendar", "label": "Haftada 2 gün"}, {"icon": "muscle", "label": "Her yaşta"}]}}
+   ]
+  },
+  {
+   "title": "Salonda kavrama: zayıf halka",
+   "layer": "gym",
+   "beats": [
+    {"text": "Salonda kavrama, çekiş hareketlerinin zayıf halkası olabilir. Deadliftte ya da ağır bir row'da sırtın devam edebilecekken elinden bar kayıyorsa, seti bitiren aslında ön kolundur.",
+     "visual": {"type": "image", "text": "Elin mi bıraktı?", "images": [
+      {"provider": "pixabay", "id": "3330568", "url": "https://pixabay.com/get/g5b71321b05cac231ca667b656d1ba0849f14bb46ff7ceaf19e38843ed6a1d8f84bc277528293fb0e02466f5bf2134237a802c5605faca88b6b0848af135c265e_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/people-man-adult-athlete-fitness-3330568/", "checked": "close-up of a man's hands gripping a loaded barbell on the floor, deadlift setup, legs and trainers visible, no face"}]},
+     "sfx": "whoosh"},
+    {"text": "İlk çözüm, kavramayı doğrudan çalışmaktır. En basit örnek çiftçi yürüyüşü: iki elinde birer dumbbell ya da kettlebell, dik bir gövdeyle kısa mesafeler yürürsün.",
+     "visual": {"type": "image", "text": "Çiftçi yürüyüşü", "images": [
+      {"provider": "pixabay", "id": "592905", "url": "https://pixabay.com/get/g8f93f2d7777f1a4175296633cfd1060b8210224ee84de2487196d68123a7a495c8f0703112d1c8d0ac7e6661aa3a92bfc4fd36a7b0ca70add1dd45316a9e1870_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/kettle-bell-training-fitness-592905/", "checked": "black 8 kg kettlebell standing on a rubber gym floor in the foreground, a second kettlebell behind, gym blurred"}]}},
+    {"text": "İkinci seçenek, bardan asılı kalmaktır. Omuzlarını aktif tutarak ve ağrısız bir aralıkta, birkaç saniyelik asılmalarla başla ve süreyi haftalar içinde yavaş yavaş artır.",
+     "visual": {"type": "exercise_card", "text": "Asılı kalma", "cues": ["Omuzlar aktif", "Ağrısız aralık", "Süreyi yavaş artır"], "icon": "timer"}},
+    {"text": "Üçüncü seçenek, ağır setlerin sonunda barı birkaç saniye daha tutmaktır. Deadliftin üst noktasında, formunu bozmadan barı sabit tutmak kavramayı ek bir hareket eklemeden çalıştırır.",
+     "visual": {"type": "image", "text": "Üstte tut", "images": [
+      {"provider": "pixabay", "id": "10624629", "url": "https://pixabay.com/get/g31c2967b2c68787fc0267a3e6dc55ff87502b70fef02217e6a527ddfa978d43e38c0cd534535e06ca3e398fe46ef0d46a278ad2d05408f1d64d5b3c72f4c4b1b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/deadlift-woman-lifting-10624629/", "checked": "woman standing tall holding a loaded barbell at hip height at the top of a deadlift, neutral spine, side view"}]}},
+    {"text": "Peki kayış, yani strap kullanmak hile mi? Salonda sık sorulan bir soru. Cevap: hayır. Ağır sırt setlerinde kayış, sırtını kavramanın sınırına takılmadan çalıştırmanı sağlar. Ama kavramayı ayrıca çalışmayı unutma.",
+     "visual": {"type": "icons", "icons": [{"icon": "shield", "label": "Kayış: ağır set"}, {"icon": "target", "label": "Kavrama: ayrıca"}]}},
+    {"text": "Bir eğitmen olarak dinamometreyi takip aracı gibi kullanabilirsin. Danışanının kavrama kuvvetini başlangıçta ve birkaç ayda bir, aynı protokol ve aynı ayarla ölç.",
+     "visual": {"type": "image", "text": "Birkaç ayda bir", "images": [
+      {"provider": "pixabay", "id": "5807825", "url": "https://pixabay.com/get/ga705a2f76d4dd58893e514e93eb58c361811e668faa66a1e5ba45ad6c17805ced1f6e62485e41c3bd80c495f3b8ca65a6315f18eab4ae8725f6d8298de747d1b_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-exercise-workout-5807825/", "checked": "trainer standing next to a woman doing a dumbbell curl, watching her form, white background"}]}},
+    {"text": "Aynı saat, aynı pozisyon, aynı tutacak ayarı ve aynı deneme sayısı. Bunlardan biri değişirse, iki sonucu karşılaştırmak yanıltıcı olur.",
+     "visual": {"type": "icons", "icons": [{"icon": "clock", "label": "Aynı saat"}, {"icon": "rotate", "label": "Aynı ayar"}]}},
+    {"text": "Sonuçları danışanınla paylaş ve basit bir grafikte biriktir. Bir sayının yükseldiğini görmek, özellikle aynada değişimin yavaş olduğu ilk aylarda, motivasyon için güçlü bir araçtır.",
+     "visual": {"type": "image", "text": "Sayı motive eder", "images": [
+      {"provider": "pixabay", "id": "2260736", "url": "https://pixabay.com/get/g66431e8b1facdb9d867f54aa47d11e99affc87c42dd4caa2660885692adcf22a4475509dbb6485e31324ffddd49c65548634fb5e64aa431dabe59c02755ba8cc_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-personal-trainer-fitness-2260736/", "checked": "top view: woman lying on a bench pressing two dumbbells while a trainer in a blue shirt stands over her"}]}}
+   ]
+  },
+  {
+   "title": "Sınavda hatırla / Salonda uygula",
+   "layer": "summary",
+   "beats": [
+    {"text": "Toparlayalım. Sınavda hatırla: dinamometre izometrik kavrama kuvvetini ölçer. Tutacak ele göre ayarlanıp kaydedilir, her denemeden önce cihaz sıfırlanır, pozisyon protokole göre kurulur ve hep aynı kalır.",
+     "visual": {"type": "image", "text": "Sınavda hatırla", "images": [
+      {"provider": "pixabay", "id": "1839088", "url": "https://pixabay.com/get/gfab26f726a74b5bd3317ae9c712ce117860d2840265f4e5cd4d043c5c9579fe1a4f0ba1fdb36acb7d82eeef49a1ac6baefb8bd28c0f25c10264a6ceca78ac58f_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/dark-effort-exercise-fitness-gym-1839088/", "checked": "muscular man in a dark gym gripping a kettlebell with both hands, spotlight from above"}]},
+     "sfx": "reveal"},
+    {"text": "Her elin denemeleri ayrı kaydedilir. Her elin en iyisi ile genel en iyi değer ayrı kavramlardır. Ve ekrandaki kilogram aslında kilogram kuvvettir.",
+     "visual": {"type": "icons", "icons": [{"icon": "check", "label": "Her elin en iyisi"}, {"icon": "scale", "label": "Kilogram kuvvet"}]}},
+    {"text": "Salonda uygula: kavraman zayıfsa çiftçi yürüyüşü, asılı kalma ve üstte tutma ekle. Ölçümü aynı koşullarda tekrarla ve sonucu genel gücünün bir işareti olarak ciddiye al.",
+     "visual": {"type": "image", "text": "Salonda uygula", "images": [
+      {"provider": "pixabay", "id": "666470", "url": "https://pixabay.com/get/g3adbb74476b3f7ffbeabebbf7c4e7eda8ebce03b30d0f123ed41f4ffde336c3d3d93ecb5295eaab2db9b0d7770474adbeee3b1e6eee7d03a1304a5dfce2cc4fa_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/hand-grip-hilt-exercise-device-666470/", "checked": "close-up of a chrome spring hand gripper with black handles on a white background"}]}}
+   ]
+  },
+  {
+   "title": "Sıra sende",
+   "layer": "cta",
+   "beats": [
+    {"text": "Şimdi sen söyle: deadliftte ya da barfikste seti ilk bitiren elin mi, sırtın mı? Hiç kavrama kuvvetini ölçtürdün mü, kaç çıktı? Yorumlara yaz, birlikte bakalım.",
+     "visual": {"type": "image", "text": "Elin mi, sırtın mı?", "images": [
+      {"provider": "pixabay", "id": "9248942", "url": "https://pixabay.com/get/g26c808a20dcf8fb6d3ef3cbe31e048915db6f2252ffa3206d349fc22d1ef5a539335302a9c21be771b554ac878dbe9a75d449d484cdb1d9cb46b7602c80e8705_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/woman-gym-simulators-fitness-9248942/", "checked": "woman standing at a lat pulldown machine holding the bar overhead with a wide grip"}]},
+     "sfx": "pop"},
+    {"text": "Sınava hazırlanıyorsan, manuel kas testi ve duvar squat testi videolarımız da fitness eğitmenliği oynatma listesinde seni bekliyor. Bir sonraki videoda yeni bir test ve yeni bir tuzakla görüşmek üzere. Elini güçlü tut.",
+     "visual": {"type": "image", "text": "Oynatma listesi", "images": [
+      {"provider": "pixabay", "id": "3516208", "url": "https://pixabay.com/get/g703478b77fb5eb85c543a67adf14a7a73df4afb62a49ba5de9e67fa67dd19a5fbb5e667a2b1ce7752b5c81fd3c610cfbd8c0c7a2cc4fa11293e81408a4401cac_1280.jpg", "license": "Pixabay Content License", "credit": "", "page": "https://pixabay.com/photos/gym-lift-training-bodybuilding-3516208/", "checked": "woman in a barbell back squat inside a rack, side view, neutral back"}]}}
+   ]
+  }
+ ],
+ "critic": {"passed": true, "score": 8.0, "notes": [
+  "Facts: hydraulic hand dynamometer most widely used with good test-retest, inter- and intra-rater reliability (Roberts 2011); ASHT seated position (shoulder adducted, elbow 90 degrees, forearm neutral), handle commonly at the second position; protocols vary in trials (3 per hand common; the source file used 4) and in the summary value (max per hand, overall max or mean) — stated as varying. kgf is a force unit, 1 kgf ≈ 9.8 N. PURE (Leong 2015, ~140 000 adults, 17 countries): per 5 kg lower grip HR 1.16 all-cause, 1.17 CV mortality; stronger predictor than systolic BP; authors note causality is unknown — narrated as association.",
+  "Exam layer: definition (isometric strength vs endurance), handle setting, positions, zeroing analog/digital, encouragement, trials, reporting raw/best per hand/overall best with worked example, units, both hands + dominance. Gym layer: grip as weak link, farmer's carry, dead hang, top hold, straps, monitoring with the same protocol.",
+  "Safety: below-norm result -> no self-diagnosis, talk to a health professional; hang cue pain-free with shoulders active. No dynamometer photo exists on Pixabay/Wikimedia, so device beats use diagrams/icons/grip photos rather than a mislabelled picture."
+ ]}
+}
