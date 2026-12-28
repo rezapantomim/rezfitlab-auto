@@ -25,6 +25,9 @@
   GitHub dry runs green: S-20261129 (run 46040889859), L-20261201 (run 46041665218).
 
 ## Decisions
+- **Shorts for Instagram (owner, 2026-12-28):** each day's YouTube Short + caption (MP4 + TXT) goes to `D:\Instagram-Automation\Accounts\reza.fitlab\<n>`,
+  1 = 2026-12-28 ... 30 = 2027-01-26. `tools/instagram_export.py` builds them with the Publish workflow (dry run) and never overwrites;
+  `scripts/weekly.ps1` runs it after the Sunday writer. Only write files there: the Instagram automation is a separate program, never touch it.
 - **Owner rule 2026-12-24: no day without a video.** Any upload problem (API error, quota/upload limit, dead token) -> tell the owner
   at once; the owner uploads by hand. `pipeline/handoff.py`: <= 30 h before publish time (`schedule.manual_upload_hours`, default 30)
   the video, title, description, tags and thumbnail go to Telegram (> 49 MB: run artifact `manual-upload-<n>`); earlier failures only

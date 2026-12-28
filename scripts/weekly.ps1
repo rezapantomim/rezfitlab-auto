@@ -22,3 +22,7 @@ if (Test-Path $envFile) {
 }
 $tail = if ($report.Length -gt 3500) { $report.Substring($report.Length - 3500) } else { $report }
 $tail | python -m pipeline.notify
+
+# the week's Shorts -> Instagram automation folders on D: (until folder 30 is filled), result -> Telegram
+$insta = python tools\instagram_export.py 2>&1 | Tee-Object -FilePath "$root\work\instagram-$(Get-Date -Format yyyyMMdd).log" | Out-String
+$insta | python -m pipeline.notify

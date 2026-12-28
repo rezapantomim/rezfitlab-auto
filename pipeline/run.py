@@ -176,7 +176,7 @@ def main():
     done_ids = {e['id'] for e in hist['episodes']}
     report = []
     for f, ep in due(a.id, a.file):
-        if ep['id'] in done_ids:
+        if ep['id'] in done_ids and not a.file:           # --file never uploads, so a published episode may be built again
             continue
         rec = hist.get('handoff', {}).get(ep['id'])
         if rec and not a.dry_run:                        # an earlier upload failed: did the owner upload it by hand?
