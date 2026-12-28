@@ -492,6 +492,32 @@
    "music": null,
    "thumb": null,
    "comment_pending": "Duvar squatında açını hiç yandan çektirip kontrol ettin mi? Sonucunu yaz!"
+  },
+  {
+   "id": "S-20261229-uyku-kas",
+   "kind": "short",
+   "topic_id": "G-uyku-kas",
+   "title": "Uykusuz bir gece kas gelişimini yavaşlatır mı?",
+   "video_id": "-fUORpHGrOc",
+   "publish_at": "2026-12-29T15:00:00Z",
+   "uploaded_at": "2026-12-28T14:25:17+00:00",
+   "seconds": 34.9,
+   "music": null,
+   "thumb": null,
+   "comment_pending": "Dün gece kaç saat uyudun? Dürüst ol ve yaz!"
+  },
+  {
+   "id": "L-20261229-manuel-kas-testi",
+   "kind": "long",
+   "topic_id": "T14",
+   "title": "Manuel kas testi: 0'dan 5'e kas gücü nasıl puanlanır?",
+   "video_id": "ZCwBRKl_SBk",
+   "publish_at": "2026-12-29T17:00:00Z",
+   "uploaded_at": "2026-12-28T15:09:46+00:00",
+   "seconds": 606.4,
+   "music": null,
+   "thumb": true,
+   "comment_pending": "Sağ ve sol tarafın arasında belirgin bir güç farkı fark ettin mi? Hangi harekette? Yaz, birlikte bakalım!"
   }
  ]
 }

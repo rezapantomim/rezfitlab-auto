@@ -149,8 +149,9 @@
   ],
   "gym_angle": "güç seviyesini doğru okumak",
   "order": 10,
-  "status": "queued",
-  "episode": "L-20261229-manuel-kas-testi"
+  "status": "done",
+  "episode": "L-20261229-manuel-kas-testi",
+  "video_id": "ZCwBRKl_SBk"
  },
  {
   "id": "T20",
