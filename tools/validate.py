@@ -85,7 +85,8 @@ def known_titles(skip):
                 try: t.add(json.loads(f.read_text(encoding='utf8'))['upload']['title'].strip().lower())
                 except Exception: pass
     for e in load('data/history.json', {'episodes': []})['episodes']:
-        t.add(e.get('title', '').strip().lower())
+        if e.get('id') != skip.stem:                      # an episode is not a duplicate of its own published record
+            t.add(e.get('title', '').strip().lower())
     return t
 
 
