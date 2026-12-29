@@ -502,8 +502,7 @@
    "uploaded_at": "2026-12-28T14:25:17+00:00",
    "seconds": 34.9,
    "music": null,
-   "thumb": null,
-   "comment_pending": "Dün gece kaç saat uyudun? Dürüst ol ve yaz!"
+   "thumb": null
   },
   {
    "id": "L-20261229-manuel-kas-testi",
@@ -515,8 +514,7 @@
    "uploaded_at": "2026-12-28T15:09:46+00:00",
    "seconds": 606.4,
    "music": null,
-   "thumb": true,
-   "comment_pending": "Sağ ve sol tarafın arasında belirgin bir güç farkı fark ettin mi? Hangi harekette? Yaz, birlikte bakalım!"
+   "thumb": true
   },
   {
    "id": "S-20261230-kas-testi-sifir",
