@@ -169,8 +169,9 @@
   ],
   "gym_angle": "kavrama gücü genel sağlığın göstergesi",
   "order": 11,
-  "status": "queued",
-  "episode": "L-20270102-kavrama-kuvveti"
+  "status": "done",
+  "episode": "L-20270102-kavrama-kuvveti",
+  "video_id": "mEpC7efS3RI"
  },
  {
   "id": "T13",

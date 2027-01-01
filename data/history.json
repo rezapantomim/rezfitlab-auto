@@ -552,6 +552,32 @@
    "music": null,
    "thumb": null,
    "comment_pending": "Hangi şıkkı seçtin? 0 ile 1 arasındaki farkı tek cümleyle yaz!"
+  },
+  {
+   "id": "S-20270102-kadin-agirlik",
+   "kind": "short",
+   "topic_id": "G-kadin-agirlik",
+   "title": "Kadınlar ağırlık çalışınca iri mi görünür? Bilim ne diyor",
+   "video_id": "_89aqdE0VW0",
+   "publish_at": "2027-01-02T15:00:00Z",
+   "uploaded_at": "2027-01-01T13:47:32+00:00",
+   "seconds": 34.6,
+   "music": null,
+   "thumb": null,
+   "comment_pending": "Sen de bir zamanlar 'iri görünürüm' diye ağırlıktan kaçtın mı? Yaz bakalım!"
+  },
+  {
+   "id": "L-20270102-kavrama-kuvveti",
+   "kind": "long",
+   "topic_id": "T20",
+   "title": "Kavrama kuvveti testi: el dinamometresi doğru nasıl yapılır?",
+   "video_id": "mEpC7efS3RI",
+   "publish_at": "2027-01-02T17:00:00Z",
+   "uploaded_at": "2027-01-01T14:49:25+00:00",
+   "seconds": 594.5,
+   "music": null,
+   "thumb": true,
+   "comment_pending": "Deadliftte ya da barfikste seti ilk bitiren elin mi, sırtın mı? Yaz bakalım!"
   }
  ]
 }
