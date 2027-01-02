@@ -69,7 +69,11 @@ def props(ep, timeline, clips, total, imgs=None):
          'scenes': scenes, 'beats': beats, 'thumbText': ep.get('thumb_text') or ep['upload']['title'],
          'thumbHighlight': ep.get('thumb_highlight', ''), 'thumbClip': next((c for c in clips.values()), None),
          'thumbImg': next((x['src'] for lst in imgs.values() for x in lst if not x['cut']), None),
-         'quiz': None}            # explicit: Remotion merges these props over the demo defaults, which contain a quiz
+         'coverFrames': 0, 'quiz': None}            # explicit: Remotion merges these props over the demo defaults, which contain a quiz
+    if ep['kind'] == 'short' and ep.get('thumb_text'):   # thumbnail = the first second (Shorts written before 2027-01-03 have no thumb_text)
+        p['coverFrames'] = f(CFG['short']['cover_seconds'])
+        own = [x['src'] for x in imgs.get(ep.get('thumb_beat', -1), []) if not x['cut']]
+        p['thumbImg'] = own[0] if own else p['thumbImg']
     if ep.get('quiz'):
         cd = timeline[0].get('countdown') or [timeline[0]['end'], timeline[0]['end'] + 4]
         p['quiz'] = {**ep['quiz'], 'cdFrom': f(cd[0]), 'cdTo': f(cd[1])}

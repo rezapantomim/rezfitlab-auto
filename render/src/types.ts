@@ -25,6 +25,7 @@ export type Props = {
   style: Style; handle: string; scenes: Scene[]; beats: Beat[]; quiz?: Quiz | null;
   thumbText: string; thumbHighlight: string; thumbClip?: string | null; thumbImg?: string | null;
   coachImg?: string | null; coachCut?: boolean;
+  coverFrames?: number;          // Shorts: the thumbnail covers the first N frames (0 = none)
 };
 
 export const trUpper = (s: string) => s.toLocaleUpperCase('tr-TR');

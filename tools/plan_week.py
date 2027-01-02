@@ -1,4 +1,4 @@
-"""Plan the next publishing week: which long topics / quiz items / gym ideas go to which slot.
+"""Plan the next publishing week: which long topics / technique ideas / AHA concepts / gym ideas go to which slot.
 
 Usage: python tools/plan_week.py [--start YYYY-MM-DD] [--write]
 Prints the plan as JSON. Slots already in queue/ or archive/ are skipped, so re-running is safe.
@@ -41,10 +41,16 @@ def main():
     for i in used:
         k = i.split('-')[1] + i[0]; count[k] = count.get(k, 0) + 1
     topics = [t for t in load('data/topics.json') if t['status'] == 'todo']
-    quiz = [q for q in load('data/quiz.json') if q['status'] == 'todo']
-    gym = [g for g in load('data/gym_ideas.json') if g['status'] == 'todo']
+    ideas = [g for g in load('data/gym_ideas.json') if g['status'] == 'todo']
+    bank = {'concept': [q for q in load('data/quiz.json') if q['status'] == 'todo'],      # the AHA concepts (file name from the quiz days)
+            'technique': [g for g in ideas if g.get('type') == 'technique'],
+            'gym': [g for g in ideas if g.get('type') != 'technique']}
     published_longs = {t['id'] for t in load('data/topics.json') if t['status'] in ('queued', 'done')}
-    plan, last_cluster = [], None
+    made = {}                                                      # long topic -> concept Shorts already made or planned
+    for q in load('data/quiz.json'):
+        if q['status'] != 'todo':
+            made[q['long_topic']] = made.get(q['long_topic'], 0) + 1
+    plan = []
     mix = sc['short_mix']; k = len(used) % len(mix)
     for i in range(days):
         day = start + dt.timedelta(days=i); ds = day.strftime('%Y%m%d')
@@ -55,13 +61,15 @@ def main():
             published_longs.add(t['id'])
         for slot_time in short_times[count.get(ds + 'S', 0):]:
             kind = mix[k % len(mix)]; k += 1
+            if not bank[kind]:                                     # empty bank: take the fullest one, never leave a day empty
+                kind = max(bank, key=lambda b: len(bank[b]))
             item = None
-            if kind == 'quiz':
-                # prefer quiz items whose long video is already out or planned (so the Short can point to it)
-                item = next((q for q in quiz if q['long_topic'] in published_longs), None) or (quiz[0] if quiz else None)
-                if item: quiz.remove(item)
-            if kind == 'gym' or item is None:
-                item = gym.pop(0) if gym else None; kind = 'gym' if item else kind
+            if bank[kind]:
+                # concepts: first the subjects with the fewest Shorts so far (variety), then those whose long video is out or planned
+                item = min(bank[kind], key=lambda q: (made.get(q.get('long_topic'), 0), q.get('long_topic') not in published_longs)) \
+                    if kind == 'concept' else bank[kind][0]
+                bank[kind].remove(item)
+                made[item.get('long_topic')] = made.get(item.get('long_topic'), 0) + 1
             if item:
                 plan.append({'slot': 'S-' + ds, 'kind': 'short', 'short_type': kind, 'topic_id': item['id'],
                              'concept': item.get('concept') or item.get('idea'), 'angles': item.get('angles', []),
@@ -71,8 +79,7 @@ def main():
     out = {'week_start': start.isoformat(), 'days': days, 'items': plan,
            'warnings': [w for w in [
                f'only {len(topics)} long topics left - add new ones (skill step "Topic discovery")' if len(topics) < 2 * longs_per_week else '',
-               f'only {len(quiz)} quiz items left' if len(quiz) < 10 else '',
-               'fewer than 10 gym ideas left - add more to data/gym_ideas.json' if len(gym) < 10 else '']
+               *(f'only {len(bank[b])} {b} ideas left - add new ones (skill step "Topic discovery")' if len(bank[b]) < 8 else '' for b in bank)]
                if w]}
     print(json.dumps(out, ensure_ascii=False, indent=1))
     if a.write:

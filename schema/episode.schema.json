@@ -8,12 +8,13 @@
   "properties": {
     "id": { "type": "string", "pattern": "^(L|S)-[0-9]{8}-[a-z0-9-]{3,60}$", "description": "L-YYYYMMDD-slug (long) or S-YYYYMMDD-slug (short); YYYYMMDD = publish date in Istanbul" },
     "kind": { "enum": ["long", "short"] },
-    "short_type": { "enum": ["quiz", "gym"], "description": "required when kind = short" },
+    "short_type": { "enum": ["technique", "concept", "gym", "quiz"], "description": "required when kind = short. technique = exercise execution + correction, concept = one AHA-book concept taught, gym = other fitness lesson. quiz = retired 2027-01-02 (old files only)" },
     "topic_id": { "type": "string", "description": "id in data/topics.json (T01..) or G-<slug> for gym Shorts" },
     "related_long_topic": { "type": "string", "description": "for quiz Shorts: the long-video topic id it points to" },
     "publish_at": { "type": "string", "format": "date-time", "description": "UTC, e.g. 2026-12-01T17:00:00Z" },
-    "playlist": { "enum": ["exam", "long", "quiz", "gym"] },
-    "thumb_text": { "type": "string", "maxLength": 40, "description": "long videos: 2-4 word Turkish thumbnail headline; the word to colour goes in thumb_highlight" },
+    "playlist": { "enum": ["exam", "long", "quiz", "gym", "technique", "concept"] },
+    "thumb_text": { "type": "string", "maxLength": 40, "description": "2-4 word Turkish thumbnail headline (long videos: the thumbnail; Shorts: the first second of the video); the word to colour goes in thumb_highlight" },
+    "thumb_beat": { "type": "integer", "minimum": 0, "description": "Shorts: 0-based index (over all beats) of the beat whose first photo is the thumbnail background; a photo without cutout" },
     "thumb_highlight": { "type": "string", "maxLength": 20 },
     "thumb_pose": {
       "enum": ["portrait-gym", "portrait-red", "arms-folded", "dumbbell-curl", "lateral-raise", "lat-pulldown", "incline-press", "after-set"],
@@ -45,7 +46,7 @@
     },
     "quiz": {
       "type": "object",
-      "description": "required when short_type = quiz",
+      "description": "retired 2027-01-02: old files only, never in a new episode",
       "required": ["question", "options", "answer", "explanation"],
       "additionalProperties": false,
       "properties": {

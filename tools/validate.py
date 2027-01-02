@@ -77,6 +77,20 @@ def style_errors(ep, beats):
     return errs
 
 
+def cover_errors(ep, beats):
+    """The first second of every Short is its thumbnail (owner, 2027-01-02)."""
+    errs, text, hl = [], ep.get('thumb_text') or '', ep.get('thumb_highlight') or ''
+    if not 2 <= len(text.split()) <= 4:
+        errs.append('thumbnail: thumb_text must be 2-4 words')
+    if not hl or not set(hl.lower().split()) <= set(text.lower().split()):
+        errs.append('thumbnail: thumb_highlight must be a word of thumb_text')
+    i = ep.get('thumb_beat', -1)
+    pics = beats[i]['visual'].get('images') or [] if 0 <= i < len(beats) else []
+    if not pics or pics[0].get('cutout'):
+        errs.append('thumbnail: thumb_beat must point to a beat whose first image is a photo without cutout')
+    return errs
+
+
 def known_titles(skip):
     t = set()
     for d in ('queue', 'archive'):
@@ -145,6 +159,10 @@ def check(path, style=True):
             errs.append('more than 3 identical non-stock visuals in a row'); break
     if style:
         errs += style_errors(ep, beats)
+        if ep.get('quiz') or 'quiz' in (ep.get('short_type'), ep.get('playlist')):
+            errs.append('no quizzes any more: every video teaches (owner, 2027-01-02); short_type = technique / concept / gym')
+        if kind == 'short':
+            errs += cover_errors(ep, beats)
     if ep['upload']['title'].strip().lower() in known_titles(p):
         errs.append('title already used')
     if not ep['critic']['passed'] or ep['critic']['score'] < 7.5:

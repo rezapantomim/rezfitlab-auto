@@ -3,6 +3,7 @@ import { AbsoluteFill, Sequence, interpolate, spring, useCurrentFrame, useVideoC
 import type { Beat, Props, Quiz } from './types';
 import { trUpper } from './types';
 import { VisualView } from './Visuals';
+import { Cover } from './Cover';
 import { HEAD, BODY } from './fonts';
 
 const LAYER: Record<string, string> = { hook: '', exam: 'SINAV', gym: 'SALON', summary: 'ÖZET', cta: '' };
@@ -96,13 +97,15 @@ export const Episode: React.FC<Props> = (p) => {
   const vertical = p.kind === 'short';
   const scene = [...p.scenes].reverse().find((s) => f >= s.from);
   const quizEnd = p.quiz ? p.quiz.cdTo + Math.round(p.fps * 3.5) : -1;
+  const cover = p.coverFrames || 0;                    // the voice already runs under the thumbnail; animations start after it
+  const enter = Math.max(0, cover - 8);                // ...almost: they start 8 frames early, so no empty frame follows the thumbnail
   const prog = f / p.durationInFrames;
   return (
     <AbsoluteFill style={{ backgroundColor: p.style.bg, fontFamily: BODY }}>
       <Background p={p} />
       {p.beats.map((b, i) => {
         // quiz Shorts: a beat that starts under the quiz card shows its visual as soon as the card leaves (from quizEnd)
-        const vFrom = p.quiz ? Math.max(b.from, quizEnd) : b.from;
+        const vFrom = Math.max(b.from, p.quiz ? quizEnd : 0, enter);
         const vDur = b.from + b.dur - vFrom;
         return (
           <React.Fragment key={i}>
@@ -117,7 +120,11 @@ export const Episode: React.FC<Props> = (p) => {
           </React.Fragment>
         );
       })}
-      {p.quiz && f < quizEnd && <QuizView q={p.quiz} p={p} />}
+      {p.quiz && f < quizEnd && (
+        <Sequence from={enter}>
+          <QuizView q={{ ...p.quiz, cdFrom: p.quiz.cdFrom - enter, cdTo: p.quiz.cdTo - enter }} p={p} />
+        </Sequence>
+      )}
       {!vertical && scene && (
         <div style={{ position: 'absolute', top: 44, left: 56, display: 'flex', gap: 14, alignItems: 'center' }}>
           {LAYER[scene.layer || ''] && (
@@ -131,6 +138,7 @@ export const Episode: React.FC<Props> = (p) => {
         textAlign: 'center', fontFamily: HEAD, fontSize: vertical ? 34 : 26, color: p.style.text,
         opacity: interpolate(f, [0, 20], [0, 0.7], { extrapolateRight: 'clamp' }) }}>{p.handle}</div>
       <div style={{ position: 'absolute', left: 0, bottom: 0, height: 8, width: `${prog * 100}%`, background: p.style.accent }} />
+      {f < cover && <Cover p={p} />}
     </AbsoluteFill>
   );
 };

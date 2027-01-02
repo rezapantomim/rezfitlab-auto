@@ -174,6 +174,15 @@
   "video_id": "mEpC7efS3RI"
  },
  {
+  "id": "T28",
+  "title": "Squat rehberi: doğru uygulama ve 5 yaygın hatanın düzeltilmesi",
+  "aha_items": [],
+  "gym_angle": "ayak, diz, kalça ve gövde hizası; derinlik seçimi",
+  "brief": "Technique guide. Exam layer: joints, planes and muscles of the movement. Gym layer: setup, execution step by step, the common mistakes and how to correct each one.",
+  "order": 12,
+  "status": "todo"
+ },
+ {
   "id": "T13",
   "title": "Kas kısalığı testleri: kalça fleksörü ve hamstring",
   "aha_items": [
@@ -181,7 +190,16 @@
    86
   ],
   "gym_angle": "bel ağrısı ilişkisi, esneme seçimi",
-  "order": 12,
+  "order": 13,
+  "status": "todo"
+ },
+ {
+  "id": "T29",
+  "title": "Bench press rehberi: kurulumdan bara kadar doğru uygulama",
+  "aha_items": [],
+  "gym_angle": "kürek kemiği, dirsek açısı, bar yolu",
+  "brief": "Technique guide. Exam layer: joints, planes and muscles of the movement. Gym layer: setup, execution step by step, the common mistakes and how to correct each one.",
+  "order": 14,
   "status": "todo"
  },
  {
@@ -192,7 +210,16 @@
    85
   ],
   "gym_angle": "masa başı postürü, omuz ve kalça dizilimi",
-  "order": 13,
+  "order": 15,
+  "status": "todo"
+ },
+ {
+  "id": "T30",
+  "title": "Deadlift rehberi: kalça menteşesi ve nötr omurga",
+  "aha_items": [],
+  "gym_angle": "bar mesafesi, kalkış sırası, bel yuvarlanması düzeltmesi",
+  "brief": "Technique guide. Exam layer: joints, planes and muscles of the movement. Gym layer: setup, execution step by step, the common mistakes and how to correct each one.",
+  "order": 16,
   "status": "todo"
  },
  {
@@ -204,7 +231,16 @@
    4
   ],
   "gym_angle": "lateral raise, hip abduction makinesi doğru kullanım",
-  "order": 14,
+  "order": 17,
+  "status": "todo"
+ },
+ {
+  "id": "T31",
+  "title": "Row ve lat pulldown: sırtı gerçekten çalıştırmak",
+  "aha_items": [],
+  "gym_angle": "kürek kemiği hareketi, savurma ve kol ile çekme hatası",
+  "brief": "Technique guide. Exam layer: joints, planes and muscles of the movement. Gym layer: setup, execution step by step, the common mistakes and how to correct each one.",
+  "order": 18,
   "status": "todo"
  },
  {
@@ -218,7 +254,16 @@
    75
   ],
   "gym_angle": "core rotasyonu, cable woodchop, sakatlık önleme",
-  "order": 15,
+  "order": 19,
+  "status": "todo"
+ },
+ {
+  "id": "T32",
+  "title": "Overhead press: güvenli omuz press tekniği",
+  "aha_items": [],
+  "gym_angle": "gövde kontrolü, bar yolu, omuz hareketliliği",
+  "brief": "Technique guide. Exam layer: joints, planes and muscles of the movement. Gym layer: setup, execution step by step, the common mistakes and how to correct each one.",
+  "order": 20,
   "status": "todo"
  },
  {
@@ -230,7 +275,16 @@
    67
   ],
   "gym_angle": "basit nabız hesabı ve sınırları",
-  "order": 16,
+  "order": 21,
+  "status": "todo"
+ },
+ {
+  "id": "T33",
+  "title": "Lunge ve tek bacak hareketleri: denge ve diz kontrolü",
+  "aha_items": [],
+  "gym_angle": "adım mesafesi, dizin içe düşmesi, ilerleme basamakları",
+  "brief": "Technique guide. Exam layer: joints, planes and muscles of the movement. Gym layer: setup, execution step by step, the common mistakes and how to correct each one.",
+  "order": 22,
   "status": "todo"
  },
  {
@@ -241,7 +295,16 @@
    13
   ],
   "gym_angle": "tendon zorlanması ve kademeli yüklenme",
-  "order": 17,
+  "order": 23,
+  "status": "todo"
+ },
+ {
+  "id": "T34",
+  "title": "Hip thrust ve kalça egzersizleri: doğru uygulama",
+  "aha_items": [],
+  "gym_angle": "ayak mesafesi, kalça kilidi, belden itme hatası",
+  "brief": "Technique guide. Exam layer: joints, planes and muscles of the movement. Gym layer: setup, execution step by step, the common mistakes and how to correct each one.",
+  "order": 24,
   "status": "todo"
  },
  {
@@ -253,7 +316,16 @@
    70
   ],
   "gym_angle": "kardiyo kapasitesi nasıl gelişir",
-  "order": 18,
+  "order": 25,
+  "status": "todo"
+ },
+ {
+  "id": "T35",
+  "title": "Core eğitimi: plank, dead bug ve side plank doğru nasıl yapılır?",
+  "aha_items": [],
+  "gym_angle": "nefes, kaburga-kalça hizası, telafi hareketleri",
+  "brief": "Technique guide. Exam layer: joints, planes and muscles of the movement. Gym layer: setup, execution step by step, the common mistakes and how to correct each one.",
+  "order": 26,
   "status": "todo"
  },
  {
@@ -267,7 +339,7 @@
    81
   ],
   "gym_angle": "ısınmanın eklem sıvısına etkisi, egzersiz seçimi",
-  "order": 19,
+  "order": 27,
   "status": "todo"
  },
  {
@@ -279,7 +351,7 @@
    92
   ],
   "gym_angle": "yoğun haftada antrenmanı bırakmamak",
-  "order": 20,
+  "order": 28,
   "status": "todo"
  },
  {
@@ -290,7 +362,7 @@
    93
   ],
   "gym_angle": "sağlık için minimum doz",
-  "order": 21,
+  "order": 29,
   "status": "todo"
  },
  {
@@ -301,7 +373,7 @@
    6
   ],
   "gym_angle": "shrug, lat pulldown ve omuz sağlığı",
-  "order": 22,
+  "order": 30,
   "status": "todo"
  },
  {
@@ -312,7 +384,7 @@
    77
   ],
   "gym_angle": "ayak bileği stabilitesi ve omuz ısınması",
-  "order": 23,
+  "order": 31,
   "status": "todo"
  },
  {
@@ -325,7 +397,7 @@
    20
   ],
   "gym_angle": "sandalyeden kalkıştan squata kaldıraç mantığı",
-  "order": 24,
+  "order": 32,
   "status": "todo"
  },
  {
@@ -338,7 +410,7 @@
    83
   ],
   "gym_angle": "hangi hareket hangi kası çalıştırır",
-  "order": 25,
+  "order": 33,
   "status": "todo"
  },
  {
@@ -350,7 +422,7 @@
    90
   ],
   "gym_angle": "iyi koç nasıl seçilir",
-  "order": 26,
+  "order": 34,
   "status": "todo"
  },
  {
@@ -361,7 +433,7 @@
    39
   ],
   "gym_angle": "nabız, oksijen, laktat: salonda ne anlama gelir",
-  "order": 27,
+  "order": 35,
   "status": "todo"
  }
 ]

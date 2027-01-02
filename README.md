@@ -15,7 +15,7 @@ GitHub Actions, daily (.github/workflows/publish.yml -> python -m pipeline.run)
 |---|---|
 | `config/` | channel settings, content rules, critic checklist |
 | `schema/episode.schema.json` | the contract between the writer and the publisher |
-| `data/` | topic bank (27 long topics, 100 quiz items, gym ideas), history |
+| `data/` | topic bank (27 long topics, 100 AHA concepts in quiz.json, technique + gym ideas), history |
 | `tools/` | writer-side tools: plan_week, stock_search, validate, enqueue, yt_auth |
 | `pipeline/` | publisher: tts, media, audio, qa, youtube, run |
 | `render/` | Remotion video templates (Long, Short, Thumb) |

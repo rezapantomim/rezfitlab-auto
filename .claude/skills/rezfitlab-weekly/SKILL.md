@@ -20,7 +20,9 @@ Run everything from the project root. Python tools live in `tools/` (run as `pyt
 
 ## 1. Plan
 `git pull --rebase` first (Actions moves files from queue/ to archive/). Then `python tools/plan_week.py --write`.
-It prints the slots: long videos (topic + AHA item numbers + gym angle) and Shorts (quiz item or gym idea), each with `publish_at`.
+It prints the slots: long videos (topic + AHA item numbers + gym angle) and Shorts (`technique`, `concept` or `gym`), each with `publish_at`.
+**No quizzes** (owner, 2027-01-02): every video, Short or long, teaches. The `concept` ideas come from `data/quiz.json`, which is only a list
+of AHA-book concepts now; `archive/` still has old quiz Shorts, do not use them as examples.
 The number of days comes from `schedule.plan_days_ahead` (7 = weekly run, 3 = daily run); slots already queued are skipped, so
 the same steps work for both. If nothing is missing, report "queue full" and stop.
 
@@ -30,10 +32,13 @@ the same steps work for both. If nothing is missing, report "queue full" and sto
   "brief": "<2-3 sentences: the question the video answers, exam angle, gym angle>", "order": <next>, "status": "todo"}`.
   Find them by research: what Turkish gym-goers search and ask (YouTube search suggestions, popular Turkish fitness videos and
   their comments, Google "insanlar bunu da soruyor"), plus instructor-exam subjects not covered yet (training principles,
-  periodisation, flexibility, nutrition basics, special populations, first aid basics for trainers). Each must allow the two-layer
+  periodisation, flexibility, nutrition basics, special populations, first aid basics for trainers) and exercise-technique guides
+  (execution + correction of one main lift). Keep technique guides and AHA / theory topics alternating in the file: the planner takes them in order. Each must allow the two-layer
   rule, be evergreen, and not repeat an existing title (check data/topics.json and data/history.json).
-- **Gym Shorts** → append 10–20 ideas to `data/gym_ideas.json` (`{"id": "G-<slug>", "idea": "...", "status": "todo"}`).
-- **Quiz Shorts** → when quiz items run out, write new quiz items from finished long videos into `data/quiz.json`
+- **Technique Shorts** → append 10–20 ideas to `data/gym_ideas.json`
+  (`{"id": "G-<slug>", "type": "technique", "idea": "<exercise: the mistake and its correction>", "status": "todo"}`).
+- **Gym Shorts** → the same file without `type`.
+- **Concept Shorts** → when they run out, write new concepts from finished long videos into `data/quiz.json`
   (`{"id": "Q<next>", "concept": "...", "angles": [], "long_topic": "T..", "status": "todo"}`).
 - Commit these bank changes together with the queued episodes.
 
@@ -57,8 +62,7 @@ the same steps work for both. If nothing is missing, report "queue full" and sto
      list, for steps, cause → effect, "A − B".
    Hard limits (`tools/validate.py` enforces them): every on-screen string ≤ 4 words; lists / cues ≤ 3 entries; at most 30 % of
    beats text-only (a text visual without a photo); a picture / collage / split / stock / diagram / photo-backed visual at least
-   every 2nd beat; one photo on at most 3 beats. Never more than 3 identical non-stock types in a row. In quiz Shorts the
-   first 2 beats sit under the quiz card. Build a photo pool for the episode first (8–25 photos for a long video, 3–6 for a
+   every 2nd beat; one photo on at most 3 beats. Never more than 3 identical non-stock types in a row. Build a photo pool for the episode first (8–25 photos for a long video, 3–6 for a
    Short) and reuse it.
 4. **Stock clips.** For each stock beat run
    `python tools/stock_search.py "<precise English query>" --orientation landscape` and **open the contact-sheet image and look at
@@ -83,13 +87,18 @@ the same steps work for both. If nothing is missing, report "queue full" and sto
 8. Fill `id` = slot from the plan (`L-YYYYMMDD-<short-english-slug>`), `kind`, `topic_id`, `publish_at`, `sources`.
 
 ## 3. For each Short
-- `quiz`: write ONE clear question about the concept (never copy the AHA wording), 4 short options (one correct, three plausible),
-  `answer` index, one-sentence `explanation`, `countdown_s` 4. Narration beats: question → (countdown) → answer + why → "Detaylı
-  anlatım kanalda". `related_long_topic` from the plan. Playlist `quiz`. Title = the question.
-- `gym`: hook in the first line (mistake or surprising claim) → mini story with a turn → one actionable cue → loop line.
-  Visuals: photos / portrait stock (`--orientation portrait`, same look-before-choosing rule), `icons`, photo-backed
-  `keyword` / `exercise_card`, `split` for right-vs-wrong. Playlist `gym`.
-- Both Short types: the last (CTA) beat also gets a photo; 2–4 words on screen per beat.
+Structure per type: `config/rules.md` → "Shorts". Never write a `quiz` block. Set `short_type` from the plan and leave `playlist` out.
+- `technique`: research the standard execution first (NSCA, ACSM, ExRx, peer-reviewed), then mistake → steps → correction → where to feel it.
+  Show exactly that exercise: portrait stock clips first, then photos, `exercise_card` for muscles + cues, `joint_action` diagram for angles.
+- `concept`: teach the concept (never copy the AHA wording) on a real exercise. `related_long_topic` from the plan.
+- `gym`: claim → evidence → one rule to use today.
+- All types, visuals: photos / portrait stock (`--orientation portrait`, same look-before-choosing rule), `icons`, photo-backed
+  `keyword` / `exercise_card`, `split` for right-vs-wrong.
+- The last (CTA) beat also gets a photo; 2–4 words on screen per beat.
+- **Thumbnail = the first second of every Short** (owner, 2027-01-02; the publisher draws it, the voice already runs under it):
+  `thumb_text` (2–4 Turkish words, a curiosity gap about this exact topic, not the title repeated), `thumb_highlight` (one word of it,
+  spelled the same) and `thumb_beat` (0-based index of the beat whose first photo is the background: striking, clearly about the
+  topic, no `cutout`, main subject in the upper half because the headline covers the lower half, still good when cropped to 9:16).
 - 45–95 words, ≤ 45 s. Id `S-YYYYMMDD-<slug>`.
 
 ## 4. Critic (separate pass, per episode)

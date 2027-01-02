@@ -25,6 +25,11 @@
   GitHub dry runs green: S-20261129 (run 46040889859), L-20261201 (run 46041665218).
 
 ## Decisions
+- **No quizzes, everything teaches (owner, 2027-01-02):** Shorts and long videos written from 2027-01-03 on. Short types `technique` (execution +
+  correction, every 2nd Short), `concept` (AHA book, bank `data/quiz.json`), `gym`; long videos alternate technique guides and AHA topics.
+  The validator rejects a new quiz. The quiz code stays only for old files (last quiz Short: 2027-01-03).
+- **First second of every new Short = its own thumbnail (owner, 2027-01-02):** `render/src/Cover.tsx`, `short.cover_seconds`; drawn only when the
+  episode has `thumb_text` (Shorts up to 2027-01-03 do not and stay as they were). The voice runs under it. The validator makes the writer fill it.
 - **Shorts for Instagram (owner, 2026-12-28):** each day's YouTube Short + caption (MP4 + TXT) goes to `D:\Instagram-Automation\Accounts\reza.fitlab\<n>`,
   1 = 2026-12-28 ... 30 = 2027-01-26. `tools/instagram_export.py` builds them with the Publish workflow (dry run) and never overwrites;
   `scripts/weekly.ps1` runs it after the Sunday writer. Only write files there: the Instagram automation is a separate program, never touch it.

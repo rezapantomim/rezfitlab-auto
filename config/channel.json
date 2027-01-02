@@ -9,7 +9,9 @@
       "exam": "Fitness Eğitmenliği Sınavına Hazırlık",
       "long": "Antrenman Bilimi — Uzun Videolar",
       "quiz": "Fitness Quiz",
-      "gym": "Salon İpuçları"
+      "gym": "Salon İpuçları",
+      "technique": "Salon İpuçları",
+      "concept": "Fitness Eğitmenliği Sınavına Hazırlık"
     }
   },
   "schedule": {
@@ -17,7 +19,7 @@
     "long_days": ["TUE", "SAT"],
     "long_time_local": "20:00",
     "short_times_local": ["18:00"],
-    "short_mix": ["quiz", "gym"],
+    "short_mix": ["technique", "concept", "technique", "gym"],
     "plan_days_ahead": 7,
     "ramp_note": "Start: 2 long + 7 Shorts a week. Later: long_days = all 7 days, short_times_local = [\"12:00\", \"18:00\"] (14 Shorts), plan_days_ahead = 3 and run the writer daily (scripts/install-schedule.ps1 -Daily).",
     "build_ahead_hours": 40,
@@ -25,7 +27,7 @@
     "paused": false
   },
   "long_video": { "width": 1920, "height": 1080, "fps": 30, "min_seconds": 480, "target_seconds": 540, "max_seconds": 630, "words_min": 1250, "words_max": 1500 },
-  "short": { "width": 1080, "height": 1920, "fps": 30, "min_seconds": 20, "max_seconds": 45, "words_min": 45, "words_max": 95 },
+  "short": { "width": 1080, "height": 1920, "fps": 30, "min_seconds": 20, "max_seconds": 45, "words_min": 45, "words_max": 95, "cover_seconds": 1 },
   "voice": {
     "engine": "edge",
     "edge": { "voice": "tr-TR-AhmetNeural", "rate": "+6%", "pitch": "+0Hz" },

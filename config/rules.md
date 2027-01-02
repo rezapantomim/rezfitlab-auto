@@ -7,7 +7,7 @@ Two audiences, served by every long video at once:
 2. **Fitness-instructor exam candidates** (EREPS / AHA / Turkish certification) — want clear definitions, tables, the exact terms.
 
 Tone: confident, warm, precise, a coach talking to a client ("sen" form). Natural modern Istanbul Turkish, never translated-sounding,
-never textbook-stiff. Short spoken sentences, one idea each. Light humour is fine in gym Shorts, never in health claims.
+never textbook-stiff. Short spoken sentences, one idea each. A light touch is fine in Shorts, but every video is a lesson; never joke in health claims.
 
 ## Language
 - Everything the viewer sees or hears is Turkish: narration, on-screen text, titles, descriptions, tags, comments.
@@ -17,10 +17,19 @@ never textbook-stiff. Short spoken sentences, one idea each. Light humour is fin
 - Numbers are written as Turkish speakers read them ("yüzde 60", "dakikada 150 atım").
 - Only machine fields stay English: stock search queries, JSON keys, enum values.
 
+## Everything teaches — no quizzes (owner decision 2027-01-02, Shorts and long videos)
+- No quiz format at all: no options A–D, no countdown, no "guess the answer", no "bil bakalım". A question may open a video as a hook,
+  but the video answers it by teaching right away.
+- Every video leaves the viewer with something they can do or explain: how a movement is performed, which mistake to correct and how,
+  or what a concept means and where it shows up in training.
+- Over the weeks cover ALL areas: exercise execution, technique correction, anatomy and biomechanics, training principles and
+  programming, cardio, mobility and warm-up, recovery, basic nutrition, and every subject of the AHA book (`data/quiz.json`, `data/topics.json`).
+
 ## The two-layer rule (long videos)
 Every long video has BOTH layers, clearly separated by chapters:
-- **Sınav katmanı (exam layer):** the exact definition, the classification/table, the trap answers exam questions use.
-- **Salon katmanı (gym layer):** what this knowledge changes in a real workout — at least 2 concrete, safe applications.
+- **Sınav katmanı (exam layer):** the exact definition, the classification/table, the points people commonly mix up (explained, never asked as a test).
+- **Salon katmanı (gym layer):** what this knowledge changes in a real workout — at least 2 concrete, safe applications,
+  one of them a movement shown step by step: setup, execution, the common mistake, its correction (when the topic has a movement).
 Structure: hook (≤ 30 s, a surprising question or a common mistake) → exam layer → gym layer → 3-point summary
 ("Sınavda hatırla / Salonda uygula") → one question for the comments → pointer to the playlist.
 
@@ -31,10 +40,13 @@ Structure: hook (≤ 30 s, a surprising question or a common mistake) → exam l
 - Max ~10 numbers per video, every number sourced.
 
 ## Shorts (20–45 s, 45–95 words)
-- **Quiz Short:** line 1 = the question; 4 options on screen; countdown 3–5 s; answer + one-sentence why;
-  last line sends to the long video on the topic ("Detaylı anlatım kanalda").
-- **Gym Short:** first second = a common mistake or surprising claim; one mini story with a turn; one actionable cue;
-  loops back to the first line where possible.
+All three types start with a common mistake or a surprising fact and end with one thing to do in the next workout.
+- **technique** (exercise execution and correction): the mistake → why it matters → correct setup and execution in 2–3 steps →
+  the correction cue → where you should feel it. One exercise per Short. Show the real movement (checked clip or photo of exactly
+  that exercise; `split` for wrong vs right only when both photos truly show it).
+- **concept** (AHA book): one concept → plain definition → shown on a real exercise → why it matters in training.
+  Last line sends to the long video on the topic ("Detaylı anlatım kanalda") when there is one.
+- **gym** (other fitness lessons: training, recovery, nutrition basics): the claim → what the evidence says → one actionable rule.
 
 ## Health & safety (hard rules — a violation fails the critic)
 - Education only. No diagnosis, no treatment claims, no supplement/drug dosing, no medical advice.
@@ -77,7 +89,7 @@ The owner found the first week too text-heavy: viewers should WATCH, not read. T
 - Description: keyword in the first sentence, 2–3 sentence summary, {CHAPTERS}, sources, 3 hashtags.
 - 12–20 Turkish tags (+ ≤ 3 English ones people really search).
 - Pinned comment = one question to the viewer.
-- Quiz Shorts: title is the question; description points to {LONG_URL}.
+- Concept Shorts: the description points to {LONG_URL}.
 
 ## Never repeat
-Check data/history.json: no title, hook or Short question may repeat; no two consecutive long videos from the same cluster.
+Check data/history.json: no title, hook or Short lesson may repeat (the old quiz Shorts count too); no two consecutive long videos from the same cluster.

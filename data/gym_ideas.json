@@ -133,22 +133,26 @@
  {
   "id": "G-farmer-walk",
   "idea": "Farmer's walk: sadece yürümek değil, tüm vücut kuvveti",
-  "status": "todo"
+  "status": "todo",
+  "type": "technique"
  },
  {
   "id": "G-leg-ext-aci",
   "idea": "Leg extensionda hareket açıklığı ve diz sağlığı",
-  "status": "todo"
+  "status": "todo",
+  "type": "technique"
  },
  {
   "id": "G-hack-squat-ayak",
   "idea": "Hack squatta ayak pozisyonu hangi kası öne çıkarır?",
-  "status": "todo"
+  "status": "todo",
+  "type": "technique"
  },
  {
   "id": "G-triceps-overhead",
   "idea": "Baş üstü triceps hareketinin uzun başa etkisi",
-  "status": "todo"
+  "status": "todo",
+  "type": "technique"
  },
  {
   "id": "G-superset-dropset",
@@ -162,12 +166,12 @@
  },
  {
   "id": "G-bir-gun-kacirma",
-  "idea": "Bir antrenmanı kaçırırsan ne olur? (mizah + gerçek)",
+  "idea": "Bir antrenmanı kaçırırsan ne olur? Kas ve kuvvet kaybının gerçek süresi",
   "status": "todo"
  },
  {
   "id": "G-bacak-gunu-mizah",
-  "idea": "Bacak gününden sonraki merdiven (mizah) + toparlanma ipucu",
+  "idea": "Bacak gününden sonra merdiven neden zor? Gecikmiş kas ağrısı ve toparlanma",
   "status": "todo"
  },
  {
@@ -183,6 +187,133 @@
  {
   "id": "G-nefes-bench",
   "idea": "Ağır kaldırırken nefes: ne zaman al, ne zaman ver?",
+  "status": "todo",
+  "type": "technique"
+ },
+ {
+  "id": "G-goblet-squat",
+  "type": "technique",
+  "idea": "Goblet squat: topuk kalkması ve öne düşme, düzeltmesi",
+  "status": "todo"
+ },
+ {
+  "id": "G-sinav-dirsek",
+  "type": "technique",
+  "idea": "Şınav: dirsekleri yana açma hatası ve doğru dirsek açısı",
+  "status": "todo"
+ },
+ {
+  "id": "G-barbell-row-govde",
+  "type": "technique",
+  "idea": "Barbell row: gövdeyi savurma hatası, kalça menteşesi ve çekiş yolu",
+  "status": "todo"
+ },
+ {
+  "id": "G-lunge-diz",
+  "type": "technique",
+  "idea": "Lunge: dizin içe düşmesi ve adım mesafesi düzeltmesi",
+  "status": "todo"
+ },
+ {
+  "id": "G-rdl-mentese",
+  "type": "technique",
+  "idea": "Romanian deadlift: çömelmek yerine kalçadan menteşe yapmak",
+  "status": "todo"
+ },
+ {
+  "id": "G-ohp-bel",
+  "type": "technique",
+  "idea": "Omuz press: bel çukurunu artırma hatası, kaburga ve kalça kontrolü",
+  "status": "todo"
+ },
+ {
+  "id": "G-lateral-raise",
+  "type": "technique",
+  "idea": "Lateral raise: omuz silkme ve savurma hatası, doğru kol yolu",
+  "status": "todo"
+ },
+ {
+  "id": "G-biceps-dirsek",
+  "type": "technique",
+  "idea": "Biceps curl: dirseğin öne kaçması ve sallanma düzeltmesi",
+  "status": "todo"
+ },
+ {
+  "id": "G-leg-press-bel",
+  "type": "technique",
+  "idea": "Leg press: kalçanın pedden kalkması, güvenli derinlik",
+  "status": "todo"
+ },
+ {
+  "id": "G-seated-row",
+  "type": "technique",
+  "idea": "Oturarak row: omuzu öne düşürmeden kürek kemiğini çekmek",
+  "status": "todo"
+ },
+ {
+  "id": "G-hip-thrust-ayak",
+  "type": "technique",
+  "idea": "Hip thrust: ayak mesafesi ve üst noktada kalça kilidi",
+  "status": "todo"
+ },
+ {
+  "id": "G-face-pull",
+  "type": "technique",
+  "idea": "Face pull: kablo yüksekliği ve dış rotasyon ile doğru uygulama",
+  "status": "todo"
+ },
+ {
+  "id": "G-barfiks",
+  "type": "technique",
+  "idea": "Barfiks: yarım tekrar hatası, omuzu aktif başlatma ve destekli ilerleme",
+  "status": "todo"
+ },
+ {
+  "id": "G-triceps-pushdown",
+  "type": "technique",
+  "idea": "Triceps pushdown: dirseği gövdede sabitleme ve tam açılış",
+  "status": "todo"
+ },
+ {
+  "id": "G-calf-raise",
+  "type": "technique",
+  "idea": "Calf raise: zıplatma hatası, tam açıklık ve üstte bekleme",
+  "status": "todo"
+ },
+ {
+  "id": "G-side-plank",
+  "type": "technique",
+  "idea": "Side plank: kalçanın düşmesi ve omuz hizası düzeltmesi",
+  "status": "todo"
+ },
+ {
+  "id": "G-dead-bug",
+  "type": "technique",
+  "idea": "Dead bug: belin yerden kalkması ve nefesle core kontrolü",
+  "status": "todo"
+ },
+ {
+  "id": "G-bulgar-squat",
+  "type": "technique",
+  "idea": "Bulgarian split squat: ayak mesafesi ve denge hatası",
+  "status": "todo"
+ },
+ {
+  "id": "G-leg-curl",
+  "type": "technique",
+  "idea": "Leg curl: kalçanın kalkması ve kontrollü iniş",
+  "status": "todo"
+ },
+ {
+  "id": "G-incline-press",
+  "type": "technique",
+  "idea": "Incline press: sehpa açısı ve omuz yerine üst göğsü çalıştırmak",
+  "status": "todo"
+ },
+ {
+  "id": "G-kettlebell-swing",
+  "type": "technique",
+  "idea": "Kettlebell swing: kolla kaldırma hatası, kalça gücüyle uygulama",
   "status": "todo"
  }
 ]
